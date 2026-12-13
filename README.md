@@ -14,6 +14,8 @@ All icons are searchable by tag:
 
 - `docs/json/[set].json`
 - `docs/tags/[tag].txt`
+- `docs/tags/tags.json`
+- `docs/tags/sets.json`
 - `docs/tags/@rare.[n].json`
 - `docs/tags/@rare-map.json`
 - `docs/collections.json`
