@@ -281,8 +281,6 @@
   [MIT](https://github.com/zraly/humbleicons/blob/master/license)
 - [MingCute Icon](https://github.com/Richard9394/MingCute) licensed under the
   [Apache-2.0](https://github.com/Richard9394/MingCute/blob/main/LICENSE)
-- [Fluent Emoji](https://github.com/microsoft/fluentui-emoji) licensed under the
-  [MIT](https://github.com/microsoft/fluentui-emoji/blob/main/LICENSE)
 - [grommet-icons](https://github.com/grommet/grommet-icons) licensed under the
   [Apache-2.0](https://github.com/grommet/grommet-icons/blob/master/LICENSE)
 - [flight-icons](https://github.com/hashicorp/design-system) licensed under the
@@ -381,6 +379,8 @@
   [MIT](https://github.com/planetabhi/sargam-icons/blob/main/LICENSE.txt)
 - [Iconsax](https://github.com/lusaxweb/iconsax) licensed under the
   [custom](https://iconsax.io/#license)
+- [WebHostingHub Glyphs](https://www.webhostinghub.com/glyphs/) licensed under
+  the [SIL-OFL-1.1](https://github.com/BanzaiTokyo/webhostinghub-glyphs)
 - [Fluent UI MDL2](https://github.com/microsoft/fluentui/tree/master/packages/react-icons-mdl2)
   licensed under the
   [MIT](https://github.com/microsoft/fluentui/blob/master/packages/react-icons-mdl2/LICENSE)
@@ -439,3 +439,5 @@
   [MIT](https://github.com/gorango/glyphs/blob/main/license)
 - [Glyphs Flags Icons](https://github.com/gorango/glyphs) licensed under the
   [MIT](https://github.com/gorango/glyphs/blob/main/license)
+- [Pinhead Map Icons](https://github.com/waysidemapping/pinhead) licensed under
+  the [CC0-1.0](https://github.com/waysidemapping/pinhead/blob/main/LICENSE)
