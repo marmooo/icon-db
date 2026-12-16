@@ -441,3 +441,5 @@
   [MIT](https://github.com/gorango/glyphs/blob/main/license)
 - [Pinhead Map Icons](https://github.com/waysidemapping/pinhead) licensed under
   the [CC0-1.0](https://github.com/waysidemapping/pinhead/blob/main/LICENSE)
+- [selfh.st Icons](https://github.com/selfhst/icons) licensed under the
+  [CC-BY-4.0](https://github.com/selfhst/icons/blob/main/LICENSE)
