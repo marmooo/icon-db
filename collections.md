@@ -445,3 +445,5 @@
   [CC-BY-4.0](https://github.com/selfhst/icons/blob/main/LICENSE)
 - [IconMind](https://github.com/Iconmind/iconmind) licensed under the
   [MIT](https://github.com/Iconmind/iconmind/blob/main/LICENSE)
+- [Keyline Icons](https://github.com/keyline-icons/keyline-icons) licensed under
+  the [MIT](https://github.com/keyline-icons/keyline-icons/blob/main/LICENSE)
