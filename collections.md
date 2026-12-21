@@ -443,3 +443,5 @@
   the [CC0-1.0](https://github.com/waysidemapping/pinhead/blob/main/LICENSE)
 - [selfh.st Icons](https://github.com/selfhst/icons) licensed under the
   [CC-BY-4.0](https://github.com/selfhst/icons/blob/main/LICENSE)
+- [IconMind](https://github.com/Iconmind/iconmind) licensed under the
+  [MIT](https://github.com/Iconmind/iconmind/blob/main/LICENSE)
