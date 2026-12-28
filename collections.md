@@ -457,3 +457,5 @@
   [MIT](https://github.com/kubai087/kubai-icons/blob/main/licenses/LICENSE-ICONS)
 - [Iconaut](https://github.com/iconaut-design/icons) licensed under the
   [MIT](https://github.com/iconaut-design/icons/blob/main/LICENSE)
+- [NoviAir Light](https://github.com/Novissium/NoviAir) licensed under the
+  [CC-BY-4.0](https://github.com/Novissium/NoviAir/blob/main/LICENSE)
