@@ -453,3 +453,5 @@
   [MIT](https://github.com/glincker/thesvg/blob/main/LICENSE)
 - [Kineticons](https://github.com/fabwaseem/kineticons) licensed under the
   [MIT](https://github.com/fabwaseem/kineticons/blob/main/LICENSE)
+- [Kubai Line](https://github.com/kubai087/kubai-icons) licensed under the
+  [MIT](https://github.com/kubai087/kubai-icons/blob/main/licenses/LICENSE-ICONS)
