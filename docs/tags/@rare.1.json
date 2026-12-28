@@ -1,1476 +1,3027 @@
 {
-	"tone": [
-		"keyline-icons/sharp-twotone#3-2257058",
-		"keyline-icons/twotone#3-2657653"
-	],
-	"vent": [
-		"keyline-icons/duotone#4738-5358",
-		"keyline-icons/filled#4702-5448",
-		"keyline-icons/sharp-duotone#4249-4875",
-		"keyline-icons/sharp-filled#3974-4639",
-		"keyline-icons/sharp-stroke#4009-4462",
-		"keyline-icons/sharp-twotone#4377-5043",
-		"keyline-icons/stroke#4431-4967",
-		"keyline-icons/twotone#4813-5562"
-	],
-	"grave": [
-		"keyline-icons/duotone#1865-2141",
-		"keyline-icons/filled#1716-1992",
-		"keyline-icons/sharp-duotone#1688-1983",
-		"keyline-icons/sharp-filled#1592-1887",
-		"keyline-icons/sharp-stroke#1606-1901",
-		"keyline-icons/sharp-twotone#1671-1975",
-		"keyline-icons/stroke#1716-1992",
-		"keyline-icons/twotone#1795-2080"
-	],
-	"accent": [
-		"keyline-icons/duotone#1865-2141",
-		"keyline-icons/filled#1716-1992",
-		"keyline-icons/sharp-duotone#1688-1983",
-		"keyline-icons/sharp-filled#1592-1887",
-		"keyline-icons/sharp-stroke#1606-1901",
-		"keyline-icons/sharp-twotone#1671-1975",
-		"keyline-icons/stroke#1716-1992",
-		"keyline-icons/twotone#1795-2080"
-	],
-	"rb": [
-		"keyline-icons/duotone#892798-893766",
-		"keyline-icons/filled#904798-905775",
-		"keyline-icons/sharp-duotone#800150-801231",
-		"keyline-icons/sharp-filled#767751-768652",
-		"keyline-icons/sharp-stroke#570422-571117",
-		"keyline-icons/sharp-twotone#849559-850475",
-		"keyline-icons/stroke#654943-655688",
-		"keyline-icons/twotone#978648-979653"
-	],
-	"sh": [
-		"keyline-icons/duotone#894548-895398",
-		"keyline-icons/filled#906586-907445",
-		"keyline-icons/sharp-duotone#801965-803006",
-		"keyline-icons/sharp-filled#769440-770301",
-		"keyline-icons/sharp-stroke#571581-572236",
-		"keyline-icons/sharp-twotone#851264-852140",
-		"keyline-icons/stroke#656214-656841",
-		"keyline-icons/twotone#980517-981404"
-	],
-	"d4": [
-		"keyline-icons/duotone#759735-760247",
-		"keyline-icons/filled#764371-765529",
-		"keyline-icons/sharp-duotone#671358-671724",
-		"keyline-icons/sharp-filled#645178-645921",
-		"keyline-icons/sharp-stroke#482256-482593",
-		"keyline-icons/sharp-twotone#719186-719888",
-		"keyline-icons/stroke#556727-557196",
-		"keyline-icons/twotone#832321-833174"
-	],
-	"d8": [
-		"keyline-icons/duotone#760251-760927",
-		"keyline-icons/filled#765533-766187",
-		"keyline-icons/sharp-duotone#671728-672072",
-		"keyline-icons/sharp-filled#645925-646613",
-		"keyline-icons/sharp-stroke#482597-482955",
-		"keyline-icons/sharp-twotone#719892-720738",
-		"keyline-icons/stroke#557200-557876",
-		"keyline-icons/twotone#833178-834322"
-	],
-	"bra": [
-		"keyline-icons/duotone#260076-260898",
-		"keyline-icons/filled#261612-262411",
-		"keyline-icons/sharp-duotone#234099-234920",
-		"keyline-icons/sharp-filled#222436-223234",
-		"keyline-icons/sharp-stroke#167964-168533",
-		"keyline-icons/sharp-twotone#258639-259731",
-		"keyline-icons/stroke#197115-197637",
-		"keyline-icons/twotone#302216-303275"
-	],
-	"aac": [
-		"keyline-icons/duotone#850117-851104",
-		"keyline-icons/filled#860557-861553",
-		"keyline-icons/sharp-duotone#750706-751851",
-		"keyline-icons/sharp-filled#727071-728036",
-		"keyline-icons/sharp-stroke#540927-541686",
-		"keyline-icons/sharp-twotone#807568-808548",
-		"keyline-icons/stroke#623221-623985",
-		"keyline-icons/twotone#933155-934179"
-	],
-	"mov": [
-		"keyline-icons/duotone#879536-880450",
-		"keyline-icons/filled#891218-892141",
-		"keyline-icons/sharp-duotone#785293-786333",
-		"keyline-icons/sharp-filled#755240-756100",
-		"keyline-icons/sharp-stroke#561299-561953",
-		"keyline-icons/sharp-twotone#836651-837526",
-		"keyline-icons/stroke#644929-645620",
-		"keyline-icons/twotone#964366-965317"
-	],
-	"exe": [
-		"keyline-icons/duotone#865683-866480",
-		"keyline-icons/filled#877440-878246",
-		"keyline-icons/sharp-duotone#769289-770210",
-		"keyline-icons/sharp-filled#742181-742922",
-		"keyline-icons/sharp-stroke#551686-552221",
-		"keyline-icons/sharp-twotone#823277-824033",
-		"keyline-icons/stroke#634772-635346",
-		"keyline-icons/twotone#949916-950750"
-	],
-	"d10": [
-		"keyline-icons/duotone#757183-757900",
-		"keyline-icons/filled#760453-761178",
-		"keyline-icons/sharp-duotone#669894-670283",
-		"keyline-icons/sharp-filled#640661-641833",
-		"keyline-icons/sharp-stroke#480879-481239",
-		"keyline-icons/sharp-twotone#716101-716957",
-		"keyline-icons/stroke#554304-554978",
-		"keyline-icons/twotone#828329-829458"
-	],
-	"otf": [
-		"keyline-icons/duotone#882856-883773",
-		"keyline-icons/filled#894783-895709",
-		"keyline-icons/sharp-duotone#788892-789923",
-		"keyline-icons/sharp-filled#758360-759211",
-		"keyline-icons/sharp-stroke#563565-564210",
-		"keyline-icons/sharp-twotone#839767-840633",
-		"keyline-icons/stroke#647458-648152",
-		"keyline-icons/twotone#967911-968865"
-	],
-	"mp4": [
-		"keyline-icons/duotone#881399-882249",
-		"keyline-icons/filled#893099-893958",
-		"keyline-icons/sharp-duotone#787413-788370",
-		"keyline-icons/sharp-filled#757000-757777",
-		"keyline-icons/sharp-stroke#562647-563218",
-		"keyline-icons/sharp-twotone#838441-839233",
-		"keyline-icons/stroke#646346-646973",
-		"keyline-icons/twotone#966303-967190"
-	],
-	"m4p": [
-		"keyline-icons/duotone#876427-877273",
-		"keyline-icons/filled#888084-888939",
-		"keyline-icons/sharp-duotone#781640-782596",
-		"keyline-icons/sharp-filled#752351-753127",
-		"keyline-icons/sharp-stroke#559308-559878",
-		"keyline-icons/sharp-twotone#833672-834463",
-		"keyline-icons/stroke#642743-643366",
-		"keyline-icons/twotone#961078-961961"
-	],
-	"ttf": [
-		"keyline-icons/duotone#905480-906243",
-		"keyline-icons/filled#919286-920058",
-		"keyline-icons/sharp-duotone#813530-814401",
-		"keyline-icons/sharp-filled#779959-780650",
-		"keyline-icons/sharp-stroke#579251-579736",
-		"keyline-icons/sharp-twotone#861306-862012",
-		"keyline-icons/stroke#665201-665741",
-		"keyline-icons/twotone#992010-992810"
-	],
-	"tsx": [
-		"keyline-icons/duotone#904551-905476",
-		"keyline-icons/filled#918348-919282",
-		"keyline-icons/sharp-duotone#812442-813526",
-		"keyline-icons/sharp-filled#779051-779955",
-		"keyline-icons/sharp-stroke#578549-579247",
-		"keyline-icons/sharp-twotone#860383-861302",
-		"keyline-icons/stroke#664495-665197",
-		"keyline-icons/twotone#991044-992006"
-	],
-	"wav": [
-		"keyline-icons/duotone#909173-909946",
-		"keyline-icons/filled#923072-923854",
-		"keyline-icons/sharp-duotone#817700-818614",
-		"keyline-icons/sharp-filled#783253-783987",
-		"keyline-icons/sharp-stroke#581239-581767",
-		"keyline-icons/sharp-twotone#864609-865358",
-		"keyline-icons/stroke#667865-668415",
-		"keyline-icons/twotone#996036-996846"
-	],
-	"bmp": [
-		"keyline-icons/duotone#855811-856829",
-		"keyline-icons/filled#866551-867578",
-		"keyline-icons/sharp-duotone#757897-759019",
-		"keyline-icons/sharp-filled#732554-733496",
-		"keyline-icons/sharp-stroke#544373-545109",
-		"keyline-icons/sharp-twotone#813355-814312",
-		"keyline-icons/stroke#627031-627826",
-		"keyline-icons/twotone#939371-940426"
-	],
-	"d12": [
-		"keyline-icons/duotone#757904-758947",
-		"keyline-icons/filled#761182-762312",
-		"keyline-icons/sharp-duotone#670287-670902",
-		"keyline-icons/sharp-filled#641837-643580",
-		"keyline-icons/sharp-stroke#481243-481829",
-		"keyline-icons/sharp-twotone#716961-718271",
-		"keyline-icons/stroke#554982-555982",
-		"keyline-icons/twotone#829462-831108"
-	],
-	"bee": [
-		"keyline-icons/duotone#157110-158350",
-		"keyline-icons/filled#159978-163953",
-		"keyline-icons/sharp-duotone#140751-142048",
-		"keyline-icons/sharp-filled#134544-138466",
-		"keyline-icons/sharp-stroke#112284-113076",
-		"keyline-icons/sharp-twotone#158769-160221",
-		"keyline-icons/stroke#130430-131121",
-		"keyline-icons/twotone#187209-188560"
-	],
-	"d20": [
-		"keyline-icons/duotone#758951-759731",
-		"keyline-icons/filled#762316-764367",
-		"keyline-icons/sharp-duotone#670906-671354",
-		"keyline-icons/sharp-filled#643584-645174",
-		"keyline-icons/sharp-stroke#481833-482252",
-		"keyline-icons/sharp-twotone#718275-719182",
-		"keyline-icons/stroke#555986-556723",
-		"keyline-icons/twotone#831112-832317"
-	],
-	"psd": [
-		"keyline-icons/duotone#889037-890127",
-		"keyline-icons/filled#900981-902080",
-		"keyline-icons/sharp-duotone#795762-797003",
-		"keyline-icons/sharp-filled#764083-765144",
-		"keyline-icons/sharp-stroke#567740-568595",
-		"keyline-icons/sharp-twotone#845845-846921",
-		"keyline-icons/stroke#652151-653018",
-		"keyline-icons/twotone#974694-975821"
-	],
-	"tiff": [
-		"keyline-icons/duotone#903743-904547",
-		"keyline-icons/filled#917531-918344",
-		"keyline-icons/sharp-duotone#811529-812438",
-		"keyline-icons/sharp-filled#778318-779047",
-		"keyline-icons/sharp-stroke#578022-578545",
-		"keyline-icons/sharp-twotone#859635-860379",
-		"keyline-icons/stroke#663910-664491",
-		"keyline-icons/twotone#990199-991040"
-	],
-	"hood": [
-		"keyline-icons/duotone#648244-648883",
-		"keyline-icons/filled#653368-653981",
-		"keyline-icons/sharp-duotone#571469-571958",
-		"keyline-icons/sharp-filled#548255-548725",
-		"keyline-icons/sharp-stroke#426792-427100",
-		"keyline-icons/sharp-twotone#625432-626053",
-		"keyline-icons/stroke#486579-487148",
-		"keyline-icons/twotone#719311-720214"
-	],
-	"heic": [
-		"keyline-icons/duotone#867353-868368",
-		"keyline-icons/filled#879128-880152",
-		"keyline-icons/sharp-duotone#771212-772385",
-		"keyline-icons/sharp-filled#743744-744737",
-		"keyline-icons/sharp-stroke#552837-553624",
-		"keyline-icons/sharp-twotone#824870-825878",
-		"keyline-icons/stroke#635996-636788",
-		"keyline-icons/twotone#951660-952712"
-	],
-	"bunk": [
-		"keyline-icons/duotone#154284-155075",
-		"keyline-icons/filled#157736-158512",
-		"keyline-icons/sharp-duotone#138075-138803",
-		"keyline-icons/sharp-filled#132477-133211",
-		"keyline-icons/sharp-stroke#110852-111295",
-		"keyline-icons/sharp-twotone#156233-156997",
-		"keyline-icons/stroke#128587-129057",
-		"keyline-icons/twotone#184268-185074"
-	],
-	"yml": [
-		"keyline-icons/duotone#912229-912989",
-		"keyline-icons/filled#926156-926925",
-		"keyline-icons/sharp-duotone#821426-822302",
-		"keyline-icons/sharp-filled#786215-786911",
-		"keyline-icons/sharp-stroke#583303-583793",
-		"keyline-icons/sharp-twotone#867661-868372",
-		"keyline-icons/stroke#670001-670538",
-		"keyline-icons/twotone#999274-1000071"
-	],
-	"rofl": [
-		"keyline-icons/duotone#830620-831766",
-		"keyline-icons/filled#835484-836587",
-		"keyline-icons/sharp-duotone#735184-736448",
-		"keyline-icons/sharp-filled#707383-708603",
-		"keyline-icons/sharp-stroke#531768-532697",
-		"keyline-icons/sharp-twotone#789411-791095",
-		"keyline-icons/stroke#611056-612012",
-		"keyline-icons/twotone#910100-911734"
-	],
-	"axes": [
-		"keyline-icons/duotone#418110-420430",
-		"keyline-icons/filled#419532-421701",
-		"keyline-icons/sharp-duotone#361441-363231",
-		"keyline-icons/sharp-filled#346531-348170",
-		"keyline-icons/sharp-stroke#257508-259147",
-		"keyline-icons/sharp-twotone#393130-394938",
-		"keyline-icons/stroke#308389-310558",
-		"keyline-icons/twotone#465710-468048"
-	],
-	"beef": [
-		"keyline-icons/duotone#158354-159863",
-		"keyline-icons/filled#163957-165490",
-		"keyline-icons/sharp-duotone#142052-143492",
-		"keyline-icons/sharp-filled#138470-139839",
-		"keyline-icons/sharp-stroke#113080-114064",
-		"keyline-icons/sharp-twotone#160225-161734",
-		"keyline-icons/stroke#131125-132160",
-		"keyline-icons/twotone#188564-190153"
-	],
-	"colon": [
-		"keyline-icons/duotone#633639-634083",
-		"keyline-icons/filled#639462-639906",
-		"keyline-icons/sharp-duotone#557770-558214",
-		"keyline-icons/sharp-filled#535111-535555",
-		"keyline-icons/sharp-stroke#418649-419093",
-		"keyline-icons/sharp-twotone#612473-612926",
-		"keyline-icons/stroke#476583-477027",
-		"keyline-icons/twotone#703997-704450"
-	],
-	"brace": [
-		"keyline-icons/duotone#260902-261957",
-		"keyline-icons/filled#262415-263470",
-		"keyline-icons/sharp-duotone#234924-235531",
-		"keyline-icons/sharp-filled#223238-223845",
-		"keyline-icons/sharp-stroke#168537-169144",
-		"keyline-icons/sharp-twotone#259735-260360",
-		"keyline-icons/stroke#197641-198696",
-		"keyline-icons/twotone#303279-304352"
-	],
-	"marks": [
-		"keyline-icons/duotone#681272-681805",
-		"keyline-icons/filled#684526-685038",
-		"keyline-icons/sharp-duotone#599731-600263",
-		"keyline-icons/sharp-filled#572994-573505",
-		"keyline-icons/sharp-stroke#445740-446093",
-		"keyline-icons/sharp-twotone#653592-654158",
-		"keyline-icons/stroke#510164-510618",
-		"keyline-icons/twotone#753175-753842"
-	],
-	"comma": [
-		"keyline-icons/duotone#635554-636008",
-		"keyline-icons/filled#641133-641587",
-		"keyline-icons/sharp-duotone#559682-560151",
-		"keyline-icons/sharp-filled#536782-537251",
-		"keyline-icons/sharp-stroke#420033-420502",
-		"keyline-icons/sharp-twotone#614492-614970",
-		"keyline-icons/stroke#478260-478714",
-		"keyline-icons/twotone#706323-706786"
-	],
-	"cuboid": [
-		"keyline-icons/duotone#688165-688832",
-		"keyline-icons/filled#691810-692330",
-		"keyline-icons/sharp-duotone#604997-605664",
-		"keyline-icons/sharp-filled#578879-579399",
-		"keyline-icons/sharp-stroke#450098-450412",
-		"keyline-icons/sharp-twotone#659724-660381",
-		"keyline-icons/stroke#515483-515915",
-		"keyline-icons/twotone#760626-761401"
-	],
-	"decker": [
-		"keyline-icons/duotone#312566-313659",
-		"keyline-icons/filled#315493-316337",
-		"keyline-icons/sharp-duotone#274587-275579",
-		"keyline-icons/sharp-filled#261703-262451",
-		"keyline-icons/sharp-stroke#198158-198817",
-		"keyline-icons/sharp-twotone#304749-305733",
-		"keyline-icons/stroke#232202-233034",
-		"keyline-icons/twotone#355806-357029"
-	],
-	"cooker": [
-		"keyline-icons/duotone#648244-648883",
-		"keyline-icons/filled#653368-653981",
-		"keyline-icons/sharp-duotone#571469-571958",
-		"keyline-icons/sharp-filled#548255-548725",
-		"keyline-icons/sharp-stroke#426792-427100",
-		"keyline-icons/sharp-twotone#625432-626053",
-		"keyline-icons/stroke#486579-487148",
-		"keyline-icons/twotone#719311-720214"
-	],
-	"fading": [
-		"keyline-icons/duotone#572673-573213",
-		"keyline-icons/filled#581098-581595",
-		"keyline-icons/sharp-duotone#504506-505116",
-		"keyline-icons/sharp-filled#484579-485146",
-		"keyline-icons/sharp-stroke#377898-378479",
-		"keyline-icons/sharp-twotone#554909-555528",
-		"keyline-icons/stroke#434569-435066",
-		"keyline-icons/twotone#640627-641176"
-	],
-	"hill": [
-		"keyline-icons/duotone#934205-935069",
-		"keyline-icons/filled#948360-949180",
-		"keyline-icons/sharp-duotone#839964-840715",
-		"keyline-icons/sharp-filled#803499-804297",
-		"keyline-icons/sharp-stroke#595459-595808",
-		"keyline-icons/sharp-twotone#886607-887526",
-		"keyline-icons/stroke#685192-685940",
-		"keyline-icons/twotone#1022849-1024188"
-	],
-	"kettle": [
-		"keyline-icons/duotone#799544-801423",
-		"keyline-icons/filled#802126-803977",
-		"keyline-icons/sharp-duotone#706512-707602",
-		"keyline-icons/sharp-filled#678906-679975",
-		"keyline-icons/sharp-stroke#508860-509383",
-		"keyline-icons/sharp-twotone#757389-758416",
-		"keyline-icons/stroke#586576-587155",
-		"keyline-icons/twotone#875186-876407"
-	],
-	"chamfer": [
-		"keyline-icons/duotone#659092-659453",
-		"keyline-icons/filled#665443-665804",
-		"keyline-icons/sharp-duotone#580220-580492",
-		"keyline-icons/sharp-filled#557263-557535",
-		"keyline-icons/sharp-stroke#432342-432614",
-		"keyline-icons/sharp-twotone#635097-635378",
-		"keyline-icons/stroke#493924-494285",
-		"keyline-icons/twotone#731340-731710"
-	],
-	"complex": [
-		"keyline-icons/duotone#307885-308818",
-		"keyline-icons/filled#310217-311087",
-		"keyline-icons/sharp-duotone#271355-272062",
-		"keyline-icons/sharp-filled#258806-259450",
-		"keyline-icons/sharp-stroke#196261-196762",
-		"keyline-icons/sharp-twotone#301177-302034",
-		"keyline-icons/stroke#229672-230299",
-		"keyline-icons/twotone#351123-352106"
-	],
-	"subtask": [
-		"keyline-icons/duotone#742840-743475",
-		"keyline-icons/filled#746228-746856",
-		"keyline-icons/sharp-duotone#655908-656513",
-		"keyline-icons/sharp-filled#626970-627568",
-		"keyline-icons/sharp-stroke#470269-470609",
-		"keyline-icons/sharp-twotone#699337-700019",
-		"keyline-icons/stroke#540268-540844",
-		"keyline-icons/twotone#808254-809172"
-	],
-	"drafting": [
-		"keyline-icons/duotone#772919-773532",
-		"keyline-icons/filled#777734-778290",
-		"keyline-icons/sharp-duotone#683126-683785",
-		"keyline-icons/sharp-filled#656949-657551",
-		"keyline-icons/sharp-stroke#491202-491749",
-		"keyline-icons/sharp-twotone#731707-732445",
-		"keyline-icons/stroke#566750-567251",
-		"keyline-icons/twotone#845995-846687"
-	],
-	"stored": [
-		"keyline-icons/duotone#961765-962266",
-		"keyline-icons/filled#974917-975402",
-		"keyline-icons/sharp-duotone#863416-863917",
-		"keyline-icons/sharp-filled#827164-827650",
-		"keyline-icons/sharp-stroke#608429-608930",
-		"keyline-icons/sharp-twotone#913611-914459",
-		"keyline-icons/stroke#702962-703463",
-		"keyline-icons/twotone#1056822-1057669"
-	],
-	"clarinet": [
-		"keyline-icons/duotone#548440-549468",
-		"keyline-icons/filled#553741-554746",
-		"keyline-icons/sharp-duotone#481870-482838",
-		"keyline-icons/sharp-filled#464298-465243",
-		"keyline-icons/sharp-stroke#363025-363580",
-		"keyline-icons/sharp-twotone#531442-532675",
-		"keyline-icons/stroke#417281-417908",
-		"keyline-icons/twotone#613519-614915"
-	],
-	"beehouse": [
-		"keyline-icons/duotone#159867-160721",
-		"keyline-icons/filled#165494-166411",
-		"keyline-icons/sharp-duotone#143496-144322",
-		"keyline-icons/sharp-filled#139843-140694",
-		"keyline-icons/sharp-stroke#114068-114476",
-		"keyline-icons/sharp-twotone#161738-162604",
-		"keyline-icons/stroke#132164-132630",
-		"keyline-icons/twotone#190157-191068"
-	],
-	"facemask": [
-		"keyline-icons/duotone#838391-839919",
-		"keyline-icons/filled#848357-849831",
-		"keyline-icons/sharp-duotone#742617-743391",
-		"keyline-icons/sharp-filled#718725-719435",
-		"keyline-icons/sharp-stroke#536847-537291",
-		"keyline-icons/sharp-twotone#798090-798946",
-		"keyline-icons/stroke#617469-618145",
-		"keyline-icons/twotone#920561-921742"
-	],
-	"playhead": [
-		"keyline-icons/duotone#614135-614630",
-		"keyline-icons/filled#620831-621303",
-		"keyline-icons/sharp-duotone#543793-544327",
-		"keyline-icons/sharp-filled#521732-522243",
-		"keyline-icons/sharp-stroke#411021-411474",
-		"keyline-icons/sharp-twotone#598118-598770",
-		"keyline-icons/stroke#468041-468455",
-		"keyline-icons/twotone#685074-685687"
-	],
-	"director": [
-		"keyline-icons/duotone#761847-762391",
-		"keyline-icons/filled#767029-767471",
-		"keyline-icons/sharp-duotone#673052-673611",
-		"keyline-icons/sharp-filled#647515-647972",
-		"keyline-icons/sharp-stroke#483801-484131",
-		"keyline-icons/sharp-twotone#721795-722283",
-		"keyline-icons/stroke#558662-559024",
-		"keyline-icons/twotone#835319-835839"
-	],
-	"nor": [
-		"keyline-icons/duotone#1012292-1013234",
-		"keyline-icons/filled#1022352-1023317",
-		"keyline-icons/sharp-duotone#904736-905688",
-		"keyline-icons/sharp-filled#868284-869259",
-		"keyline-icons/sharp-stroke#637200-637729",
-		"keyline-icons/sharp-twotone#962032-963228",
-		"keyline-icons/stroke#740459-741268",
-		"keyline-icons/twotone#1117863-1119329"
-	],
-	"fractured": [
-		"keyline-icons/duotone#200349-202102",
-		"keyline-icons/filled#204895-206627",
-		"keyline-icons/sharp-duotone#180391-182139",
-		"keyline-icons/sharp-filled#174758-176485",
-		"keyline-icons/sharp-stroke#138274-139447",
-		"keyline-icons/sharp-twotone#203586-206190",
-		"keyline-icons/stroke#159410-160752",
-		"keyline-icons/twotone#237015-239792"
-	],
-	"conical": [
-		"keyline-icons/duotone#946709-950061",
-		"keyline-icons/filled#960840-963596",
-		"keyline-icons/sharp-duotone#850991-853884",
-		"keyline-icons/sharp-filled#814621-817000",
-		"keyline-icons/sharp-stroke#601349-602719",
-		"keyline-icons/sharp-twotone#898886-901440",
-		"keyline-icons/stroke#692290-694157",
-		"keyline-icons/twotone#1037252-1040476"
-	],
-	"xor": [
-		"keyline-icons/duotone#1015815-1016742",
-		"keyline-icons/filled#1025967-1026917",
-		"keyline-icons/sharp-duotone#908293-909239",
-		"keyline-icons/sharp-filled#871933-872902",
-		"keyline-icons/sharp-stroke#639188-639711",
-		"keyline-icons/sharp-twotone#966359-967450",
-		"keyline-icons/stroke#743503-744297",
-		"keyline-icons/twotone#1123221-1124572"
-	],
-	"tri": [
-		"keyline-icons/duotone#1010430-1011048",
-		"keyline-icons/filled#1020421-1021062",
-		"keyline-icons/sharp-duotone#902939-903553",
-		"keyline-icons/sharp-filled#866418-867055",
-		"keyline-icons/sharp-stroke#636139-636452",
-		"keyline-icons/sharp-twotone#959905-960544",
-		"keyline-icons/stroke#738896-739434",
-		"keyline-icons/twotone#1115190-1116057"
-	],
-	"drumstick": [
-		"keyline-icons/duotone#780998-782659",
-		"keyline-icons/filled#785712-786669",
-		"keyline-icons/sharp-duotone#689456-690493",
-		"keyline-icons/sharp-filled#662980-663752",
-		"keyline-icons/sharp-stroke#495616-496642",
-		"keyline-icons/sharp-twotone#739971-741633",
-		"keyline-icons/stroke#571564-572648",
-		"keyline-icons/twotone#856003-857765"
-	],
-	"successor": [
-		"keyline-icons/duotone#743479-744132",
-		"keyline-icons/filled#746860-747506",
-		"keyline-icons/sharp-duotone#656517-657158",
-		"keyline-icons/sharp-filled#627572-628206",
-		"keyline-icons/sharp-stroke#470613-470989",
-		"keyline-icons/sharp-twotone#700023-700738",
-		"keyline-icons/stroke#540848-541436",
-		"keyline-icons/twotone#809176-810103"
-	],
-	"frying": [
-		"keyline-icons/duotone#989155-990477",
-		"keyline-icons/filled#1001574-1002833",
-		"keyline-icons/sharp-duotone#887733-889055",
-		"keyline-icons/sharp-filled#850528-851787",
-		"keyline-icons/sharp-stroke#625312-626557",
-		"keyline-icons/sharp-twotone#942465-944177",
-		"keyline-icons/stroke#725058-726334",
-		"keyline-icons/twotone#1092386-1094099"
-	],
-	"frustrated": [
-		"keyline-icons/duotone#826074-826629",
-		"keyline-icons/filled#830214-831342",
-		"keyline-icons/sharp-duotone#730809-731387",
-		"keyline-icons/sharp-filled#703117-703834",
-		"keyline-icons/sharp-stroke#528706-529165",
-		"keyline-icons/sharp-twotone#783943-784639",
-		"keyline-icons/stroke#607899-608321",
-		"keyline-icons/twotone#904457-905130"
-	],
-	"dishwasher": [
-		"keyline-icons/duotone#763058-763681",
-		"keyline-icons/filled#768727-769331",
-		"keyline-icons/sharp-duotone#674307-674959",
-		"keyline-icons/sharp-filled#649119-649752",
-		"keyline-icons/sharp-stroke#484708-485135",
-		"keyline-icons/sharp-twotone#723097-723737",
-		"keyline-icons/stroke#559572-560134",
-		"keyline-icons/twotone#836624-837399"
-	],
-	"nand": [
-		"keyline-icons/duotone#1011648-1012288",
-		"keyline-icons/filled#1021685-1022348",
-		"keyline-icons/sharp-duotone#904148-904732",
-		"keyline-icons/sharp-filled#867673-868280",
-		"keyline-icons/sharp-stroke#636747-637196",
-		"keyline-icons/sharp-twotone#961164-962028",
-		"keyline-icons/stroke#739954-740455",
-		"keyline-icons/twotone#1116906-1117859"
-	],
-	"xnor": [
-		"keyline-icons/duotone#1014776-1015811",
-		"keyline-icons/filled#1024905-1025963",
-		"keyline-icons/sharp-duotone#907235-908289",
-		"keyline-icons/sharp-filled#870852-871929",
-		"keyline-icons/sharp-stroke#638553-639184",
-		"keyline-icons/sharp-twotone#965057-966355",
-		"keyline-icons/stroke#742597-743499",
-		"keyline-icons/twotone#1121658-1123217"
-	],
-	"predecessor": [
-		"keyline-icons/duotone#741342-742002",
-		"keyline-icons/filled#744744-745397",
-		"keyline-icons/sharp-duotone#654479-655126",
-		"keyline-icons/sharp-filled#625555-626195",
-		"keyline-icons/sharp-stroke#469486-469868",
-		"keyline-icons/sharp-twotone#697724-698445",
-		"keyline-icons/stroke#538902-539497",
-		"keyline-icons/twotone#806060-806994"
-	],
-	"3x2": [
-		"keyline-icons/duotone#1079425-1079901",
-		"keyline-icons/filled#1099076-1099532",
-		"keyline-icons/sharp-duotone#967811-968292",
-		"keyline-icons/sharp-filled#939300-939756",
-		"keyline-icons/sharp-stroke#681441-681743",
-		"keyline-icons/sharp-twotone#1036187-1036702",
-		"keyline-icons/stroke#790834-791227",
-		"keyline-icons/twotone#1203223-1203827"
-	],
-	"connections": [
-		"keyline-icons/duotone#644270-645165",
-		"keyline-icons/filled#649738-650612",
-		"keyline-icons/sharp-duotone#567734-568628",
-		"keyline-icons/sharp-filled#544803-545676",
-		"keyline-icons/sharp-stroke#424539-425271",
-		"keyline-icons/sharp-twotone#621657-622999",
-		"keyline-icons/stroke#483580-484313",
-		"keyline-icons/twotone#714606-715949"
-	],
-	"2x3": [
-		"keyline-icons/duotone#1078945-1079421",
-		"keyline-icons/filled#1098616-1099072",
-		"keyline-icons/sharp-duotone#967326-967807",
-		"keyline-icons/sharp-filled#938840-939296",
-		"keyline-icons/sharp-stroke#681135-681437",
-		"keyline-icons/sharp-twotone#1035668-1036183",
-		"keyline-icons/stroke#790437-790830",
-		"keyline-icons/twotone#1202615-1203219"
-	],
-	"flashcards": [
-		"keyline-icons/duotone#944090-944731",
-		"keyline-icons/filled#958326-958944",
-		"keyline-icons/sharp-duotone#848826-849343",
-		"keyline-icons/sharp-filled#812561-813055",
-		"keyline-icons/sharp-stroke#600009-600333",
-		"keyline-icons/sharp-twotone#896572-897121",
-		"keyline-icons/stroke#690545-691093",
-		"keyline-icons/twotone#1034331-1035104"
-	],
-	"terminator": [
-		"keyline-icons/duotone#962270-962632",
-		"keyline-icons/filled#975406-975804",
-		"keyline-icons/sharp-duotone#863921-864282",
-		"keyline-icons/sharp-filled#827654-828052",
-		"keyline-icons/sharp-stroke#608934-609295",
-		"keyline-icons/sharp-twotone#914463-915084",
-		"keyline-icons/stroke#703467-703829",
-		"keyline-icons/twotone#1057673-1058295"
-	],
-	"swallowtail": [
-		"keyline-icons/duotone#936518-937275",
-		"keyline-icons/filled#950580-951314",
-		"keyline-icons/sharp-duotone#841797-842368",
-		"keyline-icons/sharp-filled#805538-806086",
-		"keyline-icons/sharp-stroke#596419-596727",
-		"keyline-icons/sharp-twotone#888610-889219",
-		"keyline-icons/stroke#686587-687038",
-		"keyline-icons/twotone#1025416-1026353"
-	],
-	"gearbox": [
-		"keyline-icons/duotone#1025753-1026295",
-		"keyline-icons/filled#1034299-1034818",
-		"keyline-icons/sharp-duotone#918174-918715",
-		"keyline-icons/sharp-filled#880211-880729",
-		"keyline-icons/sharp-stroke#646595-647001",
-		"keyline-icons/sharp-twotone#976493-977127",
-		"keyline-icons/stroke#751356-751763",
-		"keyline-icons/twotone#1134055-1134690"
-	],
-	"grape": [
-		"keyline-icons/duotone#1074448-1076422",
-		"keyline-icons/filled#1093621-1095873",
-		"keyline-icons/sharp-duotone#963485-965082",
-		"keyline-icons/sharp-filled#934317-936055",
-		"keyline-icons/sharp-stroke#678298-679227",
-		"keyline-icons/sharp-twotone#1031094-1032611",
-		"keyline-icons/stroke#787149-788152",
-		"keyline-icons/twotone#1197280-1198959"
-	],
-	"approximately": [
-		"keyline-icons/duotone#802140-803226",
-		"keyline-icons/filled#804979-806065",
-		"keyline-icons/sharp-duotone#708428-709652",
-		"keyline-icons/sharp-filled#680864-682088",
-		"keyline-icons/sharp-stroke#510038-511262",
-		"keyline-icons/sharp-twotone#759272-760514",
-		"keyline-icons/stroke#587825-588911",
-		"keyline-icons/twotone#877248-878352"
-	],
-	"thumbnails": [
-		"keyline-icons/duotone#997094-997607",
-		"keyline-icons/filled#1009176-1009668",
-		"keyline-icons/sharp-duotone#894235-894746",
-		"keyline-icons/sharp-filled#856751-857241",
-		"keyline-icons/sharp-stroke#630482-630814",
-		"keyline-icons/sharp-twotone#949706-950251",
-		"keyline-icons/stroke#731238-731672",
-		"keyline-icons/twotone#1101064-1101711"
-	],
-	"iv": [
-		"keyline-icons/duotone#1265503-1266607",
-		"keyline-icons/filled#1287019-1287930",
-		"keyline-icons/sharp-duotone#1124409-1125094",
-		"keyline-icons/sharp-filled#1089832-1090597",
-		"keyline-icons/sharp-stroke#786678-787180",
-		"keyline-icons/sharp-twotone#1204395-1205100",
-		"keyline-icons/stroke#922575-923184",
-		"keyline-icons/twotone#1410221-1411049"
-	],
-	"masonry": [
-		"keyline-icons/duotone#1085057-1085558",
-		"keyline-icons/filled#1104554-1104974",
-		"keyline-icons/sharp-duotone#973407-973907",
-		"keyline-icons/sharp-filled#944735-945155",
-		"keyline-icons/sharp-stroke#686340-686661",
-		"keyline-icons/sharp-twotone#1043588-1044122",
-		"keyline-icons/stroke#796058-796480",
-		"keyline-icons/twotone#1210941-1211576"
-	],
-	"gripper": [
-		"keyline-icons/duotone#1095837-1096463",
-		"keyline-icons/filled#1114933-1115536",
-		"keyline-icons/sharp-duotone#982880-983422",
-		"keyline-icons/sharp-filled#954233-954752",
-		"keyline-icons/sharp-stroke#692876-693339",
-		"keyline-icons/sharp-twotone#1053183-1053843",
-		"keyline-icons/stroke#804448-804995",
-		"keyline-icons/twotone#1222324-1223068"
-	],
-	"directional": [
-		"keyline-icons/duotone#999103-1000455",
-		"keyline-icons/filled#1011086-1012260",
-		"keyline-icons/sharp-duotone#896215-896578",
-		"keyline-icons/sharp-filled#858647-859819",
-		"keyline-icons/sharp-stroke#631740-632103",
-		"keyline-icons/sharp-twotone#951825-953262",
-		"keyline-icons/stroke#732916-734268",
-		"keyline-icons/twotone#1103627-1106055"
-	],
-	"puck": [
-		"keyline-icons/duotone#1177659-1178786",
-		"keyline-icons/filled#1200458-1201627",
-		"keyline-icons/sharp-duotone#1054048-1055175",
-		"keyline-icons/sharp-filled#1022770-1023939",
-		"keyline-icons/sharp-stroke#741041-741478",
-		"keyline-icons/sharp-twotone#1134996-1135991",
-		"keyline-icons/stroke#862735-863159",
-		"keyline-icons/twotone#1319209-1320205"
-	],
-	"hazard": [
-		"keyline-icons/duotone#1140429-1141110",
-		"keyline-icons/filled#1164235-1165220",
-		"keyline-icons/sharp-duotone#1021017-1021697",
-		"keyline-icons/sharp-filled#990235-991220",
-		"keyline-icons/sharp-stroke#719688-720299",
-		"keyline-icons/sharp-twotone#1098380-1099246",
-		"keyline-icons/stroke#835924-836536",
-		"keyline-icons/twotone#1275256-1276123"
-	],
-	"homes": [
-		"keyline-icons/duotone#1185927-1186814",
-		"keyline-icons/filled#1209867-1210717",
-		"keyline-icons/sharp-duotone#1061316-1062090",
-		"keyline-icons/sharp-filled#1031525-1032262",
-		"keyline-icons/sharp-stroke#745487-745844",
-		"keyline-icons/sharp-twotone#1143168-1143895",
-		"keyline-icons/stroke#868665-869320",
-		"keyline-icons/twotone#1329508-1330501"
-	],
-	"sixth": [
-		"keyline-icons/duotone#1164784-1165801",
-		"keyline-icons/filled#1188238-1189236",
-		"keyline-icons/sharp-duotone#1042804-1043509",
-		"keyline-icons/sharp-filled#1011868-1012554",
-		"keyline-icons/sharp-stroke#733968-734365",
-		"keyline-icons/sharp-twotone#1121270-1122186",
-		"keyline-icons/stroke#851042-851932",
-		"keyline-icons/twotone#1300167-1301732"
-	],
-	"jerry": [
-		"keyline-icons/duotone#1270135-1272092",
-		"keyline-icons/filled#1290450-1292258",
-		"keyline-icons/sharp-duotone#1128795-1129642",
-		"keyline-icons/sharp-filled#1093342-1094091",
-		"keyline-icons/sharp-stroke#788909-789386",
-		"keyline-icons/sharp-twotone#1208277-1209094",
-		"keyline-icons/stroke#925583-926153",
-		"keyline-icons/twotone#1414614-1415696"
-	],
-	"fixed": [
-		"keyline-icons/duotone#1356288-1356980",
-		"keyline-icons/filled#1373574-1374231",
-		"keyline-icons/sharp-duotone#1204973-1205664",
-		"keyline-icons/sharp-filled#1167121-1167777",
-		"keyline-icons/sharp-stroke#842194-842814",
-		"keyline-icons/sharp-twotone#1288308-1289117",
-		"keyline-icons/stroke#993941-994562",
-		"keyline-icons/twotone#1511970-1512780"
-	],
-	"phi": [
-		"keyline-icons/duotone#1618625-1619093",
-		"keyline-icons/filled#1629317-1629785",
-		"keyline-icons/sharp-duotone#1437967-1438360",
-		"keyline-icons/sharp-filled#1382304-1382697",
-		"keyline-icons/sharp-stroke#998729-999122",
-		"keyline-icons/sharp-twotone#1539694-1540096",
-		"keyline-icons/stroke#1177851-1178319",
-		"keyline-icons/twotone#1804699-1805176"
-	],
-	"iframe": [
-		"keyline-icons/duotone#1223659-1225540",
-		"keyline-icons/filled#1249077-1250753",
-		"keyline-icons/sharp-duotone#1090095-1091565",
-		"keyline-icons/sharp-filled#1058500-1059768",
-		"keyline-icons/sharp-stroke#764536-765228",
-		"keyline-icons/sharp-twotone#1172979-1174051",
-		"keyline-icons/stroke#892240-893316",
-		"keyline-icons/twotone#1369428-1371105"
-	],
-	"sticks": [
-		"keyline-icons/duotone#1178790-1179627",
-		"keyline-icons/filled#1201631-1202445",
-		"keyline-icons/sharp-duotone#1055179-1056067",
-		"keyline-icons/sharp-filled#1023943-1024808",
-		"keyline-icons/sharp-stroke#741482-742205",
-		"keyline-icons/sharp-twotone#1135995-1137086",
-		"keyline-icons/stroke#863163-863918",
-		"keyline-icons/twotone#1320209-1321330"
-	],
-	"guidepoint": [
-		"keyline-icons/duotone#1098835-1103718",
-		"keyline-icons/filled#1117875-1123423",
-		"keyline-icons/sharp-duotone#984927-988371",
-		"keyline-icons/sharp-filled#956254-959437",
-		"keyline-icons/sharp-stroke#694737-697171",
-		"keyline-icons/sharp-twotone#1055700-1060595",
-		"keyline-icons/stroke#806555-809526",
-		"keyline-icons/twotone#1225441-1231195"
-	],
-	"guesthouse": [
-		"keyline-icons/duotone#1097492-1098831",
-		"keyline-icons/filled#1116486-1117871",
-		"keyline-icons/sharp-duotone#984367-984923",
-		"keyline-icons/sharp-filled#955618-956250",
-		"keyline-icons/sharp-stroke#694118-694733",
-		"keyline-icons/sharp-twotone#1054823-1055696",
-		"keyline-icons/stroke#805935-806551",
-		"keyline-icons/twotone#1224225-1225437"
-	],
-	"extend": [
-		"keyline-icons/duotone#1234681-1235781",
-		"keyline-icons/filled#1259402-1260233",
-		"keyline-icons/sharp-duotone#1099956-1100751",
-		"keyline-icons/sharp-filled#1067677-1068323",
-		"keyline-icons/sharp-stroke#770082-770492",
-		"keyline-icons/sharp-twotone#1181268-1181897",
-		"keyline-icons/stroke#900059-900696",
-		"keyline-icons/twotone#1380321-1381177"
-	],
-	"locate": [
-		"keyline-icons/duotone#1356288-1358565",
-		"keyline-icons/filled#1373574-1375629",
-		"keyline-icons/sharp-duotone#1204973-1206961",
-		"keyline-icons/sharp-filled#1167121-1168955",
-		"keyline-icons/sharp-stroke#842194-843824",
-		"keyline-icons/sharp-twotone#1288308-1290612",
-		"keyline-icons/stroke#993941-995523",
-		"keyline-icons/twotone#1511970-1514470"
-	],
-	"fin": [
-		"keyline-icons/duotone#1844063-1845158",
-		"keyline-icons/filled#1846738-1847812",
-		"keyline-icons/sharp-duotone#1624891-1626121",
-		"keyline-icons/sharp-filled#1559894-1561103",
-		"keyline-icons/sharp-stroke#1126266-1127106",
-		"keyline-icons/sharp-twotone#1741421-1742809",
-		"keyline-icons/stroke#1339038-1339922",
-		"keyline-icons/twotone#2049764-2051120"
-	],
-	"headlight": [
-		"keyline-icons/duotone#1144290-1144804",
-		"keyline-icons/filled#1168099-1168628",
-		"keyline-icons/sharp-duotone#1025023-1025507",
-		"keyline-icons/sharp-filled#994245-994731",
-		"keyline-icons/sharp-stroke#723324-723684",
-		"keyline-icons/sharp-twotone#1102644-1103208",
-		"keyline-icons/stroke#839415-839815",
-		"keyline-icons/twotone#1279375-1280016"
-	],
-	"inboxes": [
-		"keyline-icons/duotone#1259323-1260090",
-		"keyline-icons/filled#1281034-1281859",
-		"keyline-icons/sharp-duotone#1118802-1119492",
-		"keyline-icons/sharp-filled#1084877-1085357",
-		"keyline-icons/sharp-stroke#782163-782516",
-		"keyline-icons/sharp-twotone#1198919-1199625",
-		"keyline-icons/stroke#916986-917621",
-		"keyline-icons/twotone#1403655-1404650"
-	],
-	"mails": [
-		"keyline-icons/duotone#1393555-1394185",
-		"keyline-icons/filled#1408436-1409498",
-		"keyline-icons/sharp-duotone#1240506-1241091",
-		"keyline-icons/sharp-filled#1197130-1198040",
-		"keyline-icons/sharp-stroke#861296-861610",
-		"keyline-icons/sharp-twotone#1320679-1321206",
-		"keyline-icons/stroke#1016253-1016747",
-		"keyline-icons/twotone#1548616-1549325"
-	],
-	"kerning": [
-		"keyline-icons/duotone#1272669-1273168",
-		"keyline-icons/filled#1292765-1293221",
-		"keyline-icons/sharp-duotone#1130164-1130628",
-		"keyline-icons/sharp-filled#1094543-1094964",
-		"keyline-icons/sharp-stroke#789819-790254",
-		"keyline-icons/sharp-twotone#1209897-1210327",
-		"keyline-icons/stroke#926694-927150",
-		"keyline-icons/twotone#1416649-1417114"
-	],
-	"skew": [
-		"keyline-icons/duotone#2284105-2285017",
-		"keyline-icons/filled#2286000-2286889",
-		"keyline-icons/sharp-duotone#2009919-2010830",
-		"keyline-icons/sharp-filled#1931808-1932696",
-		"keyline-icons/sharp-stroke#1401615-1402039",
-		"keyline-icons/sharp-twotone#2168571-2169595",
-		"keyline-icons/stroke#1677880-1678711",
-		"keyline-icons/twotone#2558689-2560120"
-	],
-	"hexagons": [
-		"keyline-icons/duotone#1171993-1173351",
-		"keyline-icons/filled#1195211-1196506",
-		"keyline-icons/sharp-duotone#1047976-1049429",
-		"keyline-icons/sharp-filled#1017154-1018544",
-		"keyline-icons/sharp-stroke#736977-737438",
-		"keyline-icons/sharp-twotone#1128392-1130156",
-		"keyline-icons/stroke#857526-858933",
-		"keyline-icons/twotone#1311672-1314287"
-	],
-	"bevel": [
-		"keyline-icons/duotone#2057332-2057768",
-		"keyline-icons/filled#2072021-2072414",
-		"keyline-icons/sharp-duotone#1810656-1810985",
-		"keyline-icons/sharp-filled#1742808-1743094",
-		"keyline-icons/sharp-stroke#1260021-1260321",
-		"keyline-icons/sharp-twotone#1950130-1950468",
-		"keyline-icons/stroke#1512378-1512771",
-		"keyline-icons/twotone#2304046-2304491"
-	],
-	"spool": [
-		"keyline-icons/duotone#1944875-1945564",
-		"keyline-icons/filled#1948242-1949114",
-		"keyline-icons/sharp-duotone#1713272-1713965",
-		"keyline-icons/sharp-filled#1645478-1646327",
-		"keyline-icons/sharp-stroke#1189052-1189386",
-		"keyline-icons/sharp-twotone#1840243-1840917",
-		"keyline-icons/stroke#1417515-1418020",
-		"keyline-icons/twotone#2166085-2166904"
-	],
-	"jellyfish": [
-		"keyline-icons/duotone#1268035-1270131",
-		"keyline-icons/filled#1289395-1290446",
-		"keyline-icons/sharp-duotone#1126593-1128791",
-		"keyline-icons/sharp-filled#1092009-1093338",
-		"keyline-icons/sharp-stroke#787979-788905",
-		"keyline-icons/sharp-twotone#1206588-1208273",
-		"keyline-icons/stroke#924417-925579",
-		"keyline-icons/twotone#1412922-1414610"
-	],
-	"parasol": [
-		"keyline-icons/duotone#1588959-1589879",
-		"keyline-icons/filled#1599870-1600767",
-		"keyline-icons/sharp-duotone#1411353-1412275",
-		"keyline-icons/sharp-filled#1356492-1357391",
-		"keyline-icons/sharp-stroke#980528-980985",
-		"keyline-icons/sharp-twotone#1507831-1508960",
-		"keyline-icons/stroke#1156902-1157357",
-		"keyline-icons/twotone#1769898-1771025"
-	],
-	"miter": [
-		"keyline-icons/duotone#2057772-2058136",
-		"keyline-icons/filled#2072418-2072739",
-		"keyline-icons/sharp-duotone#1810989-1811312",
-		"keyline-icons/sharp-filled#1743098-1743378",
-		"keyline-icons/sharp-stroke#1260325-1260619",
-		"keyline-icons/sharp-twotone#1950472-1950804",
-		"keyline-icons/stroke#1512775-1513096",
-		"keyline-icons/twotone#2304495-2304868"
-	],
-	"keyframes": [
-		"keyline-icons/duotone#1280657-1281495",
-		"keyline-icons/filled#1300480-1301295",
-		"keyline-icons/sharp-duotone#1135292-1136050",
-		"keyline-icons/sharp-filled#1099133-1099868",
-		"keyline-icons/sharp-stroke#793713-794056",
-		"keyline-icons/sharp-twotone#1215607-1216417",
-		"keyline-icons/stroke#933850-934605",
-		"keyline-icons/twotone#1425812-1427039"
-	],
-	"seating": [
-		"keyline-icons/duotone#1538357-1539116",
-		"keyline-icons/filled#1553990-1554726",
-		"keyline-icons/sharp-duotone#1366462-1367146",
-		"keyline-icons/sharp-filled#1320664-1321325",
-		"keyline-icons/sharp-stroke#952691-953182",
-		"keyline-icons/sharp-twotone#1464053-1464891",
-		"keyline-icons/stroke#1121187-1121773",
-		"keyline-icons/twotone#1716210-1717156"
-	],
-	"awning": [
-		"keyline-icons/duotone#2344262-2345709",
-		"keyline-icons/filled#2349248-2350312",
-		"keyline-icons/sharp-duotone#2070370-2071568",
-		"keyline-icons/sharp-filled#1988779-1989698",
-		"keyline-icons/sharp-stroke#1437547-1438199",
-		"keyline-icons/sharp-twotone#2229321-2230492",
-		"keyline-icons/stroke#1723097-1724108",
-		"keyline-icons/twotone#2625289-2626841"
-	],
-	"seesaw": [
-		"keyline-icons/duotone#1811884-1812517",
-		"keyline-icons/filled#1815942-1816554",
-		"keyline-icons/sharp-duotone#1597974-1598651",
-		"keyline-icons/sharp-filled#1534048-1534704",
-		"keyline-icons/sharp-stroke#1107162-1107478",
-		"keyline-icons/sharp-twotone#1711999-1712707",
-		"keyline-icons/stroke#1314031-1314487",
-		"keyline-icons/twotone#2012756-2013599"
-	],
-	"serial": [
-		"keyline-icons/duotone#1822617-1824462",
-		"keyline-icons/filled#1825943-1827835",
-		"keyline-icons/sharp-duotone#1606877-1608635",
-		"keyline-icons/sharp-filled#1542248-1544069",
-		"keyline-icons/sharp-stroke#1113027-1114482",
-		"keyline-icons/sharp-twotone#1720912-1722820",
-		"keyline-icons/stroke#1321806-1323556",
-		"keyline-icons/twotone#2024322-2026572"
-	],
-	"inward": [
-		"keyline-icons/duotone#2205507-2207359",
-		"keyline-icons/filled#2208210-2210355",
-		"keyline-icons/sharp-duotone#1938221-1939781",
-		"keyline-icons/sharp-filled#1861255-1862706",
-		"keyline-icons/sharp-stroke#1350600-1351304",
-		"keyline-icons/sharp-twotone#2087023-2088914",
-		"keyline-icons/stroke#1616559-1617739",
-		"keyline-icons/twotone#2463603-2466193"
-	],
-	"shader": [
-		"keyline-icons/duotone#1834838-1836470",
-		"keyline-icons/filled#1838053-1839578",
-		"keyline-icons/sharp-duotone#1617080-1618190",
-		"keyline-icons/sharp-filled#1552121-1553124",
-		"keyline-icons/sharp-stroke#1120459-1120817",
-		"keyline-icons/sharp-twotone#1731520-1732097",
-		"keyline-icons/stroke#1331944-1332403",
-		"keyline-icons/twotone#2038412-2039090"
-	],
-	"append": [
-		"keyline-icons/duotone#2148399-2150529",
-		"keyline-icons/filled#2158933-2159285",
-		"keyline-icons/sharp-duotone#1893302-1894073",
-		"keyline-icons/sharp-filled#1819519-1819846",
-		"keyline-icons/sharp-stroke#1318868-1319195",
-		"keyline-icons/sharp-twotone#2036974-2037527",
-		"keyline-icons/stroke#1580516-1580868",
-		"keyline-icons/twotone#2404308-2405447"
-	],
-	"moonrise": [
-		"keyline-icons/duotone#1493809-1494559",
-		"keyline-icons/filled#1509164-1509873",
-		"keyline-icons/sharp-duotone#1328036-1328804",
-		"keyline-icons/sharp-filled#1282356-1283052",
-		"keyline-icons/sharp-stroke#926572-927051",
-		"keyline-icons/sharp-twotone#1418962-1419858",
-		"keyline-icons/stroke#1089772-1090233",
-		"keyline-icons/twotone#1662610-1663488"
-	],
-	"unplug": [
-		"keyline-icons/duotone#2239227-2240203",
-		"keyline-icons/filled#2242049-2243002",
-		"keyline-icons/sharp-duotone#1967386-1968375",
-		"keyline-icons/sharp-filled#1890746-1891712",
-		"keyline-icons/sharp-stroke#1371309-1371997",
-		"keyline-icons/sharp-twotone#2118479-2119782",
-		"keyline-icons/stroke#1641716-1642567",
-		"keyline-icons/twotone#2501813-2503285"
-	],
-	"wreath": [
-		"keyline-icons/duotone#2354815-2358021",
-		"keyline-icons/filled#2358611-2362156",
-		"keyline-icons/sharp-duotone#2079369-2082575",
-		"keyline-icons/sharp-filled#1996391-1999936",
-		"keyline-icons/sharp-stroke#1442199-1443449",
-		"keyline-icons/sharp-twotone#2237566-2240880",
-		"keyline-icons/stroke#1728927-1730164",
-		"keyline-icons/twotone#2635069-2638384"
+	"upi": [
+		"reicon/outline#4997219-4997966"
+	],
+	"paytm": [
+		"reicon/outline#4977024-4979194"
+	],
+	"logos": [
+		"reicon/outline#4934394-5032357"
+	],
+	"hugging": [
+		"reicon/outline#5025037-5032357"
+	],
+	"next.js": [
+		"reicon/outline#4971586-4971975"
+	],
+	"vs-code": [
+		"reicon/outline#5010787-5011492"
+	],
+	"node.js": [
+		"reicon/outline#4971979-4973654"
+	],
+	"phonepe": [
+		"reicon/outline#4979880-4980679"
+	],
+	"substack": [
+		"reicon/outline#5021788-5022071"
+	],
+	"razorpay": [
+		"reicon/outline#4982706-4983004"
+	],
+	"(twitter)": [
+		"reicon/outline#5001426-5001805"
+	],
+	"x-twitter": [
+		"reicon/outline#5001426-5001805"
+	],
+	"apple-pay": [
+		"reicon/outline#4944655-4947358"
+	],
+	"google-pay": [
+		"reicon/outline#4962944-4964430"
+	],
+	"google-maps": [
+		"reicon/outline#4961844-4962940"
+	],
+	"google-play": [
+		"reicon/outline#4964434-4964945"
+	],
+	"google-cloud": [
+		"reicon/outline#4960408-4961164"
+	],
+	"tailwind-css": [
+		"reicon/outline#4992706-4993381"
+	],
+	"google-drive": [
+		"reicon/outline#4961168-4961840"
+	],
+	"hugging-face": [
+		"reicon/outline#5025037-5032357"
+	],
+	"stack-overflow": [
+		"reicon/outline#5008376-5008892"
+	],
+	"american-express": [
+		"reicon/outline#4940219-4943937"
+	],
+	"amazon-web-services": [
+		"reicon/outline#4938813-4940215"
+	],
+	"up4": [
+		"reicon/filled#62959-63641",
+		"reicon/outline#70971-71515"
+	],
+	"up5": [
+		"reicon/filled#63645-64269",
+		"reicon/outline#71519-71924"
+	],
+	"left5": [
+		"reicon/filled#40843-41460",
+		"reicon/outline#46111-46515"
+	],
+	"down3": [
+		"reicon/filled#33623-34246",
+		"reicon/outline#38246-38714"
+	],
+	"left4": [
+		"reicon/filled#40422-40839",
+		"reicon/outline#45561-46107"
+	],
+	"down5": [
+		"reicon/filled#34250-34667",
+		"reicon/outline#38718-39117"
+	],
+	"arrow3": [
+		"reicon/filled#65514-66711",
+		"reicon/outline#72368-72804"
+	],
+	"diag": [
+		"reicon/filled#97565-98433",
+		"reicon/outline#110650-111759"
+	],
+	"arrow2": [
+		"reicon/filled#64273-65510",
+		"reicon/outline#71928-72364"
+	],
+	"right5": [
+		"reicon/filled#47581-48207",
+		"reicon/outline#53465-53877"
+	],
+	"right4": [
+		"reicon/filled#46883-47577",
+		"reicon/outline#52960-53461"
+	],
+	"angles": [
+		"reicon/filled#11928-15320",
+		"reicon/outline#16386-19778"
+	],
+	"ufo2": [
+		"reicon/filled#334930-336679",
+		"reicon/outline#440577-443181"
+	],
+	"pie2": [
+		"reicon/filled#444304-445349",
+		"reicon/outline#562371-565249"
+	],
+	"sim3": [
+		"reicon/filled#733069-734450",
+		"reicon/outline#956224-960842"
+	],
+	"sim2": [
+		"reicon/filled#731895-733065",
+		"reicon/outline#952793-956220"
+	],
+	"ufo3": [
+		"reicon/filled#336683-339039",
+		"reicon/outline#443185-446327"
+	],
+	"pie3": [
+		"reicon/filled#445353-446529",
+		"reicon/outline#565253-567802"
+	],
+	"cpu3": [
+		"reicon/filled#579222-581649",
+		"reicon/outline#720440-721290"
+	],
+	"ssd2": [
+		"reicon/filled#748739-750825",
+		"reicon/outline#978732-981991"
+	],
+	"end2": [
+		"reicon/filled#494904-495586",
+		"reicon/outline#618224-619616"
+	],
+	"ram2": [
+		"reicon/filled#708403-710677",
+		"reicon/outline#916620-917438"
+	],
+	"sort3": [
+		"reicon/filled#116013-116745",
+		"reicon/outline#132361-132699"
+	],
+	"undo3": [
+		"reicon/filled#246738-247522",
+		"reicon/outline#303754-304256"
+	],
+	"fall2": [
+		"reicon/filled#302171-304115",
+		"reicon/outline#379136-383952"
+	],
+	"full4": [
+		"reicon/filled#529462-531068",
+		"reicon/outline#664169-664786"
+	],
+	"moon3": [
+		"reicon/filled#275928-276758",
+		"reicon/outline#341270-341916"
+	],
+	"home5": [
+		"reicon/filled#361830-364136",
+		"reicon/outline#472947-475071"
+	],
+	"chat2": [
+		"reicon/filled#491084-492245",
+		"reicon/outline#608563-610976"
+	],
+	"ring2": [
+		"reicon/filled#508961-511960",
+		"reicon/outline#645935-649585"
+	],
+	"fall3": [
+		"reicon/filled#304119-306706",
+		"reicon/outline#383956-389771"
+	],
+	"hole3": [
+		"reicon/filled#267864-269279",
+		"reicon/outline#332639-334468"
+	],
+	"redo3": [
+		"reicon/filled#209793-210598",
+		"reicon/outline#260674-261176"
+	],
+	"plug2": [
+		"reicon/filled#688885-690219",
+		"reicon/outline#890467-891483"
+	],
+	"bulb2": [
+		"reicon/filled#554239-555265",
+		"reicon/outline#694026-695662"
+	],
+	"fall4": [
+		"reicon/filled#306710-309237",
+		"reicon/outline#389775-395041"
+	],
+	"case2": [
+		"reicon/filled#598722-599571",
+		"reicon/outline#750523-752781"
+	],
+	"3full": [
+		"reicon/filled#523853-525156",
+		"reicon/outline#661541-662096"
+	],
+	"hole2": [
+		"reicon/filled#262770-267860",
+		"reicon/outline#326469-332635"
+	],
+	"ac2": [
+		"reicon/filled#985668-987351",
+		"reicon/outline#1314983-1317998"
+	],
+	"backward3": [
+		"reicon/filled#74032-74700",
+		"reicon/outline#79842-80564"
+	],
+	"phone2": [
+		"reicon/filled#511964-512766",
+		"reicon/outline#649589-651088"
+	],
+	"chart6": [
+		"reicon/filled#406042-406616",
+		"reicon/outline#515045-515584"
+	],
+	"reply2": [
+		"reicon/filled#225264-226078",
+		"reicon/outline#274208-275022"
+	],
+	"stars2": [
+		"reicon/filled#325397-328224",
+		"reicon/outline#415930-424450"
+	],
+	"radar4": [
+		"reicon/filled#702212-704301",
+		"reicon/outline#909494-909934"
+	],
+	"radio2": [
+		"reicon/filled#705877-707360",
+		"reicon/outline#912968-915909"
+	],
+	"mouse4": [
+		"reicon/filled#673990-674794",
+		"reicon/outline#867848-868408"
+	],
+	"graph2": [
+		"reicon/filled#429265-431254",
+		"reicon/outline#547367-550536"
+	],
+	"twenty": [
+		"reicon/filled#515453-517288",
+		"reicon/outline#655606-656624"
+	],
+	"chart2": [
+		"reicon/filled#402787-403763",
+		"reicon/outline#512421-512984"
+	],
+	"empty2": [
+		"reicon/filled#528726-529458",
+		"reicon/outline#663669-664165"
+	],
+	"phone3": [
+		"reicon/filled#686149-687340",
+		"reicon/outline#885063-886970"
+	],
+	"radar2": [
+		"reicon/filled#700272-701048",
+		"reicon/outline#908103-908851"
+	],
+	"x3": [
+		"reicon/filled#3365310-3366499",
+		"reicon/outline#4449768-4451318"
+	],
+	"phone4": [
+		"reicon/filled#687344-688121",
+		"reicon/outline#886974-889184"
+	],
+	"chart4": [
+		"reicon/filled#404536-405398",
+		"reicon/outline#513642-514584"
+	],
+	"scale2": [
+		"reicon/filled#710681-711877",
+		"reicon/outline#917442-920254"
+	],
+	"stars4": [
+		"reicon/filled#330886-333159",
+		"reicon/outline#431132-438016"
+	],
+	"radar3": [
+		"reicon/filled#701052-702208",
+		"reicon/outline#908855-909490"
+	],
+	"v2": [
+		"reicon/filled#3207438-3208361",
+		"reicon/outline#4243600-4245714"
+	],
+	"cup3": [
+		"reicon/filled#935812-937316",
+		"reicon/outline#1242437-1243753"
+	],
+	"stars3": [
+		"reicon/filled#328228-330882",
+		"reicon/outline#424454-431128"
+	],
+	"login3": [
+		"reicon/filled#175456-177458",
+		"reicon/outline#213921-217000"
+	],
+	"hangup": [
+		"reicon/filled#495590-496923",
+		"reicon/outline#619620-622417"
+	],
+	"watch5": [
+		"reicon/filled#760564-761380",
+		"reicon/outline#999387-999975"
+	],
+	"hq": [
+		"reicon/filled#3063428-3065826",
+		"reicon/outline#4072261-4076301"
+	],
+	"mouse2": [
+		"reicon/filled#673512-673986",
+		"reicon/outline#867192-867844"
+	],
+	"chart3": [
+		"reicon/filled#403767-404532",
+		"reicon/outline#512988-513638"
+	],
+	"hat2": [
+		"reicon/filled#927901-928705",
+		"reicon/outline#1229985-1232141"
+	],
+	"airpod": [
+		"reicon/filled#519111-520011",
+		"reicon/outline#657651-658655"
+	],
+	"chart5": [
+		"reicon/filled#405402-406038",
+		"reicon/outline#514588-515041"
+	],
+	"graph4": [
+		"reicon/filled#431258-432349",
+		"reicon/outline#550540-551158"
+	],
+	"sound2": [
+		"reicon/filled#632211-635245",
+		"reicon/outline#805458-810343"
+	],
+	"rotate2": [
+		"reicon/filled#676996-679055",
+		"reicon/outline#872148-875512"
+	],
+	"simcard": [
+		"reicon/filled#734454-735314",
+		"reicon/outline#960846-961416"
+	],
+	"gemini2": [
+		"reicon/filled#272042-273699",
+		"reicon/outline#338301-338849"
+	],
+	"logout3": [
+		"reicon/filled#178424-180321",
+		"reicon/outline#217915-221086"
+	],
+	"server3": [
+		"reicon/filled#725534-729239",
+		"reicon/outline#942846-948277"
+	],
+	"dropped": [
+		"reicon/filled#492249-493235",
+		"reicon/outline#610980-613970"
+	],
+	"upload2": [
+		"reicon/filled#251484-253031",
+		"reicon/outline#311871-313418"
+	],
+	"export5": [
+		"reicon/filled#168313-169194",
+		"reicon/outline#207778-208195"
+	],
+	"export4": [
+		"reicon/filled#167518-168309",
+		"reicon/outline#207314-207774"
+	],
+	"export3": [
+		"reicon/filled#166863-167514",
+		"reicon/outline#206723-207310"
+	],
+	"rocket2": [
+		"reicon/filled#291053-294934",
+		"reicon/outline#359264-365796"
+	],
+	"airdrop": [
+		"reicon/filled#517292-519107",
+		"reicon/outline#656628-657647"
+	],
+	"signal2": [
+		"reicon/filled#729243-730655",
+		"reicon/outline#948281-948838"
+	],
+	"server2": [
+		"reicon/filled#723743-725530",
+		"reicon/outline#938693-942842"
+	],
+	"repeat3": [
+		"reicon/filled#222742-224431",
+		"reicon/outline#272711-273375"
+	],
+	"xxx": [
+		"reicon/filled#3288908-3291274",
+		"reicon/outline#4359937-4363578"
+	],
+	"laptop2": [
+		"reicon/filled#651321-652228",
+		"reicon/outline#834355-836136"
+	],
+	"export2": [
+		"reicon/filled#166249-166859",
+		"reicon/outline#206208-206719"
+	],
+	"mobile3": [
+		"reicon/filled#662701-663268",
+		"reicon/outline#850701-851271"
+	],
+	"fwd": [
+		"reicon/filled#2672467-2673638",
+		"reicon/outline#3524331-3525635"
+	],
+	"msg": [
+		"reicon/filled#1550468-1553439",
+		"reicon/outline#2096550-2099232"
+	],
+	"open3": [
+		"reicon/filled#912089-913384",
+		"reicon/outline#1202332-1203341"
+	],
+	"import4": [
+		"reicon/filled#172983-173813",
+		"reicon/outline#211635-212465"
+	],
+	"mobbile": [
+		"reicon/filled#665866-666883",
+		"reicon/outline#858091-858853"
+	],
+	"mitts": [
+		"reicon/filled#955778-956888",
+		"reicon/outline#1264701-1266574"
+	],
+	"record2": [
+		"reicon/filled#514956-515449",
+		"reicon/outline#654752-655602"
+	],
+	"import2": [
+		"reicon/filled#171736-172376",
+		"reicon/outline#210755-211174"
+	],
+	"ladle": [
+		"reicon/filled#952819-953915",
+		"reicon/outline#1259873-1261450"
+	],
+	"rotate3": [
+		"reicon/filled#679059-681126",
+		"reicon/outline#875516-878296"
+	],
+	"copy3": [
+		"reicon/filled#822694-823296",
+		"reicon/outline#1068734-1069257"
+	],
+	"in2": [
+		"reicon/filled#2109288-2110210",
+		"reicon/outline#2785253-2785888"
+	],
+	"planet2": [
+		"reicon/filled#278521-281600",
+		"reicon/outline#343777-348006"
+	],
+	"cancel2": [
+		"reicon/filled#488558-489950",
+		"reicon/outline#603557-605567"
+	],
+	"reserve": [
+		"reicon/filled#455707-456738",
+		"reicon/outline#577604-578447"
+	],
+	"import3": [
+		"reicon/filled#172380-172979",
+		"reicon/outline#211178-211631"
+	],
+	"planet4": [
+		"reicon/filled#284836-288853",
+		"reicon/outline#350595-354073"
+	],
+	"planet3": [
+		"reicon/filled#281604-284832",
+		"reicon/outline#348010-350591"
+	],
+	"res": [
+		"reicon/filled#3175965-3177212",
+		"reicon/outline#4204869-4207437"
+	],
+	"laptop4": [
+		"reicon/filled#653086-654117",
+		"reicon/outline#838653-840723"
+	],
+	"laptop3": [
+		"reicon/filled#652232-653082",
+		"reicon/outline#836140-838649"
+	],
+	"import5": [
+		"reicon/filled#173817-174491",
+		"reicon/outline#212469-213003"
+	],
+	"ghost3": [
+		"reicon/filled#784215-785144",
+		"reicon/outline#1024364-1025226"
+	],
+	"map4": [
+		"reicon/filled#1325859-1327184",
+		"reicon/outline#1771629-1772644"
+	],
+	"reorder2": [
+		"reicon/filled#218830-221500",
+		"reicon/outline#264863-271886"
+	],
+	"cut2": [
+		"reicon/filled#3631142-3632908",
+		"reicon/outline#4767583-4771678"
+	],
+	"tag3": [
+		"reicon/filled#3227729-3229173",
+		"reicon/outline#4271924-4274812"
+	],
+	"key3": [
+		"reicon/filled#2151220-2152138",
+		"reicon/outline#2848154-2849541"
+	],
+	"tack": [
+		"reicon/filled#1335291-1336090",
+		"reicon/outline#1785233-1785883"
+	],
+	"bag3": [
+		"reicon/filled#2309513-2310519",
+		"reicon/outline#3077682-3079420"
+	],
+	"ranking3": [
+		"reicon/filled#454467-455703",
+		"reicon/outline#576716-577600"
+	],
+	"lib2": [
+		"reicon/filled#3528942-3530902",
+		"reicon/outline#4638833-4642006"
+	],
+	"ranking2": [
+		"reicon/filled#452846-454463",
+		"reicon/outline#575538-576712"
+	],
+	"bug3": [
+		"reicon/filled#2091736-2094384",
+		"reicon/outline#2766991-2770271"
+	],
+	"pin2": [
+		"reicon/filled#3160050-3160755",
+		"reicon/outline#4183798-4185074"
+	],
+	"bus3": [
+		"reicon/filled#2813164-2815005",
+		"reicon/outline#3703952-3704626"
+	],
+	"refresh2": [
+		"reicon/filled#215757-216994",
+		"reicon/outline#263940-264392"
+	],
+	"run2": [
+		"reicon/filled#2449317-2452163",
+		"reicon/outline#3279227-3282234"
+	],
+	"fog3": [
+		"reicon/filled#3741825-3743412",
+		"reicon/outline#4910330-4910982"
+	],
+	"gps3": [
+		"reicon/filled#1312356-1313098",
+		"reicon/outline#1751794-1752448"
+	],
+	"refresh3": [
+		"reicon/filled#216998-218826",
+		"reicon/outline#264396-264859"
+	],
+	"mic4": [
+		"reicon/filled#3506194-3509324",
+		"reicon/outline#4622351-4625857"
+	],
+	"nib2": [
+		"reicon/filled#2536935-2539093",
+		"reicon/outline#3377726-3378960"
+	],
+	"buliding": [
+		"reicon/filled#354973-356231",
+		"reicon/outline#464719-465452"
+	],
+	"map2": [
+		"reicon/filled#1324882-1325855",
+		"reicon/outline#1770843-1771625"
+	],
+	"mic3": [
+		"reicon/filled#3505051-3506190",
+		"reicon/outline#4621099-4622347"
+	],
+	"medical2": [
+		"reicon/filled#500371-501981",
+		"reicon/outline#630162-632963"
+	],
+	"bag5": [
+		"reicon/filled#2311816-2312902",
+		"reicon/outline#3082272-3084977"
+	],
+	"doc2": [
+		"reicon/filled#2063827-2064720",
+		"reicon/outline#2736262-2737485"
+	],
+	"speaker3": [
+		"reicon/filled#741258-742445",
+		"reicon/outline#968590-970370"
+	],
+	"gamepad3": [
+		"reicon/filled#625212-626695",
+		"reicon/outline#792877-796006"
+	],
+	"car3": [
+		"reicon/filled#2815009-2816419",
+		"reicon/outline#3704630-3705571"
+	],
+	"box5": [
+		"reicon/filled#1953189-1954352",
+		"reicon/outline#2577234-2577967"
+	],
+	"bag4": [
+		"reicon/filled#2310523-2311812",
+		"reicon/outline#3079424-3082268"
+	],
+	"smile3": [
+		"reicon/filled#806796-808701",
+		"reicon/outline#1051648-1054115"
+	],
+	"key2": [
+		"reicon/filled#2150073-2151216",
+		"reicon/outline#2846225-2848150"
+	],
+	"printer3": [
+		"reicon/filled#695942-697455",
+		"reicon/outline#900636-904202"
+	],
+	"pen4": [
+		"reicon/filled#2795637-2797282",
+		"reicon/outline#3682991-3683785"
+	],
+	"printer2": [
+		"reicon/filled#694470-695938",
+		"reicon/outline#897069-900632"
+	],
+	"box2": [
+		"reicon/filled#1947851-1949574",
+		"reicon/outline#2575790-2576491"
+	],
+	"bag7": [
+		"reicon/filled#2312906-2314220",
+		"reicon/outline#3084981-3085852"
+	],
+	"forward4": [
+		"reicon/filled#104089-104706",
+		"reicon/outline#117239-117966"
+	],
+	"grad": [
+		"reicon/filled#3025845-3027323",
+		"reicon/outline#4003645-4006026"
+	],
+	"eye3": [
+		"reicon/filled#2982752-2983666",
+		"reicon/outline#3943300-3943993"
+	],
+	"msgs": [
+		"reicon/filled#3143600-3145757",
+		"reicon/outline#4158517-4159531"
+	],
+	"mitts2": [
+		"reicon/filled#956892-957884",
+		"reicon/outline#1266578-1268685"
+	],
+	"pip2": [
+		"reicon/filled#3567934-3569113",
+		"reicon/outline#4691971-4695943"
+	],
+	"mic2": [
+		"reicon/filled#3503877-3505047",
+		"reicon/outline#4619799-4621095"
+	],
+	"key5": [
+		"reicon/filled#2152142-2153195",
+		"reicon/outline#2849545-2850459"
+	],
+	"devices2": [
+		"reicon/filled#587367-589522",
+		"reicon/outline#731176-735396"
+	],
+	"sack": [
+		"reicon/filled#1746162-1748503",
+		"reicon/outline#2302666-2305386"
+	],
+	"printer5": [
+		"reicon/filled#697459-698494",
+		"reicon/outline#904206-904916"
+	],
+	"forward2": [
+		"reicon/filled#170024-170834",
+		"reicon/outline#209025-209835"
+	],
+	"simcard2": [
+		"reicon/filled#735318-736244",
+		"reicon/outline#961420-962050"
+	],
+	"simcard3": [
+		"reicon/filled#736248-737073",
+		"reicon/outline#962054-962861"
+	],
+	"dropped2": [
+		"reicon/filled#493239-494258",
+		"reicon/outline#613974-616261"
+	],
+	"one2": [
+		"reicon/filled#3590759-3592346",
+		"reicon/outline#4719656-4720976"
+	],
+	"donut2": [
+		"reicon/filled#941234-945751",
+		"reicon/outline#1247851-1252827"
+	],
+	"jar2": [
+		"reicon/filled#1398043-1400724",
+		"reicon/outline#1885244-1889840"
+	],
+	"asteroid": [
+		"reicon/filled#253743-255064",
+		"reicon/outline#313831-315853"
+	],
+	"monitor3": [
+		"reicon/filled#669445-670094",
+		"reicon/outline#863369-863874"
+	],
+	"box3": [
+		"reicon/filled#1949578-1953185",
+		"reicon/outline#2576495-2577230"
+	],
+	"devices3": [
+		"reicon/filled#589526-592633",
+		"reicon/outline#735400-737591"
+	],
+	"run3": [
+		"reicon/filled#2452167-2454500",
+		"reicon/outline#3282238-3284759"
+	],
+	"tag2": [
+		"reicon/filled#2378820-2379825",
+		"reicon/outline#3174077-3175019"
+	],
+	"glass2": [
+		"reicon/filled#950196-951140",
+		"reicon/outline#1258304-1258997"
+	],
+	"out2": [
+		"reicon/filled#2111002-2111748",
+		"reicon/outline#2786499-2786962"
+	],
+	"sun4": [
+		"reicon/filled#3744993-3747809",
+		"reicon/outline#4911610-4912626"
+	],
+	"tag5": [
+		"reicon/filled#2379829-2380545",
+		"reicon/outline#3175023-3175747"
+	],
+	"add4": [
+		"reicon/filled#3319783-3320751",
+		"reicon/outline#4388800-4389780"
+	],
+	"bag2": [
+		"reicon/filled#2308198-2309509",
+		"reicon/outline#3076970-3077678"
+	],
+	"prev": [
+		"reicon/filled#3607526-3608068",
+		"reicon/outline#4734523-4735600"
+	],
+	"gamepad2": [
+		"reicon/filled#623320-625208",
+		"reicon/outline#789898-792873"
+	],
+	"menu2": [
+		"reicon/filled#3129451-3130184",
+		"reicon/outline#4140557-4141727"
+	],
+	"download2": [
+		"reicon/filled#162501-164046",
+		"reicon/outline#200905-202450"
+	],
+	"like3": [
+		"reicon/filled#1196642-1197295",
+		"reicon/outline#1594314-1595145"
+	],
+	"maximize7": [
+		"reicon/filled#194422-195340",
+		"reicon/outline#236461-237104"
+	],
+	"incoming2": [
+		"reicon/filled#497843-498788",
+		"reicon/outline#624959-626832"
+	],
+	"user2": [
+		"reicon/filled#3366503-3366769",
+		"reicon/outline#4451322-4452582"
+	],
+	"card4": [
+		"reicon/filled#1635424-1636245",
+		"reicon/outline#2186949-2187585"
+	],
+	"docs2": [
+		"reicon/filled#1876993-1878422",
+		"reicon/outline#2502014-2504540"
+	],
+	"bill2": [
+		"reicon/filled#1235681-1236682",
+		"reicon/outline#1669813-1671526"
+	],
+	"tube2": [
+		"reicon/filled#1413511-1414402",
+		"reicon/outline#1908841-1909956"
+	],
+	"grid5": [
+		"reicon/filled#1973834-1974189",
+		"reicon/outline#2599902-2600278"
+	],
+	"shop3": [
+		"reicon/filled#2369331-2370554",
+		"reicon/outline#3165128-3168344"
+	],
+	"cart4": [
+		"reicon/filled#2354034-2355337",
+		"reicon/outline#3144749-3147541"
+	],
+	"send2": [
+		"reicon/filled#1573632-1574318",
+		"reicon/outline#2123631-2124183"
+	],
+	"cart2": [
+		"reicon/filled#2349917-2351994",
+		"reicon/outline#3137928-3141280"
+	],
+	"wind3": [
+		"reicon/filled#3769774-3771140",
+		"reicon/outline#4933730-4934390"
+	],
+	"link4": [
+		"reicon/filled#3093002-3094198",
+		"reicon/outline#4100322-4100916"
+	],
+	"book4": [
+		"reicon/filled#2891959-2892549",
+		"reicon/outline#3807526-3808299"
+	],
+	"shock": [
+		"reicon/filled#1991576-1994340",
+		"reicon/outline#2617349-2622758"
+	],
+	"book2": [
+		"reicon/filled#2033905-2035197",
+		"reicon/outline#2685206-2686080"
+	],
+	"euro2": [
+		"reicon/filled#1686764-1688425",
+		"reicon/outline#2236770-2238495"
+	],
+	"drop3": [
+		"reicon/filled#3724458-3725175",
+		"reicon/outline#4887284-4887790"
+	],
+	"grid2": [
+		"reicon/filled#1972128-1972865",
+		"reicon/outline#2598555-2599048"
+	],
+	"half2": [
+		"reicon/filled#2881880-2884860",
+		"reicon/outline#3786069-3790316"
+	],
+	"gift2": [
+		"reicon/filled#3016164-3019027",
+		"reicon/outline#3993764-3997604"
+	],
+	"crop2": [
+		"reicon/filled#2726637-2728422",
+		"reicon/outline#3600441-3601908"
+	],
+	"trush": [
+		"reicon/filled#3259332-3260359",
+		"reicon/outline#4316479-4317284"
+	],
+	"mask2": [
+		"reicon/filled#2755380-2755819",
+		"reicon/outline#3631020-3631606"
+	],
+	"building2": [
+		"reicon/filled#344855-346142",
+		"reicon/outline#453697-454758"
+	],
+	"play3": [
+		"reicon/filled#3578438-3579073",
+		"reicon/outline#4705710-4706199"
+	],
+	"plus4": [
+		"reicon/filled#2105352-2106265",
+		"reicon/outline#2782471-2783706"
+	],
+	"shop5": [
+		"reicon/filled#2370558-2372517",
+		"reicon/outline#3168348-3169203"
+	],
+	"maximize2": [
+		"reicon/filled#188727-189809",
+		"reicon/outline#233985-234563"
+	],
+	"icon2": [
+		"reicon/filled#1977471-1978842",
+		"reicon/outline#2603402-2604773"
+	],
+	"gear2": [
+		"reicon/filled#2248889-2251471",
+		"reicon/outline#2980063-2981361"
+	],
+	"wifi5": [
+		"reicon/filled#1013943-1015611",
+		"reicon/outline#1359409-1360229"
+	],
+	"icon3": [
+		"reicon/filled#1978846-1980256",
+		"reicon/outline#2604777-2606187"
+	],
+	"tool4": [
+		"reicon/filled#2787345-2788855",
+		"reicon/outline#3668264-3669631"
+	],
+	"link2": [
+		"reicon/filled#3091050-3092155",
+		"reicon/outline#4099405-4099858"
+	],
+	"maximize5": [
+		"reicon/filled#192202-193243",
+		"reicon/outline#235573-235968"
+	],
+	"send4": [
+		"reicon/filled#1575055-1575757",
+		"reicon/outline#2124626-2125142"
+	],
+	"user4": [
+		"reicon/filled#3366773-3367267",
+		"reicon/outline#4452586-4453073"
+	],
+	"grid8": [
+		"reicon/filled#1975115-1975520",
+		"reicon/outline#2601134-2601540"
+	],
+	"link5": [
+		"reicon/filled#2524675-2526195",
+		"reicon/outline#3366202-3367722"
+	],
+	"menu4": [
+		"reicon/filled#3130188-3131206",
+		"reicon/outline#4141731-4142064"
+	],
+	"data2": [
+		"reicon/filled#1094360-1095387",
+		"reicon/outline#1454965-1455992"
+	],
+	"book6": [
+		"reicon/filled#2036494-2037229",
+		"reicon/outline#2688317-2688864"
+	],
+	"unlimited": [
+		"reicon/filled#463016-464522",
+		"reicon/outline#582292-582998"
+	],
+	"path2": [
+		"reicon/filled#2773239-2774223",
+		"reicon/outline#3656361-3657037"
+	],
+	"building3": [
+		"reicon/filled#346146-347705",
+		"reicon/outline#454762-455778"
+	],
+	"wind2": [
+		"reicon/filled#3767716-3769770",
+		"reicon/outline#4932937-4933726"
+	],
+	"grid4": [
+		"reicon/filled#1973335-1973830",
+		"reicon/outline#2599461-2599898"
+	],
+	"full2": [
+		"reicon/filled#2874755-2878883",
+		"reicon/outline#3775541-3780946"
+	],
+	"wifi2": [
+		"reicon/filled#3053927-3055566",
+		"reicon/outline#4055078-4058280"
+	],
+	"maximize3": [
+		"reicon/filled#189813-191367",
+		"reicon/outline#234567-235112"
+	],
+	"parts": [
+		"reicon/filled#1937258-2023981",
+		"reicon/outline#2565679-2670782"
+	],
+	"snow2": [
+		"reicon/filled#3709839-3712683",
+		"reicon/outline#4867315-4869774"
+	],
+	"bank3": [
+		"reicon/filled#1586572-1587686",
+		"reicon/outline#2133321-2134473"
+	],
+	"cart3": [
+		"reicon/filled#2351998-2354030",
+		"reicon/outline#3141284-3144745"
+	],
+	"snow4": [
+		"reicon/filled#3712687-3714129",
+		"reicon/outline#4869778-4870600"
+	],
+	"more2": [
+		"reicon/filled#3142644-3143596",
+		"reicon/outline#4157652-4158513"
+	],
+	"2user": [
+		"reicon/filled#3306593-3308178",
+		"reicon/outline#4376637-4377592"
+	],
+	"list3": [
+		"reicon/filled#1262100-1263193",
+		"reicon/outline#1702151-1703271"
+	],
+	"lock4": [
+		"reicon/filled#2166327-2167233",
+		"reicon/outline#2871310-2871851"
+	],
+	"mask3": [
+		"reicon/filled#2755823-2756518",
+		"reicon/outline#3631610-3632196"
+	],
+	"coin2": [
+		"reicon/filled#1641709-1643048",
+		"reicon/outline#2195072-2195955"
+	],
+	"outgoing2": [
+		"reicon/filled#505042-505987",
+		"reicon/outline#639659-641533"
+	],
+	"walk2": [
+		"reicon/filled#2484320-2486107",
+		"reicon/outline#3317510-3319476"
+	],
+	"home3": [
+		"reicon/filled#1016218-1016940",
+		"reicon/outline#1360867-1361402"
+	],
+	"mask4": [
+		"reicon/filled#2756522-2757190",
+		"reicon/outline#3632200-3632868"
+	],
+	"anticlockwise": [
+		"reicon/filled#21804-23590",
+		"reicon/outline#23805-24978"
+	],
+	"bomb3": [
+		"reicon/filled#2116834-2118174",
+		"reicon/outline#2793637-2795185"
+	],
+	"card2": [
+		"reicon/filled#1632369-1635420",
+		"reicon/outline#2182167-2186945"
+	],
+	"folder2": [
+		"reicon/filled#920329-921224",
+		"reicon/outline#1218896-1219406"
+	],
+	"reel2": [
+		"reicon/filled#3586836-3588116",
+		"reicon/outline#4715477-4717013"
+	],
+	"shop2": [
+		"reicon/filled#2367658-2369327",
+		"reicon/outline#3161162-3165124"
+	],
+	"star5": [
+		"reicon/filled#1224370-1225657",
+		"reicon/outline#1650654-1651562"
+	],
+	"folder4": [
+		"reicon/filled#921228-921893",
+		"reicon/outline#1219410-1219848"
+	],
+	"wand2": [
+		"reicon/filled#3268748-3270176",
+		"reicon/outline#4331336-4334971"
+	],
+	"lamp3": [
+		"reicon/filled#1028877-1029454",
+		"reicon/outline#1371542-1372081"
+	],
+	"link6": [
+		"reicon/filled#3094202-3095591",
+		"reicon/outline#4100920-4102312"
+	],
+	"home6": [
+		"reicon/filled#3060385-3062535",
+		"reicon/outline#4066631-4071197"
+	],
+	"code4": [
+		"reicon/filled#1089084-1090549",
+		"reicon/outline#1449908-1450583"
+	],
+	"blur3": [
+		"reicon/filled#2705111-2706573",
+		"reicon/outline#3579379-3580171"
+	],
+	"star2": [
+		"reicon/filled#1223172-1224366",
+		"reicon/outline#1649721-1650650"
+	],
+	"fire2": [
+		"reicon/filled#1825577-1826096",
+		"reicon/outline#2415084-2416218"
+	],
+	"wand3": [
+		"reicon/filled#3270180-3272502",
+		"reicon/outline#4334975-4337931"
+	],
+	"like2": [
+		"reicon/filled#1195662-1196638",
+		"reicon/outline#1593495-1594310"
+	],
+	"bomb2": [
+		"reicon/filled#2115385-2116830",
+		"reicon/outline#2791905-2793633"
+	],
+	"cart5": [
+		"reicon/filled#2355341-2356659",
+		"reicon/outline#3147545-3150532"
+	],
+	"tool3": [
+		"reicon/filled#2785974-2787341",
+		"reicon/outline#3666893-3668260"
+	],
+	"home8": [
+		"reicon/filled#1016944-1017666",
+		"reicon/outline#1361406-1361984"
+	],
+	"turntable": [
+		"reicon/filled#753911-756878",
+		"reicon/outline#988678-993682"
+	],
+	"sofa2": [
+		"reicon/filled#1046265-1047390",
+		"reicon/outline#1398515-1400466"
+	],
+	"smileys": [
+		"reicon/filled#800524-802678",
+		"reicon/outline#1046289-1047654"
+	],
+	"maximize4": [
+		"reicon/filled#191371-192198",
+		"reicon/outline#235116-235569"
+	],
+	"bill4": [
+		"reicon/filled#1597857-1598750",
+		"reicon/outline#2152558-2153258"
+	],
+	"link8": [
+		"reicon/filled#3095595-3096635",
+		"reicon/outline#4102316-4102834"
+	],
+	"tool2": [
+		"reicon/filled#2784536-2785970",
+		"reicon/outline#3665455-3666889"
+	],
+	"sofa3": [
+		"reicon/filled#1047394-1048220",
+		"reicon/outline#1400470-1402168"
+	],
+	"chair2": [
+		"reicon/filled#998222-1000693",
+		"reicon/outline#1337815-1341818"
+	],
+	"kaaba": [
+		"reicon/filled#3070379-3073879",
+		"reicon/outline#4080833-4084234"
+	],
+	"keyboard3": [
+		"reicon/filled#643531-644508",
+		"reicon/outline#824071-824746"
+	],
+	"cassette2": [
+		"reicon/filled#557502-560022",
+		"reicon/outline#699060-702727"
+	],
+	"icon4": [
+		"reicon/filled#1980260-1982488",
+		"reicon/outline#2606191-2608419"
+	],
+	"grid7": [
+		"reicon/filled#1974602-1975111",
+		"reicon/outline#2600692-2601130"
+	],
+	"grid9": [
+		"reicon/filled#1975524-1976122",
+		"reicon/outline#2601544-2602053"
+	],
+	"building4": [
+		"reicon/filled#347709-348952",
+		"reicon/outline#455782-456788"
+	],
+	"maximize6": [
+		"reicon/filled#193247-194418",
+		"reicon/outline#235972-236457"
+	],
+	"flag4": [
+		"reicon/filled#2992312-2992956",
+		"reicon/outline#3959057-3959544"
+	],
+	"crop4": [
+		"reicon/filled#2728426-2729381",
+		"reicon/outline#3601912-3602451"
+	],
+	"edit2": [
+		"reicon/filled#2733953-2735638",
+		"reicon/outline#3605571-3606295"
+	],
+	"link3": [
+		"reicon/filled#3092159-3092998",
+		"reicon/outline#4099862-4100318"
+	],
+	"blur2": [
+		"reicon/filled#2704315-2705107",
+		"reicon/outline#3578583-3579375"
+	],
+	"grid6": [
+		"reicon/filled#1974193-1974598",
+		"reicon/outline#2600282-2600688"
+	],
+	"candle2": [
+		"reicon/filled#996411-997128",
+		"reicon/outline#1333811-1334587"
+	],
+	"bolt2": [
+		"reicon/filled#3690203-3691950",
+		"reicon/outline#4842841-4844872"
+	],
+	"flag3": [
+		"reicon/filled#2991802-2992308",
+		"reicon/outline#3958637-3959053"
+	],
+	"stop3": [
+		"reicon/filled#3614345-3614902",
+		"reicon/outline#4745484-4745867"
+	],
+	"book3": [
+		"reicon/filled#2035201-2036490",
+		"reicon/outline#2686084-2688313"
+	],
+	"gift4": [
+		"reicon/filled#2359245-2360549",
+		"reicon/outline#3152404-3153552"
+	],
+	"brifecase": [
+		"reicon/filled#382999-390715",
+		"reicon/outline#497473-500730"
+	],
+	"grid3": [
+		"reicon/filled#1972869-1973331",
+		"reicon/outline#2599052-2599457"
+	],
+	"flag2": [
+		"reicon/filled#2990954-2991798",
+		"reicon/outline#3957141-3958633"
+	],
+	"watch3": [
+		"reicon/filled#2684634-2685974",
+		"reicon/outline#3537982-3540741"
+	],
+	"share3": [
+		"reicon/filled#3186656-3188721",
+		"reicon/outline#4219127-4220270"
+	],
+	"frame5": [
+		"reicon/filled#2745064-2745704",
+		"reicon/outline#3621674-3622549"
+	],
+	"group3": [
+		"reicon/filled#3297800-3298622",
+		"reicon/outline#4368310-4369132"
+	],
+	"brush4": [
+		"reicon/filled#2711186-2711989",
+		"reicon/outline#3584263-3584950"
+	],
+	"pause3": [
+		"reicon/filled#3565632-3566162",
+		"reicon/outline#4687945-4688521"
+	],
+	"crown2": [
+		"reicon/filled#1159689-1160554",
+		"reicon/outline#1548783-1549525"
+	],
+	"trash4": [
+		"reicon/filled#3249368-3250343",
+		"reicon/outline#4302477-4304265"
+	],
+	"group2": [
+		"reicon/filled#3296306-3297796",
+		"reicon/outline#4367492-4368306"
+	],
+	"buildings2": [
+		"reicon/filled#350399-351831",
+		"reicon/outline#459289-460323"
+	],
+	"medal2": [
+		"reicon/filled#1210322-1212265",
+		"reicon/outline#1625461-1630967"
+	],
+	"buildings3": [
+		"reicon/filled#351835-354021",
+		"reicon/outline#460327-463837"
+	],
+	"moneys": [
+		"reicon/filled#1729872-1731507",
+		"reicon/outline#2288458-2289904"
+	],
+	"tshirt": [
+		"reicon/filled#3260363-3261704",
+		"reicon/outline#4317288-4320837"
+	],
+	"frame3": [
+		"reicon/filled#2743622-2744435",
+		"reicon/outline#3620568-3621148"
+	],
+	"trash7": [
+		"reicon/filled#3254183-3255752",
+		"reicon/outline#4310539-4313323"
+	],
+	"inbox2": [
+		"reicon/filled#1516101-1517924",
+		"reicon/outline#2056863-2060485"
+	],
+	"login4": [
+		"reicon/filled#3099191-3100794",
+		"reicon/outline#4104219-4105926"
+	],
+	"trash9": [
+		"reicon/filled#3255756-3257107",
+		"reicon/outline#4313327-4314007"
+	],
+	"notes2": [
+		"reicon/filled#1907834-1910091",
+		"reicon/outline#2534797-2538886"
+	],
+	"crown5": [
+		"reicon/filled#1160558-1161577",
+		"reicon/outline#1549529-1550124"
+	],
+	"flash2": [
+		"reicon/filled#1830693-1831179",
+		"reicon/outline#2422149-2422718"
+	],
+	"login6": [
+		"reicon/filled#3100798-3101626",
+		"reicon/outline#4105930-4106483"
+	],
+	"brush2": [
+		"reicon/filled#2708935-2709845",
+		"reicon/outline#3582201-3583400"
+	],
+	"truck3": [
+		"reicon/filled#2834269-2835414",
+		"reicon/outline#3717527-3718527"
+	],
+	"plane3": [
+		"reicon/filled#1565808-1566850",
+		"reicon/outline#2115972-2118273"
+	],
+	"globe3": [
+		"reicon/filled#3022259-3025841",
+		"reicon/outline#4001750-4003641"
+	],
+	"bluetooth3": [
+		"reicon/filled#545443-546464",
+		"reicon/outline#683085-683651"
+	],
+	"users2": [
+		"reicon/filled#3368101-3369533",
+		"reicon/outline#4455238-4458308"
+	],
+	"award3": [
+		"reicon/filled#1147371-1148717",
+		"reicon/outline#1534649-1535885"
+	],
+	"large2": [
+		"reicon/filled#2335627-2337320",
+		"reicon/outline#3114118-3117159"
+	],
+	"music3": [
+		"reicon/filled#3558266-3559048",
+		"reicon/outline#4672600-4673477"
+	],
+	"facial": [
+		"reicon/filled#3291278-3293210",
+		"reicon/outline#4363582-4364506"
+	],
+	"pills2": [
+		"reicon/filled#1402446-1403281",
+		"reicon/outline#1891613-1893066"
+	],
+	"frame4": [
+		"reicon/filled#2744439-2745060",
+		"reicon/outline#3621152-3621670"
+	],
+	"blend2": [
+		"reicon/filled#2699690-2702097",
+		"reicon/outline#3573606-3574475"
+	],
+	"timer2": [
+		"reicon/filled#2678731-2679547",
+		"reicon/outline#3527782-3528264"
+	],
+	"frame6": [
+		"reicon/filled#2745708-2746708",
+		"reicon/outline#3622553-3623051"
+	],
+	"point2": [
+		"reicon/filled#1323968-1324878",
+		"reicon/outline#1768444-1770839"
+	],
+	"grid10": [
+		"reicon/filled#1971765-1972124",
+		"reicon/outline#2598173-2598551"
+	],
+	"large4": [
+		"reicon/filled#2338835-2340667",
+		"reicon/outline#3120324-3123892"
+	],
+	"hierarchy2": [
+		"reicon/filled#436516-437729",
+		"reicon/outline#555377-556182"
+	],
+	"group8": [
+		"reicon/filled#3301822-3302911",
+		"reicon/outline#4372332-4373421"
+	],
+	"group7": [
+		"reicon/filled#3300822-3301818",
+		"reicon/outline#4371332-4372328"
+	],
+	"alarm3": [
+		"reicon/filled#2611728-2612879",
+		"reicon/outline#3455666-3456109"
+	],
+	"chair3": [
+		"reicon/filled#1000697-1001825",
+		"reicon/outline#1341822-1342660"
+	],
+	"trash6": [
+		"reicon/filled#3252244-3254179",
+		"reicon/outline#4307403-4310535"
+	],
+	"turntable2": [
+		"reicon/filled#756882-758372",
+		"reicon/outline#993686-996360"
+	],
+	"house3": [
+		"reicon/filled#1020375-1021359",
+		"reicon/outline#1364488-1365334"
+	],
+	"ruler2": [
+		"reicon/filled#2797286-2798742",
+		"reicon/outline#3683789-3687794"
+	],
+	"brush5": [
+		"reicon/filled#2711993-2713086",
+		"reicon/outline#3584954-3585678"
+	],
+	"presention": [
+		"reicon/filled#451704-452842",
+		"reicon/outline#574814-575534"
+	],
+	"briefcase7": [
+		"reicon/filled#381070-382995",
+		"reicon/outline#496516-497469"
+	],
+	"group4": [
+		"reicon/filled#3298626-3299307",
+		"reicon/outline#4369136-4369817"
+	],
+	"block2": [
+		"reicon/filled#3323215-3324232",
+		"reicon/outline#4393179-4394843"
+	],
+	"image3": [
+		"reicon/filled#3499192-3500176",
+		"reicon/outline#4614164-4614942"
+	],
+	"slash3": [
+		"reicon/filled#3513182-3514916",
+		"reicon/outline#4627872-4628630"
+	],
+	"trash3": [
+		"reicon/filled#3247862-3249364",
+		"reicon/outline#4300173-4302473"
+	],
+	"buildings5": [
+		"reicon/filled#354025-354969",
+		"reicon/outline#463841-464715"
+	],
+	"briefcase5": [
+		"reicon/filled#377948-381066",
+		"reicon/outline#491914-496512"
+	],
+	"watch2": [
+		"reicon/filled#2682716-2684630",
+		"reicon/outline#3533777-3537978"
+	],
+	"globe2": [
+		"reicon/filled#1306653-1309768",
+		"reicon/outline#1746572-1749834"
+	],
+	"large5": [
+		"reicon/filled#2340671-2342021",
+		"reicon/outline#3123896-3126993"
+	],
+	"washer": [
+		"reicon/filled#1057448-1059121",
+		"reicon/outline#1416423-1419504"
+	],
+	"shape2": [
+		"reicon/filled#2398290-2400572",
+		"reicon/outline#3193014-3195931"
+	],
+	"winrar": [
+		"reicon/filled#3281634-3284618",
+		"reicon/outline#4346883-4354289"
+	],
+	"radio4": [
+		"reicon/filled#3582655-3583693",
+		"reicon/outline#4710529-4711145"
+	],
+	"siren2": [
+		"reicon/filled#2232227-2233853",
+		"reicon/outline#2963315-2965240"
+	],
+	"revote": [
+		"reicon/filled#3177216-3179615",
+		"reicon/outline#4207441-4209815"
+	],
+	"close2": [
+		"reicon/filled#2778952-2780143",
+		"reicon/outline#3660576-3661767"
+	],
+	"bluetooth2": [
+		"reicon/filled#544160-545439",
+		"reicon/outline#682232-683081"
+	],
+	"video3": [
+		"reicon/filled#3657631-3658298",
+		"reicon/outline#4804043-4804810"
+	],
+	"speak2": [
+		"reicon/filled#3355124-3358088",
+		"reicon/outline#4436142-4439937"
+	],
+	"group6": [
+		"reicon/filled#3300137-3300818",
+		"reicon/outline#4370647-4371328"
+	],
+	"ticker": [
+		"reicon/filled#1762520-1764573",
+		"reicon/outline#2330392-2335984"
+	],
+	"trash5": [
+		"reicon/filled#3250347-3252240",
+		"reicon/outline#4304269-4307399"
+	],
+	"pills3": [
+		"reicon/filled#1403285-1405170",
+		"reicon/outline#1893070-1895639"
+	],
+	"clock2": [
+		"reicon/filled#2655417-2656657",
+		"reicon/outline#3499505-3499959"
+	],
+	"slash2": [
+		"reicon/filled#3511469-3513178",
+		"reicon/outline#4627158-4627868"
+	],
+	"trash2": [
+		"reicon/filled#3246502-3247858",
+		"reicon/outline#4297388-4300169"
+	],
+	"plane2": [
+		"reicon/filled#1564423-1565804",
+		"reicon/outline#2112866-2115968"
+	],
+	"login2": [
+		"reicon/filled#3098529-3099187",
+		"reicon/outline#4103728-4104215"
+	],
+	"vinyl2": [
+		"reicon/filled#3659352-3660805",
+		"reicon/outline#4806180-4807734"
+	],
+	"ruler4": [
+		"reicon/filled#2798746-2799591",
+		"reicon/outline#3687798-3688267"
+	],
+	"money4": [
+		"reicon/filled#1728630-1729868",
+		"reicon/outline#2287560-2288454"
+	],
+	"music2": [
+		"reicon/filled#2298732-2300350",
+		"reicon/outline#3065462-3068272"
+	],
+	"group9": [
+		"reicon/filled#3302915-3303567",
+		"reicon/outline#4373425-4374077"
+	],
+	"crown3": [
+		"reicon/filled#2952638-2953708",
+		"reicon/outline#3897013-3900975"
+	],
+	"heart5": [
+		"reicon/filled#1188693-1189238",
+		"reicon/outline#1584292-1584833"
+	],
+	"wheel2": [
+		"reicon/filled#2022864-2023981",
+		"reicon/outline#2668048-2670782"
+	],
+	"heart3": [
+		"reicon/filled#3039873-3040425",
+		"reicon/outline#4027298-4028287"
+	],
+	"medal4": [
+		"reicon/filled#1212269-1212949",
+		"reicon/outline#1630971-1631561"
+	],
+	"clock3": [
+		"reicon/filled#2656661-2657231",
+		"reicon/outline#3499963-3500867"
+	],
+	"group5": [
+		"reicon/filled#3299311-3300133",
+		"reicon/outline#4369821-4370643"
+	],
+	"broom3": [
+		"reicon/filled#2706577-2708225",
+		"reicon/outline#3580175-3581043"
+	],
+	"brush3": [
+		"reicon/filled#2709849-2711182",
+		"reicon/outline#3583404-3584259"
+	],
+	"hierarchy3": [
+		"reicon/filled#437733-438574",
+		"reicon/outline#556186-556881"
+	],
+	"large3": [
+		"reicon/filled#2337324-2338831",
+		"reicon/outline#3117163-3120320"
+	],
+	"users3": [
+		"reicon/filled#3369537-3370598",
+		"reicon/outline#4458312-4459953"
+	],
+	"house2": [
+		"reicon/filled#1019372-1020371",
+		"reicon/outline#1363779-1364484"
+	],
+	"courthouse": [
+		"reicon/filled#358306-359871",
+		"reicon/outline#469883-470781"
+	],
+	"money2": [
+		"reicon/filled#1727408-1727973",
+		"reicon/outline#2286055-2286891"
+	],
+	"track2": [
+		"reicon/filled#3623574-3625178",
+		"reicon/outline#4757425-4759182"
+	],
+	"cross2": [
+		"reicon/filled#2291542-2293017",
+		"reicon/outline#3055741-3056636"
+	],
+	"logout4": [
+		"reicon/filled#3102499-3104127",
+		"reicon/outline#4107010-4108721"
 	],
 	"pipette": [
-		"keyline-icons/duotone#1646349-1649616",
-		"keyline-icons/filled#1655617-1659146",
-		"keyline-icons/sharp-duotone#1462772-1465304",
-		"keyline-icons/sharp-filled#1405300-1408315",
-		"keyline-icons/sharp-stroke#1015072-1017348",
-		"keyline-icons/sharp-twotone#1568802-1571869",
-		"keyline-icons/stroke#1201272-1204345",
-		"keyline-icons/twotone#1842021-1845865"
+		"reicon/filled#2788859-2790528",
+		"reicon/outline#3669635-3672816"
 	],
-	"distort": [
-		"keyline-icons/duotone#2277204-2278115",
-		"keyline-icons/filled#2279366-2280254",
-		"keyline-icons/sharp-duotone#2002904-2003816",
-		"keyline-icons/sharp-filled#1925060-1925949",
-		"keyline-icons/sharp-stroke#1397918-1398339",
-		"keyline-icons/sharp-twotone#2160733-2161758",
-		"keyline-icons/stroke#1671951-1672775",
-		"keyline-icons/twotone#2548682-2550108"
+	"volume3": [
+		"reicon/filled#3681739-3683862",
+		"reicon/outline#4831076-4833199"
 	],
-	"shadows": [
-		"keyline-icons/duotone#1836474-1837357",
-		"keyline-icons/filled#1839582-1840502",
-		"keyline-icons/sharp-duotone#1618194-1619060",
-		"keyline-icons/sharp-filled#1553128-1554047",
-		"keyline-icons/sharp-stroke#1120821-1121398",
-		"keyline-icons/sharp-twotone#1732101-1733045",
-		"keyline-icons/stroke#1332407-1332985",
-		"keyline-icons/twotone#2039094-2040056"
+	"shapes4": [
+		"reicon/filled#1990963-1991572",
+		"reicon/outline#2616736-2617345"
 	],
-	"toggles": [
-		"keyline-icons/duotone#2175144-2176092",
-		"keyline-icons/filled#2179446-2180115",
-		"keyline-icons/sharp-duotone#1913708-1914380",
-		"keyline-icons/sharp-filled#1837587-1838152",
-		"keyline-icons/sharp-stroke#1334111-1334670",
-		"keyline-icons/sharp-twotone#2059123-2060063",
-		"keyline-icons/stroke#1597190-1597790",
-		"keyline-icons/twotone#2431220-2432143"
+	"ticket2": [
+		"reicon/filled#2382687-2384591",
+		"reicon/outline#3179074-3182121"
 	],
-	"postage": [
-		"keyline-icons/duotone#2028739-2030939",
-		"keyline-icons/filled#2044422-2046603",
-		"keyline-icons/sharp-duotone#1787736-1789518",
-		"keyline-icons/sharp-filled#1720419-1722182",
-		"keyline-icons/sharp-stroke#1243693-1245175",
-		"keyline-icons/sharp-twotone#1921601-1924519",
-		"keyline-icons/stroke#1489338-1491445",
-		"keyline-icons/twotone#2266664-2270637"
+	"normal2": [
+		"reicon/filled#2100820-2101440",
+		"reicon/outline#2777495-2777926"
 	],
-	"scaling": [
-		"keyline-icons/duotone#1778059-1778795",
-		"keyline-icons/filled#1780084-1780756",
-		"keyline-icons/sharp-duotone#1569981-1570604",
-		"keyline-icons/sharp-filled#1506916-1507475",
-		"keyline-icons/sharp-stroke#1086483-1086885",
-		"keyline-icons/sharp-twotone#1684022-1684677",
-		"keyline-icons/stroke#1288558-1289103",
-		"keyline-icons/twotone#1978938-1979802"
+	"router2": [
+		"reicon/filled#1111650-1113328",
+		"reicon/outline#1478103-1480973"
 	],
-	"tangent": [
-		"keyline-icons/duotone#2118001-2118778",
-		"keyline-icons/filled#2132617-2133371",
-		"keyline-icons/sharp-duotone#1866552-1867359",
-		"keyline-icons/sharp-filled#1796225-1797009",
-		"keyline-icons/sharp-stroke#1300642-1301338",
-		"keyline-icons/sharp-twotone#2010014-2010905",
-		"keyline-icons/stroke#1560205-1560951",
-		"keyline-icons/twotone#2373995-2374950"
+	"layers2": [
+		"reicon/filled#3078278-3079589",
+		"reicon/outline#4089500-4090411"
 	],
-	"reframe": [
-		"keyline-icons/duotone#1700202-1701519",
-		"keyline-icons/filled#1704489-1705760",
-		"keyline-icons/sharp-duotone#1508520-1509631",
-		"keyline-icons/sharp-filled#1450092-1451157",
-		"keyline-icons/sharp-stroke#1047752-1048501",
-		"keyline-icons/sharp-twotone#1621690-1622865",
-		"keyline-icons/stroke#1241189-1242344",
-		"keyline-icons/twotone#1904340-1905925"
+	"widget5": [
+		"reicon/filled#2284451-2286202",
+		"reicon/outline#3039486-3046677"
 	],
-	"sneaker": [
-		"keyline-icons/duotone#1921531-1924381",
-		"keyline-icons/filled#1926933-1930049",
-		"keyline-icons/sharp-duotone#1693643-1696298",
-		"keyline-icons/sharp-filled#1627573-1629622",
-		"keyline-icons/sharp-stroke#1177307-1178549",
-		"keyline-icons/sharp-twotone#1820657-1822941",
-		"keyline-icons/stroke#1400799-1402340",
-		"keyline-icons/twotone#2140527-2142954"
+	"dollar2": [
+		"reicon/filled#1667545-1668669",
+		"reicon/outline#2220988-2222301"
 	],
-	"lounger": [
-		"keyline-icons/duotone#2066319-2068523",
-		"keyline-icons/filled#2081662-2083843",
-		"keyline-icons/sharp-duotone#1818582-1820795",
-		"keyline-icons/sharp-filled#1751019-1753209",
-		"keyline-icons/sharp-stroke#1266529-1267016",
-		"keyline-icons/sharp-twotone#1958507-1960884",
-		"keyline-icons/stroke#1519897-1520375",
-		"keyline-icons/twotone#2313837-2316205"
+	"camera3": [
+		"reicon/filled#3396226-3397103",
+		"reicon/outline#4492615-4495668"
 	],
-	"snorkel": [
-		"keyline-icons/duotone#1924385-1924976",
-		"keyline-icons/filled#1930053-1930623",
-		"keyline-icons/sharp-duotone#1696302-1696880",
-		"keyline-icons/sharp-filled#1629626-1630183",
-		"keyline-icons/sharp-stroke#1178553-1178885",
-		"keyline-icons/sharp-twotone#1822945-1823583",
-		"keyline-icons/stroke#1402344-1402955",
-		"keyline-icons/twotone#2142958-2143878"
+	"shield2": [
+		"reicon/filled#2229053-2229734",
+		"reicon/outline#2957469-2959942"
 	],
-	"pitcher": [
-		"keyline-icons/duotone#1649620-1651746",
-		"keyline-icons/filled#1659150-1660173",
-		"keyline-icons/sharp-duotone#1465308-1467351",
-		"keyline-icons/sharp-filled#1408319-1409309",
-		"keyline-icons/sharp-stroke#1017352-1017728",
-		"keyline-icons/sharp-twotone#1571873-1572597",
-		"keyline-icons/stroke#1204349-1204927",
-		"keyline-icons/twotone#1845869-1846880"
+	"document2": [
+		"reicon/filled#839677-840362",
+		"reicon/outline#1078758-1079150"
 	],
-	"rocking": [
-		"keyline-icons/duotone#1737409-1737967",
-		"keyline-icons/filled#1738624-1739139",
-		"keyline-icons/sharp-duotone#1539780-1540338",
-		"keyline-icons/sharp-filled#1478390-1478905",
-		"keyline-icons/sharp-stroke#1069001-1069530",
-		"keyline-icons/sharp-twotone#1652644-1653211",
-		"keyline-icons/stroke#1266701-1267230",
-		"keyline-icons/twotone#1940834-1941401"
+	"charge2": [
+		"reicon/filled#2869453-2870610",
+		"reicon/outline#3766853-3769288"
 	],
-	"pilcrow": [
-		"keyline-icons/duotone#1637226-1638336",
-		"keyline-icons/filled#1647090-1648114",
-		"keyline-icons/sharp-duotone#1454595-1455778",
-		"keyline-icons/sharp-filled#1397830-1398927",
-		"keyline-icons/sharp-stroke#1009776-1010915",
-		"keyline-icons/sharp-twotone#1559825-1561035",
-		"keyline-icons/stroke#1194455-1195479",
-		"keyline-icons/twotone#1831760-1832897"
+	"shapes3": [
+		"reicon/filled#1990146-1990959",
+		"reicon/outline#2616072-2616732"
 	],
-	"shamrock": [
-		"keyline-icons/duotone#1837361-1838346",
-		"keyline-icons/filled#1840506-1841470",
-		"keyline-icons/sharp-duotone#1619064-1620054",
-		"keyline-icons/sharp-filled#1554051-1555020",
-		"keyline-icons/sharp-stroke#1121402-1122554",
-		"keyline-icons/sharp-twotone#1733049-1734908",
-		"keyline-icons/stroke#1332989-1334140",
-		"keyline-icons/twotone#2040060-2041932"
+	"search2": [
+		"reicon/filled#2111752-2112416",
+		"reicon/outline#2786966-2787761"
 	],
-	"redirect": [
-		"keyline-icons/duotone#1698136-1698468",
-		"keyline-icons/filled#1702558-1702890",
-		"keyline-icons/sharp-duotone#1506409-1506715",
-		"keyline-icons/sharp-filled#1448116-1448422",
-		"keyline-icons/sharp-stroke#1045837-1046143",
-		"keyline-icons/sharp-twotone#1619419-1619734",
-		"keyline-icons/stroke#1239347-1239679",
-		"keyline-icons/twotone#1902114-1902455"
+	"hiking3": [
+		"reicon/filled#2433450-2436243",
+		"reicon/outline#3257338-3260416"
 	],
-	"wardrobe": [
-		"keyline-icons/duotone#2313814-2314718",
-		"keyline-icons/filled#2319433-2320340",
-		"keyline-icons/sharp-duotone#2043218-2043846",
-		"keyline-icons/sharp-filled#1962953-1963517",
-		"keyline-icons/sharp-stroke#1418743-1419082",
-		"keyline-icons/sharp-twotone#2197415-2197920",
-		"keyline-icons/stroke#1702697-1703090",
-		"keyline-icons/twotone#2595698-2596257"
+	"logout6": [
+		"reicon/filled#3104131-3104910",
+		"reicon/outline#4108725-4109278"
 	],
-	"utensils": [
-		"keyline-icons/duotone#2271153-2272724",
-		"keyline-icons/filled#2273158-2274706",
-		"keyline-icons/sharp-duotone#1997305-1998900",
-		"keyline-icons/sharp-filled#1919734-1921306",
-		"keyline-icons/sharp-stroke#1395227-1395690",
-		"keyline-icons/sharp-twotone#2155399-2157182",
-		"keyline-icons/stroke#1668484-1668989",
-		"keyline-icons/twotone#2542590-2544390"
+	"slider2": [
+		"reicon/filled#3546366-3550708",
+		"reicon/outline#4661657-4667038"
 	],
-	"radicand": [
-		"keyline-icons/duotone#1688206-1689255",
-		"keyline-icons/filled#1694525-1694998",
-		"keyline-icons/sharp-duotone#1498503-1499180",
-		"keyline-icons/sharp-filled#1440753-1441132",
-		"keyline-icons/sharp-stroke#1039531-1039890",
-		"keyline-icons/sharp-twotone#1609587-1610273",
-		"keyline-icons/stroke#1231525-1231978",
-		"keyline-icons/twotone#1890304-1891362"
+	"logout2": [
+		"reicon/filled#3101630-3102495",
+		"reicon/outline#4106487-4107006"
 	],
-	"symmetry": [
-		"keyline-icons/duotone#2079260-2080565",
-		"keyline-icons/filled#2094440-2095834",
-		"keyline-icons/sharp-duotone#1831596-1832797",
-		"keyline-icons/sharp-filled#1764096-1765396",
-		"keyline-icons/sharp-stroke#1274982-1275590",
-		"keyline-icons/sharp-twotone#1972520-1973781",
-		"keyline-icons/stroke#1528545-1529534",
-		"keyline-icons/twotone#2328196-2329940"
+	"vacuum2": [
+		"reicon/filled#1054457-1055659",
+		"reicon/outline#1413093-1414434"
 	],
-	"speakers": [
-		"keyline-icons/duotone#1940510-1942024",
-		"keyline-icons/filled#1944550-1945471",
-		"keyline-icons/sharp-duotone#1709031-1710485",
-		"keyline-icons/sharp-filled#1641910-1642771",
-		"keyline-icons/sharp-stroke#1185986-1186595",
-		"keyline-icons/sharp-twotone#1836555-1837359",
-		"keyline-icons/stroke#1414030-1414804",
-		"keyline-icons/twotone#2161959-2162935"
+	"group11": [
+		"reicon/filled#3294866-3295602",
+		"reicon/outline#4366052-4366788"
 	],
-	"underwear": [
-		"keyline-icons/duotone#2234607-2235242",
-		"keyline-icons/filled#2237863-2238428",
-		"keyline-icons/sharp-duotone#1962938-1963239",
-		"keyline-icons/sharp-filled#1886505-1886961",
-		"keyline-icons/sharp-stroke#1367521-1367836",
-		"keyline-icons/sharp-twotone#2113756-2114425",
-		"keyline-icons/stroke#1637644-1638279",
-		"keyline-icons/twotone#2496619-2497731"
+	"closet2": [
+		"reicon/filled#1004488-1005647",
+		"reicon/outline#1347242-1349579"
 	],
-	"parenthesis": [
-		"keyline-icons/duotone#1591543-1592224",
-		"keyline-icons/filled#1602431-1603112",
-		"keyline-icons/sharp-duotone#1414156-1414942",
-		"keyline-icons/sharp-filled#1359272-1360058",
-		"keyline-icons/sharp-stroke#982866-983652",
-		"keyline-icons/sharp-twotone#1510868-1511672",
-		"keyline-icons/stroke#1159021-1159702",
-		"keyline-icons/twotone#1772716-1773415"
+	"health3": [
+		"reicon/filled#1386320-1387295",
+		"reicon/outline#1869267-1869963"
 	],
-	"semicolon": [
-		"keyline-icons/duotone#1812521-1813134",
-		"keyline-icons/filled#1816558-1817171",
-		"keyline-icons/sharp-duotone#1598655-1599283",
-		"keyline-icons/sharp-filled#1534708-1535336",
-		"keyline-icons/sharp-stroke#1107482-1108110",
-		"keyline-icons/sharp-twotone#1712711-1713348",
-		"keyline-icons/stroke#1314491-1315104",
-		"keyline-icons/twotone#2013603-2014225"
+	"eraser4": [
+		"reicon/filled#2737375-2738050",
+		"reicon/outline#3607650-3608325"
 	],
-	"multicooker": [
-		"keyline-icons/duotone#1512752-1513862",
-		"keyline-icons/filled#1527544-1528671",
-		"keyline-icons/sharp-duotone#1343914-1344927",
-		"keyline-icons/sharp-filled#1297519-1298550",
-		"keyline-icons/sharp-stroke#938117-938477",
-		"keyline-icons/sharp-twotone#1436019-1437075",
-		"keyline-icons/stroke#1102744-1103317",
-		"keyline-icons/twotone#1682113-1683382"
+	"upload3": [
+		"reicon/filled#3263105-3264751",
+		"reicon/outline#4322120-4323882"
 	],
-	"dispenser": [
-		"keyline-icons/duotone#1925534-1926715",
-		"keyline-icons/filled#1931181-1932234",
-		"keyline-icons/sharp-duotone#1697477-1698666",
-		"keyline-icons/sharp-filled#1630780-1631826",
-		"keyline-icons/sharp-stroke#1179482-1180035",
-		"keyline-icons/sharp-twotone#1824189-1825271",
-		"keyline-icons/stroke#1403513-1404249",
-		"keyline-icons/twotone#2144445-2145716"
+	"wineglass": [
+		"reicon/filled#965609-967270",
+		"reicon/outline#1278605-1280400"
 	],
-	"spotlight": [
-		"keyline-icons/duotone#1946645-1948020",
-		"keyline-icons/filled#1951048-1952344",
-		"keyline-icons/sharp-duotone#1714898-1716230",
-		"keyline-icons/sharp-filled#1647859-1649112",
-		"keyline-icons/sharp-stroke#1189861-1190305",
-		"keyline-icons/sharp-twotone#1841592-1843018",
-		"keyline-icons/stroke#1418686-1419303",
-		"keyline-icons/twotone#2167784-2169433"
+	"wallet4": [
+		"reicon/filled#1812543-1813810",
+		"reicon/outline#2395087-2395904"
 	],
-	"triangles": [
-		"keyline-icons/duotone#2204387-2208313",
-		"keyline-icons/filled#2207088-2211241",
-		"keyline-icons/sharp-duotone#1937451-1940525",
-		"keyline-icons/sharp-filled#1860527-1863442",
-		"keyline-icons/sharp-stroke#1350264-1351634",
-		"keyline-icons/sharp-twotone#2086114-2089807",
-		"keyline-icons/stroke#1615961-1618311",
-		"keyline-icons/twotone#2462304-2467477"
+	"widget6": [
+		"reicon/filled#2286206-2287333",
+		"reicon/outline#3046681-3050147"
 	],
-	"shepherds": [
-		"keyline-icons/duotone#1845162-1846312",
-		"keyline-icons/filled#1847816-1848561",
-		"keyline-icons/sharp-duotone#1626125-1626975",
-		"keyline-icons/sharp-filled#1561107-1561658",
-		"keyline-icons/sharp-stroke#1127110-1127672",
-		"keyline-icons/sharp-twotone#1742813-1743705",
-		"keyline-icons/stroke#1339926-1340611",
-		"keyline-icons/twotone#2051124-2052283"
+	"buttons": [
+		"reicon/filled#1166137-1169472",
+		"reicon/outline#1554950-1557164"
 	],
-	"centerline": [
-		"keyline-icons/duotone#2204387-2208313",
-		"keyline-icons/filled#2207088-2211241",
-		"keyline-icons/sharp-duotone#1937451-1940525",
-		"keyline-icons/sharp-filled#1860527-1863442",
-		"keyline-icons/sharp-stroke#1350264-1351634",
-		"keyline-icons/sharp-twotone#2086114-2089807",
-		"keyline-icons/stroke#1615961-1618311",
-		"keyline-icons/twotone#2462304-2467477"
+	"dialog2": [
+		"reicon/filled#1463127-1465897",
+		"reicon/outline#1993409-1998152"
 	],
-	"unbalanced": [
-		"keyline-icons/duotone#1772111-1775668",
-		"keyline-icons/filled#1774437-1777836",
-		"keyline-icons/sharp-duotone#1563942-1567601",
-		"keyline-icons/sharp-filled#1501178-1504679",
-		"keyline-icons/sharp-stroke#1084108-1085476",
-		"keyline-icons/sharp-twotone#1677341-1681404",
-		"keyline-icons/stroke#1285203-1287113",
-		"keyline-icons/twotone#1971351-1975908"
+	"group12": [
+		"reicon/filled#3295606-3296302",
+		"reicon/outline#4366792-4367488"
 	],
-	"resolution": [
-		"keyline-icons/duotone#1720598-1724711",
-		"keyline-icons/filled#1720586-1729030",
-		"keyline-icons/sharp-duotone#1525623-1530051",
-		"keyline-icons/sharp-filled#1464692-1471540",
-		"keyline-icons/sharp-stroke#1061191-1064665",
-		"keyline-icons/sharp-twotone#1638518-1643270",
-		"keyline-icons/stroke#1256204-1259963",
-		"keyline-icons/twotone#1924108-1929085"
+	"eraser3": [
+		"reicon/filled#2736661-2737371",
+		"reicon/outline#3606978-3607646"
 	],
-	"transcript": [
-		"keyline-icons/duotone#2192703-2193284",
-		"keyline-icons/filled#2195262-2196104",
-		"keyline-icons/sharp-duotone#1927226-1927727",
-		"keyline-icons/sharp-filled#1850405-1850967",
-		"keyline-icons/sharp-stroke#1343410-1343742",
-		"keyline-icons/sharp-twotone#2074275-2074811",
-		"keyline-icons/stroke#1608083-1608495",
-		"keyline-icons/twotone#2448838-2449533"
+	"status2": [
+		"reicon/filled#2107168-2108334",
+		"reicon/outline#2784155-2784738"
+	],
+	"tennis2": [
+		"reicon/filled#2468353-2472068",
+		"reicon/outline#3299926-3303680"
+	],
+	"broken2": [
+		"reicon/filled#2519724-2520390",
+		"reicon/outline#3360812-3362475"
+	],
+	"mirror2": [
+		"reicon/filled#3135682-3136609",
+		"reicon/outline#4147946-4149346"
+	],
+	"eraser2": [
+		"reicon/filled#2735642-2736657",
+		"reicon/outline#3606299-3606974"
+	],
+	"bezier2": [
+		"reicon/filled#2697438-2698908",
+		"reicon/outline#3571458-3572928"
+	],
+	"benzene": [
+		"reicon/filled#1365385-1366859",
+		"reicon/outline#1830833-1834126"
+	],
+	"streets": [
+		"reicon/filled#1351735-1355064",
+		"reicon/outline#1809042-1817544"
+	],
+	"unread2": [
+		"reicon/filled#1926740-1927878",
+		"reicon/outline#2558367-2560572"
+	],
+	"hiking2": [
+		"reicon/filled#2431175-2433446",
+		"reicon/outline#3254779-3257334"
+	],
+	"window2": [
+		"reicon/filled#3279926-3281630",
+		"reicon/outline#4344197-4346879"
+	],
+	"camera4": [
+		"reicon/filled#3397107-3398019",
+		"reicon/outline#4495672-4496453"
+	],
+	"camera2": [
+		"reicon/filled#3395468-3396222",
+		"reicon/outline#4491855-4492611"
+	],
+	"armchair2": [
+		"reicon/filled#988926-990832",
+		"reicon/outline#1320825-1324195"
+	],
+	"corkscrew": [
+		"reicon/filled#931168-932522",
+		"reicon/outline#1233803-1235765"
+	],
+	"widget3": [
+		"reicon/filled#2282098-2283173",
+		"reicon/outline#3032511-3034221"
+	],
+	"trellis": [
+		"reicon/filled#1050369-1052823",
+		"reicon/outline#1406758-1411350"
+	],
+	"mirror4": [
+		"reicon/filled#1030844-1031304",
+		"reicon/outline#1373657-1374072"
+	],
+	"additem": [
+		"reicon/filled#2839251-2840180",
+		"reicon/outline#3722079-3722680"
+	],
+	"remote3": [
+		"reicon/filled#1041216-1042456",
+		"reicon/outline#1392177-1394871"
+	],
+	"square6": [
+		"reicon/filled#2147184-2149121",
+		"reicon/outline#2842387-2845351"
+	],
+	"remove3": [
+		"reicon/filled#3463109-3464522",
+		"reicon/outline#4574196-4575068"
+	],
+	"floppy2": [
+		"reicon/filled#2995704-2997540",
+		"reicon/outline#3966083-3968804"
+	],
+	"bottom3": [
+		"reicon/filled#2495801-2496460",
+		"reicon/outline#3329910-3330477"
+	],
+	"router3": [
+		"reicon/filled#1113332-1115373",
+		"reicon/outline#1480977-1483359"
+	],
+	"headphones2": [
+		"reicon/filled#635249-637600",
+		"reicon/outline#810347-815473"
+	],
+	"hanger2": [
+		"reicon/filled#3033718-3035738",
+		"reicon/outline#4016348-4019469"
+	],
+	"group10": [
+		"reicon/filled#3294185-3294862",
+		"reicon/outline#4365371-4366048"
+	],
+	"calculator5": [
+		"reicon/filled#390719-393293",
+		"reicon/outline#500734-501534"
+	],
+	"wallet2": [
+		"reicon/filled#1808937-1809926",
+		"reicon/outline#2392451-2393324"
+	],
+	"filter3": [
+		"reicon/filled#2246578-2247542",
+		"reicon/outline#2976783-2977542"
+	],
+	"record4": [
+		"reicon/filled#3585108-3585877",
+		"reicon/outline#4713179-4713592"
+	],
+	"widget4": [
+		"reicon/filled#2283177-2284447",
+		"reicon/outline#3034225-3039482"
+	],
+	"ticket3": [
+		"reicon/filled#1773636-1775174",
+		"reicon/outline#2352253-2353140"
+	],
+	"wallet3": [
+		"reicon/filled#1809930-1812539",
+		"reicon/outline#2393328-2395083"
+	],
+	"unlock3": [
+		"reicon/filled#2236985-2237901",
+		"reicon/outline#2969258-2969842"
+	],
+	"square8": [
+		"reicon/filled#2149125-2150069",
+		"reicon/outline#2845355-2846221"
+	],
+	"tuning2": [
+		"reicon/filled#2273509-2274834",
+		"reicon/outline#3010370-3012125"
+	],
+	"headphones5": [
+		"reicon/filled#637604-639519",
+		"reicon/outline#815477-817409"
+	],
+	"search4": [
+		"reicon/filled#2113581-2114380",
+		"reicon/outline#2789767-2790634"
+	],
+	"shield4": [
+		"reicon/filled#2229738-2230454",
+		"reicon/outline#2959946-2960609"
+	],
+	"remote2": [
+		"reicon/filled#1039708-1041212",
+		"reicon/outline#1389175-1392173"
+	],
+	"weight2": [
+		"reicon/filled#2492655-2493605",
+		"reicon/outline#3326213-3326925"
+	],
+	"shapes2": [
+		"reicon/filled#1989502-1990142",
+		"reicon/outline#2615408-2616068"
+	],
+	"fatrows": [
+		"reicon/filled#2505795-2506266",
+		"reicon/outline#3347708-3348267"
+	],
+	"server4": [
+		"reicon/filled#1118199-1121070",
+		"reicon/outline#1488720-1493573"
+	],
+	"widget2": [
+		"reicon/filled#2280884-2282094",
+		"reicon/outline#3028450-3032507"
+	],
+	"washer2": [
+		"reicon/filled#1059125-1060602",
+		"reicon/outline#1419508-1422501"
+	],
+	"repeate": [
+		"reicon/filled#3592350-3595323",
+		"reicon/outline#4720980-4722184"
+	],
+	"tuning3": [
+		"reicon/filled#2274838-2276487",
+		"reicon/outline#3012129-3014477"
+	],
+	"tuning4": [
+		"reicon/filled#2276491-2278135",
+		"reicon/outline#3014481-3016829"
+	],
+	"driver2": [
+		"reicon/filled#2819926-2821197",
+		"reicon/outline#3707158-3707723"
+	],
+	"square5": [
+		"reicon/filled#2144942-2147180",
+		"reicon/outline#2837485-2842383"
+	],
+	"wallet5": [
+		"reicon/filled#1813814-1815159",
+		"reicon/outline#2395908-2396914"
+	],
+	"hashtag2": [
+		"reicon/filled#1504522-1505485",
+		"reicon/outline#2037607-2037990"
+	],
+	"scanner2": [
+		"reicon/filled#2193248-2197163",
+		"reicon/outline#2900795-2904467"
+	],
+	"dropper5": [
+		"reicon/filled#1383071-1384184",
+		"reicon/outline#1863436-1866026"
+	],
+	"setting3": [
+		"reicon/filled#2254308-2255602",
+		"reicon/outline#2984279-2985356"
+	],
+	"dropper4": [
+		"reicon/filled#1381864-1383067",
+		"reicon/outline#1860632-1863432"
+	],
+	"clipboard3": [
+		"reicon/filled#817391-818564",
+		"reicon/outline#1060043-1061167"
+	],
+	"element3": [
+		"reicon/filled#1963101-1963927",
+		"reicon/outline#2587348-2588262"
+	],
+	"speedometer3": [
+		"reicon/filled#746074-747073",
+		"reicon/outline#975985-976785"
+	],
+	"scooter2": [
+		"reicon/filled#1988034-1989498",
+		"reicon/outline#2613561-2615404"
+	],
+	"message3": [
+		"reicon/filled#1545996-1546738",
+		"reicon/outline#2092135-2092749"
+	],
+	"hashtag3": [
+		"reicon/filled#1505489-1506663",
+		"reicon/outline#2037994-2038530"
+	],
+	"receipt5": [
+		"reicon/filled#1743877-1744875",
+		"reicon/outline#2300435-2301133"
+	],
+	"setting2": [
+		"reicon/filled#2253117-2254304",
+		"reicon/outline#2982956-2984275"
+	],
+	"paperclip6": [
+		"reicon/filled#878148-878979",
+		"reicon/outline#1142011-1142483"
+	],
+	"dislike3": [
+		"reicon/filled#1162679-1163696",
+		"reicon/outline#1551914-1552741"
+	],
+	"dropper2": [
+		"reicon/filled#1377334-1379601",
+		"reicon/outline#1853193-1856883"
+	],
+	"element2": [
+		"reicon/filled#1962471-1963097",
+		"reicon/outline#2586607-2587344"
+	],
+	"writing2": [
+		"reicon/filled#2541747-2543286",
+		"reicon/outline#3381202-3382093"
+	],
+	"element4": [
+		"reicon/filled#1963931-1964699",
+		"reicon/outline#2588266-2589118"
+	],
+	"routing3": [
+		"reicon/filled#1344326-1345274",
+		"reicon/outline#1796156-1797594"
+	],
+	"gallery2": [
+		"reicon/filled#3474647-3475848",
+		"reicon/outline#4585665-4588298"
+	],
+	"palette2": [
+		"reicon/filled#2769217-2770427",
+		"reicon/outline#3650743-3653604"
+	],
+	"shuffle3": [
+		"reicon/filled#3604620-3606970",
+		"reicon/outline#4732325-4733410"
+	],
+	"palette3": [
+		"reicon/filled#2770431-2771411",
+		"reicon/outline#3653608-3654914"
+	],
+	"glasses2": [
+		"reicon/filled#3020964-3022255",
+		"reicon/outline#3999973-4001746"
+	],
+	"compass2": [
+		"reicon/filled#1282808-1283918",
+		"reicon/outline#1731935-1734396"
+	],
+	"scissor2": [
+		"reicon/filled#2800515-2801558",
+		"reicon/outline#3688861-3689448"
+	],
+	"cycling2": [
+		"reicon/filled#2404378-2406020",
+		"reicon/outline#3200595-3202405"
+	],
+	"scanner4": [
+		"reicon/filled#2197167-2198345",
+		"reicon/outline#2904471-2904958"
+	],
+	"gamepad4": [
+		"reicon/filled#3005800-3007032",
+		"reicon/outline#3982512-3983966"
+	],
+	"receive3": [
+		"reicon/filled#1616512-1618110",
+		"reicon/outline#2168805-2169440"
+	],
+	"dropper3": [
+		"reicon/filled#1379605-1381860",
+		"reicon/outline#1856887-1860628"
+	],
+	"receipt3": [
+		"reicon/filled#1741905-1742654",
+		"reicon/outline#2298535-2299267"
+	],
+	"setting4": [
+		"reicon/filled#2255606-2257100",
+		"reicon/outline#2985360-2986167"
+	],
+	"traffic2": [
+		"reicon/filled#3242513-3244564",
+		"reicon/outline#4292537-4294317"
+	],
+	"speaker4": [
+		"reicon/filled#3611875-3612722",
+		"reicon/outline#4740335-4741044"
+	],
+	"keyhole2": [
+		"reicon/filled#2157608-2158542",
+		"reicon/outline#2860328-2862530"
+	],
+	"magicpen": [
+		"reicon/filled#2751454-2753738",
+		"reicon/outline#3629528-3630338"
+	],
+	"archive4": [
+		"reicon/filled#1853464-1854856",
+		"reicon/outline#2461998-2462787"
+	],
+	"absorber": [
+		"reicon/filled#1991576-1994340",
+		"reicon/outline#2617349-2622758"
+	],
+	"scissor3": [
+		"reicon/filled#2801562-2802432",
+		"reicon/outline#3689452-3690322"
+	],
+	"gameboy3": [
+		"reicon/filled#2424471-2425639",
+		"reicon/outline#3247428-3248249"
+	],
+	"receipt2": [
+		"reicon/filled#1741162-1741901",
+		"reicon/outline#2297932-2298531"
+	],
+	"routing5": [
+		"reicon/filled#1345278-1346853",
+		"reicon/outline#1797598-1798576"
+	],
+	"history3": [
+		"reicon/filled#2660287-2664507",
+		"reicon/outline#3503923-3508079"
+	],
+	"station3": [
+		"reicon/filled#2823700-2824551",
+		"reicon/outline#3708915-3709586"
+	],
+	"station2": [
+		"reicon/filled#1129919-1131856",
+		"reicon/outline#1509218-1511293"
+	],
+	"setting5": [
+		"reicon/filled#2257104-2259024",
+		"reicon/outline#2986171-2986907"
+	],
+	"archive2": [
+		"reicon/filled#1852733-1853460",
+		"reicon/outline#2461527-2461994"
+	],
+	"happyemoji": [
+		"reicon/filled#785148-785822",
+		"reicon/outline#1025230-1025753"
+	],
+	"gallery3": [
+		"reicon/filled#3475852-3477544",
+		"reicon/outline#4588302-4591238"
+	],
+	"command3": [
+		"reicon/filled#1092472-1093049",
+		"reicon/outline#1453410-1454075"
+	],
+	"sidebar2": [
+		"reicon/filled#1123464-1124106",
+		"reicon/outline#1499093-1501224"
+	],
+	"paperclip2": [
+		"reicon/filled#877129-878144",
+		"reicon/outline#1141425-1142007"
+	],
+	"bandage2": [
+		"reicon/filled#1363945-1365381",
+		"reicon/outline#1829119-1830829"
+	],
+	"tornado2": [
+		"reicon/filled#3759452-3766300",
+		"reicon/outline#4925451-4931521"
+	],
+	"wineglass2": [
+		"reicon/filled#967274-967895",
+		"reicon/outline#1280404-1281164"
+	],
+	"cosmetic": [
+		"reicon/filled#2943646-2944533",
+		"reicon/outline#3879858-3881300"
+	],
+	"message2": [
+		"reicon/filled#1545401-1545992",
+		"reicon/outline#2091556-2092131"
+	],
+	"receipt4": [
+		"reicon/filled#1742658-1743873",
+		"reicon/outline#2299271-2300431"
+	],
+	"history2": [
+		"reicon/filled#2658516-2660283",
+		"reicon/outline#3502152-3503919"
+	],
+	"gallery5": [
+		"reicon/filled#3477548-3478545",
+		"reicon/outline#4591242-4591943"
+	],
+	"routing2": [
+		"reicon/filled#1342981-1344322",
+		"reicon/outline#1795249-1796152"
+	],
+	"passport2": [
+		"reicon/filled#2077683-2078665",
+		"reicon/outline#2755160-2756509"
+	],
+	"settings2": [
+		"reicon/filled#2260047-2262646",
+		"reicon/outline#2989886-2996232"
+	],
+	"envelopes": [
+		"reicon/filled#1492552-1495219",
+		"reicon/outline#2025413-2028953"
+	],
+	"settings4": [
+		"reicon/filled#2262650-2263310",
+		"reicon/outline#2996236-2996711"
+	],
+	"favorite2": [
+		"reicon/filled#2095414-2096227",
+		"reicon/outline#2771132-2771845"
+	],
+	"notebook2": [
+		"reicon/filled#2073530-2075552",
+		"reicon/outline#2749206-2751956"
+	],
+	"messages4": [
+		"reicon/filled#1549727-1550464",
+		"reicon/outline#2095583-2096546"
+	],
+	"messages3": [
+		"reicon/filled#1548816-1549723",
+		"reicon/outline#2094661-2095579"
+	],
+	"soundwave": [
+		"reicon/filled#3609029-3611871",
+		"reicon/outline#4736033-4740331"
+	],
+	"banknote2": [
+		"reicon/filled#1589040-1591300",
+		"reicon/outline#2137250-2140609"
+	],
+	"calendar3": [
+		"reicon/filled#2647785-2649962",
+		"reicon/outline#3494179-3494868"
+	],
+	"playlist4": [
+		"reicon/filled#1267469-1268927",
+		"reicon/outline#1710983-1712395"
+	],
+	"category2": [
+		"reicon/filled#2913812-2914780",
+		"reicon/outline#3844170-3844990"
+	],
+	"calendar4": [
+		"reicon/filled#2649966-2653222",
+		"reicon/outline#3494872-3495684"
+	],
+	"bookmark3": [
+		"reicon/filled#2892553-2894440",
+		"reicon/outline#3808303-3811005"
+	],
+	"firstline": [
+		"reicon/filled#2506270-2507262",
+		"reicon/outline#3348271-3348807"
+	],
+	"hospital3": [
+		"reicon/filled#1391105-1391879",
+		"reicon/outline#1875421-1876083"
+	],
+	"dumbbell2": [
+		"reicon/filled#2407129-2409132",
+		"reicon/outline#3207316-3214231"
+	],
+	"notebook3": [
+		"reicon/filled#2075556-2076537",
+		"reicon/outline#2751960-2753680"
+	],
+	"dumbbell4": [
+		"reicon/filled#2411147-2412468",
+		"reicon/outline#3219123-3222992"
+	],
+	"password3": [
+		"reicon/filled#2178805-2179769",
+		"reicon/outline#2884990-2887459"
+	],
+	"calendar2": [
+		"reicon/filled#2646340-2647781",
+		"reicon/outline#3492734-3494175"
+	],
+	"playlist2": [
+		"reicon/filled#1264503-1266324",
+		"reicon/outline#1705573-1708821"
+	],
+	"suitcase2": [
+		"reicon/filled#1837745-1839384",
+		"reicon/outline#2432028-2435400"
+	],
+	"directbox": [
+		"reicon/filled#1468868-1476395",
+		"reicon/outline#1999599-2002364"
+	],
+	"dumbbell3": [
+		"reicon/filled#2409136-2411143",
+		"reicon/outline#3214235-3219119"
+	],
+	"triangle2": [
+		"reicon/filled#2848490-2849242",
+		"reicon/outline#3738170-3739156"
+	],
+	"messages2": [
+		"reicon/filled#1547623-1548812",
+		"reicon/outline#2093546-2094657"
+	],
+	"envelope2": [
+		"reicon/filled#1490450-1492548",
+		"reicon/outline#2022849-2025409"
+	],
+	"smallcaps": [
+		"reicon/filled#2552048-2553392",
+		"reicon/outline#3389710-3390397"
+	],
+	"disscount": [
+		"reicon/filled#1734927-1735784",
+		"reicon/outline#2292370-2293032"
+	],
+	"discover2": [
+		"reicon/filled#1290817-1291630",
+		"reicon/outline#1739144-1739771"
+	],
+	"grammerly": [
+		"reicon/filled#2511588-2512350",
+		"reicon/outline#3351971-3352523"
+	],
+	"textalign": [
+		"reicon/filled#2578719-2583938",
+		"reicon/outline#3418962-3421383"
+	],
+	"signpost2": [
+		"reicon/filled#1348694-1350835",
+		"reicon/outline#1803198-1808154"
+	],
+	"playlist3": [
+		"reicon/filled#1266328-1267465",
+		"reicon/outline#1708825-1710979"
+	],
+	"confetti2": [
+		"reicon/filled#2935226-2940819",
+		"reicon/outline#3870114-3875896"
+	],
+	"signpost4": [
+		"reicon/filled#1350839-1351731",
+		"reicon/outline#1808158-1809038"
+	],
+	"vertical2": [
+		"reicon/filled#2266239-2266967",
+		"reicon/outline#2999897-3000498"
+	],
+	"playlist5": [
+		"reicon/filled#1268931-1270599",
+		"reicon/outline#1712399-1715566"
+	],
+	"password2": [
+		"reicon/filled#2177232-2178801",
+		"reicon/outline#2883998-2884986"
+	],
+	"arrows-action": [
+		"reicon/filled#138968-253031",
+		"reicon/outline#179672-313418"
+	],
+	"dumbbells": [
+		"reicon/filled#2412472-2415263",
+		"reicon/outline#3222996-3232206"
+	],
+	"bookmark5": [
+		"reicon/filled#1157866-1158887",
+		"reicon/outline#1547424-1548250"
+	],
+	"strongbox": [
+		"reicon/filled#2233857-2234658",
+		"reicon/outline#2965244-2966194"
+	],
+	"download3": [
+		"reicon/filled#2970657-2972298",
+		"reicon/outline#3932859-3934617"
+	],
+	"presentation2": [
+		"reicon/filled#450609-451700",
+		"reicon/outline#573183-574810"
+	],
+	"strongbox2": [
+		"reicon/filled#2234662-2235576",
+		"reicon/outline#2966198-2966868"
+	],
+	"briefcase4": [
+		"reicon/filled#2053446-2055144",
+		"reicon/outline#2717129-2719946"
+	],
+	"treadmill2": [
+		"reicon/filled#2474676-2477202",
+		"reicon/outline#3306481-3309328"
+	],
+	"forbidden2": [
+		"reicon/filled#2999065-2999966",
+		"reicon/outline#3971741-3972596"
+	],
+	"chandelier": [
+		"reicon/filled#1001829-1002819",
+		"reicon/outline#1342664-1344102"
+	],
+	"translate4": [
+		"reicon/filled#2583942-2586139",
+		"reicon/outline#3421387-3422500"
+	],
+	"briefcase2": [
+		"reicon/filled#2048574-2051510",
+		"reicon/outline#2709404-2712992"
+	],
+	"dumbbells2": [
+		"reicon/filled#2415267-2417922",
+		"reicon/outline#3232210-3241719"
+	],
+	"copyright3": [
+		"reicon/filled#2942946-2943642",
+		"reicon/outline#3879337-3879854"
+	],
+	"paperclip4": [
+		"reicon/filled#1557612-1558880",
+		"reicon/outline#2103237-2104255"
+	],
+	"paperclip3": [
+		"reicon/filled#1555254-1557608",
+		"reicon/outline#2100951-2103233"
+	],
+	"autobrightness": [
+		"reicon/filled#521690-523165",
+		"reicon/outline#659829-661065"
+	],
+	"briefcase3": [
+		"reicon/filled#2051514-2053442",
+		"reicon/outline#2712996-2717125"
+	],
+	"nightstand": [
+		"reicon/filled#1031308-1032784",
+		"reicon/outline#1374076-1377246"
+	],
+	"translate2": [
+		"reicon/filled#1138070-1140045",
+		"reicon/outline#1518937-1522166"
+	],
+	"hourglass2": [
+		"reicon/filled#2665267-2666386",
+		"reicon/outline#3510338-3512958"
+	],
+	"thumbtack2": [
+		"reicon/filled#1233975-1235677",
+		"reicon/outline#1666690-1669809"
+	],
+	"stickynote": [
+		"reicon/filled#1912404-1915441",
+		"reicon/outline#2542227-2542886"
+	],
+	"forbidden3": [
+		"reicon/filled#2999970-3001037",
+		"reicon/outline#3972600-3973253"
+	],
+	"colorfilter": [
+		"reicon/filled#2720926-2722213",
+		"reicon/outline#3593871-3594833"
+	],
+	"paintbucket": [
+		"reicon/filled#2765568-2767474",
+		"reicon/outline#3645534-3646258"
+	],
+	"nightstand3": [
+		"reicon/filled#1034040-1035211",
+		"reicon/outline#1380156-1382509"
+	],
+	"microphone2": [
+		"reicon/filled#3514920-3516423",
+		"reicon/outline#4628634-4629353"
+	],
+	"justifyleft": [
+		"reicon/filled#2580486-2581315",
+		"reicon/outline#3419779-3420176"
+	],
+	"volleyball2": [
+		"reicon/filled#2480223-2481853",
+		"reicon/outline#3312956-3314870"
+	],
+	"headphones3": [
+		"reicon/filled#3038313-3039869",
+		"reicon/outline#4024026-4027294"
+	],
+	"nightstand2": [
+		"reicon/filled#1032788-1034036",
+		"reicon/outline#1377250-1380152"
+	],
+	"screencast2": [
+		"reicon/filled#1116735-1118195",
+		"reicon/outline#1485464-1488716"
+	],
+	"horizontal2": [
+		"reicon/filled#2264808-2265539",
+		"reicon/outline#2998268-2998872"
+	],
+	"calculator2": [
+		"reicon/filled#2056790-2058721",
+		"reicon/outline#2723951-2727196"
+	],
+	"stretching2": [
+		"reicon/filled#2462595-2464185",
+		"reicon/outline#3293512-3295293"
+	],
+	"designtools": [
+		"reicon/filled#2729385-2731165",
+		"reicon/outline#3602455-3604078"
+	],
+	"accumulator": [
+		"reicon/filled#1937258-1940294",
+		"reicon/outline#2565679-2571899"
+	],
+	"microphone3": [
+		"reicon/filled#3516427-3517831",
+		"reicon/outline#4629357-4629968"
+	],
+	"nightstand4": [
+		"reicon/filled#1035215-1036579",
+		"reicon/outline#1382513-1385245"
+	],
+	"calculator3": [
+		"reicon/filled#2901496-2904338",
+		"reicon/outline#3822201-3825848"
+	],
+	"mortarboard": [
+		"reicon/filled#2067342-2069738",
+		"reicon/outline#2738875-2742680"
+	],
+	"meditation2": [
+		"reicon/filled#2439372-2442913",
+		"reicon/outline#3263806-3267614"
+	],
+	"screenmirroring": [
+		"reicon/filled#711881-712362",
+		"reicon/outline#920258-920790"
+	],
+	"personalcard": [
+		"reicon/filled#1731511-1732630",
+		"reicon/outline#2289908-2290707"
+	],
+	"cryptography": [
+		"reicon/filled#2122784-2125383",
+		"reicon/outline#2806193-2807443"
+	],
+	"convertshape": [
+		"reicon/filled#1956897-1958078",
+		"reicon/outline#2582235-2582898"
+	],
+	"justifyright": [
+		"reicon/filled#2581319-2582163",
+		"reicon/outline#3420180-3420580"
+	],
+	"sledgehammer": [
+		"reicon/filled#3199984-3201265",
+		"reicon/outline#4229163-4232600"
+	],
+	"notification3": [
+		"reicon/filled#1936128-1937254",
+		"reicon/outline#2564541-2565675"
+	],
+	"justifycenter": [
+		"reicon/filled#2579651-2580482",
+		"reicon/outline#3419376-3419775"
+	],
+	"notification2": [
+		"reicon/filled#1934634-1936124",
+		"reicon/outline#2564057-2564537"
+	],
+	"convertshape2": [
+		"reicon/filled#1958082-1959264",
+		"reicon/outline#2582902-2583566"
+	],
+	"skateboarding2": [
+		"reicon/filled#2458627-2461114",
+		"reicon/outline#3289118-3291857"
+	],
+	"text-formatting": [
+		"reicon/filled#2493609-2589009",
+		"reicon/outline#3326929-3426983"
+	],
+	"pharagraphspacing": [
+		"reicon/filled#2544285-2545538",
+		"reicon/outline#3382724-3383218"
+	],
+	"item2": [
+		"reicon/filled#73212-74028",
+		"reicon/filled#102430-103280",
+		"reicon/outline#79022-79838",
+		"reicon/outline#115816-116666"
+	],
+	"up3": [
+		"reicon/filled#62340-62955",
+		"reicon/filled#3677353-3678303",
+		"reicon/outline#70502-70967",
+		"reicon/outline#4825682-4826335"
+	],
+	"left3": [
+		"reicon/filled#39791-40418",
+		"reicon/filled#2497272-2497928",
+		"reicon/outline#45090-45557",
+		"reicon/outline#3331197-3331707"
+	],
+	"right3": [
+		"reicon/filled#46461-46879",
+		"reicon/filled#2497932-2498589",
+		"reicon/outline#52487-52956",
+		"reicon/outline#3331711-3332220"
+	],
+	"star3": [
+		"reicon/filled#322099-325393",
+		"reicon/filled#1206147-1207798",
+		"reicon/outline#413792-415926",
+		"reicon/outline#1616600-1618148"
+	],
+	"5s": [
+		"reicon/filled#3431169-3432589",
+		"reicon/filled#3599318-3600739",
+		"reicon/outline#4539459-4540827",
+		"reicon/outline#4726882-4728254"
+	],
+	"code2": [
+		"reicon/filled#826131-827382",
+		"reicon/filled#1088260-1089080",
+		"reicon/outline#1070960-1071544",
+		"reicon/outline#1449377-1449904"
+	],
+	"15s": [
+		"reicon/filled#3427620-3429406",
+		"reicon/filled#3597527-3599314",
+		"reicon/outline#4537029-4538734",
+		"reicon/outline#4725169-4726878"
+	],
+	"wifi3": [
+		"reicon/filled#762453-764079",
+		"reicon/filled#3055570-3057741",
+		"reicon/outline#1000555-1001093",
+		"reicon/outline#4058284-4061472"
+	],
+	"text2": [
+		"reicon/filled#837644-838424",
+		"reicon/filled#1540339-1541059",
+		"reicon/outline#1077835-1078288",
+		"reicon/outline#2086018-2086575"
+	],
+	"lib": [
+		"reicon/filled#3526120-3528938",
+		"reicon/filled#3637122-3638630",
+		"reicon/outline#4634363-4638829",
+		"reicon/outline#4777883-4781006"
+	],
+	"10s": [
+		"reicon/filled#3423269-3424939",
+		"reicon/filled#3595852-3597523",
+		"reicon/outline#4534694-4536235",
+		"reicon/outline#4723620-4725165"
+	],
+	"text3": [
+		"reicon/filled#814907-816186",
+		"reicon/filled#2577738-2578715",
+		"reicon/outline#1058799-1059448",
+		"reicon/outline#3418458-3418958"
+	],
+	"speaker2": [
+		"reicon/filled#739621-741254",
+		"reicon/filled#1049390-1050365",
+		"reicon/outline#965900-968586",
+		"reicon/outline#1404549-1406754"
+	],
+	"low2": [
+		"reicon/filled#2886652-2888469",
+		"reicon/filled#3669991-3671084",
+		"reicon/outline#3794282-3797372",
+		"reicon/outline#4817993-4818640"
+	],
+	"bug2": [
+		"reicon/filled#1068577-1070608",
+		"reicon/filled#2089307-2091732",
+		"reicon/outline#1431645-1434120",
+		"reicon/outline#2764896-2766987"
+	],
+	"sun2": [
+		"reicon/filled#3717092-3718891",
+		"reicon/filled#3743416-3744989",
+		"reicon/outline#4876482-4879537",
+		"reicon/outline#4910986-4911606"
+	],
+	"cloud3": [
+		"reicon/filled#892713-893874",
+		"reicon/filled#1081996-1082591",
+		"reicon/outline#1170591-1171259",
+		"reicon/outline#1441492-1442164"
+	],
+	"pen2": [
+		"reicon/filled#2543290-2544281",
+		"reicon/filled#2793929-2795633",
+		"reicon/outline#3382097-3382720",
+		"reicon/outline#3679380-3682987"
+	],
+	"off2": [
+		"reicon/filled#1918728-1920344",
+		"reicon/filled#2978096-2979644",
+		"reicon/outline#2547706-2549876",
+		"reicon/outline#3939592-3941636"
+	],
+	"plus2": [
+		"reicon/filled#1707553-1709278",
+		"reicon/filled#2102482-2103666",
+		"reicon/outline#2261809-2264393",
+		"reicon/outline#2779002-2780136"
+	],
+	"plus3": [
+		"reicon/filled#1079031-1080418",
+		"reicon/filled#2103670-2105348",
+		"reicon/outline#1439676-1440491",
+		"reicon/outline#2780140-2782467"
+	],
+	"note3": [
+		"reicon/filled#1902057-1903016",
+		"reicon/filled#3536430-3537554",
+		"reicon/outline#2526277-2527382",
+		"reicon/outline#4648523-4650916"
+	],
+	"home2": [
+		"reicon/filled#1015615-1016214",
+		"reicon/filled#3209889-3211303",
+		"reicon/outline#1360233-1360863",
+		"reicon/outline#4248368-4251199"
+	],
+	"note4": [
+		"reicon/filled#1903020-1904556",
+		"reicon/filled#3537558-3538697",
+		"reicon/outline#2527386-2528366",
+		"reicon/outline#4650920-4653255"
+	],
+	"lamp2": [
+		"reicon/filled#1007503-1008857",
+		"reicon/filled#1028017-1028873",
+		"reicon/outline#1352757-1355110",
+		"reicon/outline#1370999-1371538"
+	],
+	"note2": [
+		"reicon/filled#1900900-1902053",
+		"reicon/filled#3535856-3536426",
+		"reicon/outline#2525641-2526273",
+		"reicon/outline#4647816-4648519"
+	],
+	"home4": [
+		"reicon/filled#1043540-1045174",
+		"reicon/filled#3059475-3060381",
+		"reicon/outline#1395878-1396598",
+		"reicon/outline#4064199-4066627"
+	],
+	"tick2": [
+		"reicon/filled#1629157-1630455",
+		"reicon/filled#2303750-2305184",
+		"reicon/outline#2178666-2179267",
+		"reicon/outline#3072618-3073466"
+	],
+	"lock2": [
+		"reicon/filled#2164774-2166323",
+		"reicon/filled#2211008-2212463",
+		"reicon/outline#2870720-2871306",
+		"reicon/outline#2922490-2925684"
+	],
+	"edit3": [
+		"reicon/filled#3332118-3332793",
+		"reicon/filled#3454393-3456204",
+		"reicon/outline#4403817-4404704",
+		"reicon/outline#4567889-4569078"
+	],
+	"minus2": [
+		"reicon/filled#2097029-2098467",
+		"reicon/filled#3341506-3342748",
+		"reicon/outline#2772745-2773703",
+		"reicon/outline#4420935-4422638"
+	],
+	"pulse2": [
+		"reicon/filled#1389427-1391101",
+		"reicon/filled#1407312-1409015",
+		"reicon/outline#1872915-1875417",
+		"reicon/outline#1899042-1902258"
+	],
+	"check3": [
+		"reicon/filled#1248357-1250941",
+		"reicon/filled#2920197-2920852",
+		"reicon/outline#1684418-1688047",
+		"reicon/outline#3854245-3854894"
+	],
+	"money3": [
+		"reicon/filled#1727977-1728626",
+		"reicon/filled#1799141-1800007",
+		"reicon/outline#2286895-2287556",
+		"reicon/outline#2383092-2384781"
+	],
+	"frame2": [
+		"reicon/filled#2742714-2743618",
+		"reicon/filled#3634293-3635980",
+		"reicon/outline#3620050-3620564",
+		"reicon/outline#4773708-4777149"
+	],
+	"minus4": [
+		"reicon/filled#2099423-2100157",
+		"reicon/filled#3342752-3343564",
+		"reicon/outline#2775866-2776918",
+		"reicon/outline#4422642-4423564"
+	],
+	"bookmark2": [
+		"reicon/filled#1156990-1157862",
+		"reicon/filled#2029271-2030910",
+		"reicon/outline#1546820-1547420",
+		"reicon/outline#2678616-2681562"
+	],
+	"component2": [
+		"reicon/filled#1956398-1956893",
+		"reicon/filled#1985532-1986116",
+		"reicon/outline#2581736-2582231",
+		"reicon/outline#2609796-2610380"
+	],
+	"x2": [
+		"reicon/filled#1260889-1262096",
+		"reicon/filled#2348062-2349913",
+		"reicon/filled#3363831-3365306",
+		"reicon/outline#1700940-1702147",
+		"reicon/outline#3135558-3137924",
+		"reicon/outline#4447729-4449764"
+	],
+	"smile2": [
+		"reicon/filled#805239-806792",
+		"reicon/filled#1165169-1166133",
+		"reicon/filled#3049541-3050682",
+		"reicon/outline#1050255-1051644",
+		"reicon/outline#1554292-1554946",
+		"reicon/outline#4046240-4048907"
+	],
+	"send3": [
+		"reicon/filled#1574322-1575051",
+		"reicon/filled#1624313-1625908",
+		"reicon/filled#1717938-1719580",
+		"reicon/outline#2124187-2124622",
+		"reicon/outline#2176440-2177072",
+		"reicon/outline#2273805-2274515"
+	],
+	"open2": [
+		"reicon/filled#1484318-1486681",
+		"reicon/filled#2156627-2157604",
+		"reicon/filled#2159309-2160114",
+		"reicon/outline#2013964-2017342",
+		"reicon/outline#2858081-2860324",
+		"reicon/outline#2864586-2865146"
+	],
+	"heart2": [
+		"reicon/filled#1188053-1188689",
+		"reicon/filled#1254321-1255292",
+		"reicon/filled#3336615-3337942",
+		"reicon/outline#1582603-1584288",
+		"reicon/outline#1692290-1694302",
+		"reicon/outline#4411722-4414501"
+	],
+	"check2": [
+		"reicon/filled#1247309-1248353",
+		"reicon/filled#2330203-2331929",
+		"reicon/filled#3325636-3326930",
+		"reicon/outline#1683352-1684414",
+		"reicon/outline#3106484-3108717",
+		"reicon/outline#4397021-4398925"
+	],
+	"search3": [
+		"reicon/filled#2112420-2113577",
+		"reicon/filled#2640299-2641403",
+		"reicon/filled#3351475-3352143",
+		"reicon/outline#2787765-2789763",
+		"reicon/outline#3487853-3488725",
+		"reicon/outline#4431296-4431949"
+	],
+	"remove2": [
+		"reicon/filled#1619866-1621315",
+		"reicon/filled#1924026-1926035",
+		"reicon/filled#2781697-2782817",
+		"reicon/outline#2170503-2171247",
+		"reicon/outline#2554092-2556515",
+		"reicon/outline#3662894-3664014"
+	],
+	"add3": [
+		"reicon/filled#887450-888517",
+		"reicon/filled#1785227-1786479",
+		"reicon/filled#2617928-2621195",
+		"reicon/filled#3444679-3446118",
+		"reicon/outline#1159717-1160330",
+		"reicon/outline#2366987-2368239",
+		"reicon/outline#3462880-3463961",
+		"reicon/outline#4555269-4556080"
 	]
 }
