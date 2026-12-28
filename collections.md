@@ -451,3 +451,5 @@
   [MIT](https://github.com/dqev/reicon/blob/main/LICENSE)
 - [theSVG](https://github.com/glincker/thesvg) licensed under the
   [MIT](https://github.com/glincker/thesvg/blob/main/LICENSE)
+- [Kineticons](https://github.com/fabwaseem/kineticons) licensed under the
+  [MIT](https://github.com/fabwaseem/kineticons/blob/main/LICENSE)
