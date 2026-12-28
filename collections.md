@@ -449,3 +449,5 @@
   the [MIT](https://github.com/keyline-icons/keyline-icons/blob/main/LICENSE)
 - [Reicon](https://github.com/dqev/reicon) licensed under the
   [MIT](https://github.com/dqev/reicon/blob/main/LICENSE)
+- [theSVG](https://github.com/glincker/thesvg) licensed under the
+  [MIT](https://github.com/glincker/thesvg/blob/main/LICENSE)
