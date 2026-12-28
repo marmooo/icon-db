@@ -158,7 +158,10 @@
 	{
 		"set": "noto-color-emoji",
 		"styles": {
-			"color": 0
+			"color.1": 1063,
+			"color.2": 978,
+			"color.3": 927,
+			"color.4": 553
 		},
 		"order": 17
 	},
@@ -640,6 +643,13 @@
 		"order": 68
 	},
 	{
+		"set": "flagkit",
+		"styles": {
+			"default": 255
+		},
+		"order": 69
+	},
+	{
 		"set": "typicons",
 		"styles": {
 			"default": 232,
@@ -976,6 +986,17 @@
 		"order": 104
 	},
 	{
+		"set": "gridicons",
+		"styles": {
+			"bold": 1,
+			"color": 1,
+			"default": 196,
+			"line": 1,
+			"outline": 8
+		},
+		"order": 105
+	},
+	{
 		"set": "mono-icons",
 		"styles": {
 			"bold": 1,
@@ -1157,7 +1178,10 @@
 	},
 	{
 		"set": "mingcute-icon",
-		"styles": {},
+		"styles": {
+			"filled": 2263,
+			"regular": 2263
+		},
 		"order": 126
 	},
 	{
@@ -1374,6 +1398,13 @@
 		"order": 146
 	},
 	{
+		"set": "streamline-covid",
+		"styles": {
+			"default": 142
+		},
+		"order": 147
+	},
+	{
 		"set": "streamline-cyber",
 		"styles": {
 			"default": 994,
@@ -1390,6 +1421,14 @@
 			"line": 28
 		},
 		"order": 149
+	},
+	{
+		"set": "streamline-emojis",
+		"styles": {
+			"default": 785,
+			"light": 2
+		},
+		"order": 150
 	},
 	{
 		"set": "streamline-freehand",
@@ -1412,6 +1451,36 @@
 		"order": 152
 	},
 	{
+		"set": "streamline-kameleon",
+		"styles": {
+			"default": 594,
+			"light": 6
+		},
+		"order": 153
+	},
+	{
+		"set": "streamline-logos",
+		"styles": {
+			"default": 1359,
+			"line": 3
+		},
+		"order": 154
+	},
+	{
+		"set": "streamline-memes",
+		"styles": {
+			"default": 84
+		},
+		"order": 155
+	},
+	{
+		"set": "streamline-nasty",
+		"styles": {
+			"default": 45
+		},
+		"order": 156
+	},
+	{
 		"set": "streamline-pixel",
 		"styles": {
 			"color": 7,
@@ -1420,6 +1489,36 @@
 			"light": 3
 		},
 		"order": 157
+	},
+	{
+		"set": "streamline-plump",
+		"styles": {
+			"color": 8,
+			"default": 3963,
+			"filled": 8,
+			"light": 8,
+			"line": 12,
+			"outline": 6
+		},
+		"order": 158
+	},
+	{
+		"set": "streamline-sharp",
+		"styles": {
+			"color": 8,
+			"default": 3938,
+			"light": 16,
+			"line": 30,
+			"outline": 8
+		},
+		"order": 159
+	},
+	{
+		"set": "streamline-stickies",
+		"styles": {
+			"default": 200
+		},
+		"order": 160
 	},
 	{
 		"set": "streamline-ultimate",
@@ -1476,7 +1575,7 @@
 		"styles": {
 			"default": 1736
 		},
-		"order": 167
+		"order": 166
 	},
 	{
 		"set": "audi-icons",
@@ -1486,7 +1585,7 @@
 			"line": 6,
 			"sharp": 16
 		},
-		"order": 168
+		"order": 167
 	},
 	{
 		"set": "atlas-icons",
@@ -1499,7 +1598,7 @@
 			"rounded": 3,
 			"thin": 2614
 		},
-		"order": 169
+		"order": 168
 	},
 	{
 		"set": "iconamoon",
@@ -1513,7 +1612,7 @@
 			"thin": 304,
 			"twotone": 304
 		},
-		"order": 170
+		"order": 169
 	},
 	{
 		"set": "meteocons",
@@ -1522,7 +1621,7 @@
 			"filled": 472,
 			"line": 472
 		},
-		"order": 171
+		"order": 170
 	},
 	{
 		"set": "mynaui-icons",
@@ -1531,7 +1630,7 @@
 			"default": 1302,
 			"line": 8
 		},
-		"order": 172
+		"order": 171
 	},
 	{
 		"set": "gravity-ui-icons",
@@ -1542,7 +1641,7 @@
 			"light": 1,
 			"line": 30
 		},
-		"order": 173
+		"order": 172
 	},
 	{
 		"set": "framework7-icons",
@@ -1554,7 +1653,7 @@
 			"line": 16,
 			"outline": 1
 		},
-		"order": 174
+		"order": 173
 	},
 	{
 		"set": "scarlab-icons",
@@ -1567,14 +1666,14 @@
 			"outline": 377,
 			"solid": 377
 		},
-		"order": 175
+		"order": 174
 	},
 	{
 		"set": "hugeicons",
 		"styles": {
 			"default": 4654
 		},
-		"order": 176
+		"order": 175
 	},
 	{
 		"set": "jtb-icons",
@@ -1585,7 +1684,7 @@
 			"line": 22,
 			"rounded": 2
 		},
-		"order": 177
+		"order": 176
 	},
 	{
 		"set": "spectrum-css-workflow-icons-v2",
@@ -1598,7 +1697,7 @@
 			"line": 4,
 			"outline": 52
 		},
-		"order": 178
+		"order": 177
 	},
 	{
 		"set": "denali-icons",
@@ -1609,7 +1708,7 @@
 			"line": 10,
 			"solid": 600
 		},
-		"order": 179
+		"order": 178
 	},
 	{
 		"set": "breeze-icons",
@@ -1625,7 +1724,7 @@
 			"sharp": 1,
 			"solid": 1
 		},
-		"order": 180
+		"order": 179
 	},
 	{
 		"set": "mageicons",
@@ -1635,7 +1734,7 @@
 			"light": 6,
 			"twotone": 50
 		},
-		"order": 181
+		"order": 180
 	},
 	{
 		"set": "token-icons",
@@ -1643,7 +1742,7 @@
 			"color": 2062,
 			"mono": 1811
 		},
-		"order": 182
+		"order": 181
 	},
 	{
 		"set": "swm-icon-pack",
@@ -1653,7 +1752,7 @@
 			"duotone": 275,
 			"outline": 275
 		},
-		"order": 183
+		"order": 182
 	},
 	{
 		"set": "web3-icons",
@@ -1664,7 +1763,7 @@
 			"default.2": 2492,
 			"solid": 2
 		},
-		"order": 184
+		"order": 183
 	},
 	{
 		"set": "stash-icons",
@@ -1675,7 +1774,7 @@
 			"solid": 209,
 			"twotone": 325
 		},
-		"order": 185
+		"order": 184
 	},
 	{
 		"set": "dinkie-icons",
@@ -1684,7 +1783,7 @@
 			"filled": 345,
 			"small": 187
 		},
-		"order": 186
+		"order": 185
 	},
 	{
 		"set": "siemens-industrial-experience-icons",
@@ -1696,7 +1795,7 @@
 			"line": 13,
 			"solid": 1
 		},
-		"order": 187
+		"order": 186
 	},
 	{
 		"set": "boxicons-v2",
@@ -1705,7 +1804,7 @@
 			"regular": 814,
 			"solid": 665
 		},
-		"order": 188
+		"order": 187
 	},
 	{
 		"set": "boxicons",
@@ -1720,7 +1819,7 @@
 			"rounded": 6,
 			"sharp": 1
 		},
-		"order": 189
+		"order": 188
 	},
 	{
 		"set": "glyphs-core-icons",
@@ -1732,7 +1831,7 @@
 			"outline": 863,
 			"solid": 27
 		},
-		"order": 190
+		"order": 189
 	},
 	{
 		"set": "glyphs-brands-icons",
@@ -1742,14 +1841,14 @@
 			"sharp": 1,
 			"solid": 161
 		},
-		"order": 191
+		"order": 190
 	},
 	{
 		"set": "glyphs-flags-icons",
 		"styles": {
 			"default": 579
 		},
-		"order": 192
+		"order": 191
 	},
 	{
 		"set": "pinhead-map-icons",
@@ -1761,7 +1860,7 @@
 			"rounded": 37,
 			"solid": 2
 		},
-		"order": 193
+		"order": 192
 	},
 	{
 		"set": "selfh-st-icons",
@@ -1770,7 +1869,7 @@
 			"default": 2632,
 			"light": 2522
 		},
-		"order": 194
+		"order": 193
 	},
 	{
 		"set": "iconmind",
@@ -1782,7 +1881,7 @@
 			"outline-regular": 5287,
 			"outline-thin": 5287
 		},
-		"order": 195
+		"order": 194
 	},
 	{
 		"set": "keyline-icons",
@@ -1796,7 +1895,7 @@
 			"stroke": 2702,
 			"twotone": 2702
 		},
-		"order": 196
+		"order": 195
 	},
 	{
 		"set": "reicon",
@@ -1804,7 +1903,7 @@
 			"filled": 2627,
 			"outline": 2707
 		},
-		"order": 197
+		"order": 196
 	},
 	{
 		"set": "thesvg",
@@ -1837,27 +1936,23 @@
 			"wordmark-light": 200,
 			"wordmark-mono": 1
 		},
-		"order": 198
+		"order": 197
 	},
 	{
 		"set": "kineticons",
 		"styles": {
-			"outline": 2850,
+			"duotone": 2083,
 			"filled": 2850,
-			"duotone": 2850
+			"outline": 2083
 		},
-		"order": 199
+		"order": 198
 	},
 	{
 		"set": "kubai-line",
 		"styles": {
-			"bold": 1,
-			"default": 1639,
-			"light": 3,
-			"line": 19,
-			"outline": 1
+			"line": 1663
 		},
-		"order": 200
+		"order": 199
 	},
 	{
 		"set": "iconaut",
@@ -1867,17 +1962,14 @@
 			"solid": 1893,
 			"twotone": 1893
 		},
-		"order": 201
+		"order": 200
 	},
 	{
 		"set": "noviair-light",
 		"styles": {
-			"bold": 1,
-			"default": 1994,
-			"light": 2,
-			"line": 4
+			"light": 2001
 		},
-		"order": 202
+		"order": 201
 	},
 	{
 		"set": "xero-emoji",
@@ -1898,7 +1990,7 @@
 			"color.8": 448,
 			"color.9": 558
 		},
-		"order": 203
+		"order": 202
 	},
 	{
 		"set": "uix-icons",
@@ -1912,63 +2004,20 @@
 			"stroke-sharp.1": 22638,
 			"stroke-sharp.2": 684
 		},
+		"order": 203
+	},
+	{
+		"set": "kubai-duotone",
+		"styles": {
+			"duotone": 822
+		},
 		"order": 204
 	},
 	{
-		"set": "emojione",
+		"set": "noviair",
 		"styles": {
-			"color.1": 478,
-			"color.2": 672
+			"outline": 2001
 		},
-		"order": null
-	},
-	{
-		"set": "emojitwo",
-		"styles": {
-			"color": 1835
-		},
-		"order": null
-	},
-	{
-		"set": "flagkit",
-		"styles": {
-			"default": 255
-		},
-		"order": null
-	},
-	{
-		"set": "gridicons-icons",
-		"styles": {
-			"bold": 1,
-			"color": 1,
-			"default": 196,
-			"line": 1,
-			"outline": 8
-		},
-		"order": null
-	},
-	{
-		"set": "remixicon",
-		"styles": {
-			"default": 151,
-			"filled": 1539,
-			"outline": 1539
-		},
-		"order": null
-	},
-	{
-		"set": "spectrum-css-workflow-icons",
-		"styles": {
-			"color": 19,
-			"default": 1786
-		},
-		"order": null
-	},
-	{
-		"set": "streamline-covid-icons",
-		"styles": {
-			"default": 142
-		},
-		"order": null
+		"order": 205
 	}
 ]

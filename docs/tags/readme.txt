@@ -1,0 +1,17 @@
+font-awesome/default#361563-362665
+css-gg/default#347671-348686
+vscode-icons/default#1405712-1406524
+coreui-icons-brand-icons/default#810860-812098
+icons8-line-awesome/default#754752-755921
+tela-icon-theme/default#2596609-2599218
+libreicons/default#1819196-1821366
+material-icon-theme/default#568637-568896
+thesvg/default.2#5928774-5930113
+thesvg/mono#4393144-4394466
+kineticons/filled#2784295-2785712
+uix-icons/solid.2#4804072-4805286
+uix-icons/solid.3#7145645-7148602
+uix-icons/stroke-rounded.1#5762145-5762598
+uix-icons/stroke-rounded.1#10461785-10462560
+uix-icons/stroke-sharp.1#4761402-4761884
+uix-icons/stroke-sharp.1#8666937-8667739

@@ -155,7 +155,7 @@
   [CC0-1.0](https://github.com/spothq/cryptocurrency-icons/blob/master/LICENSE.md)
 - [flag-icons](https://github.com/lipis/flag-icons) licensed under the
   [MIT](https://github.com/lipis/flag-icons/blob/main/LICENSE)
-- [FlatKit](https://github.com/madebybowtie/FlagKit) licensed under the
+- [FlagKit](https://github.com/madebybowtie/FlagKit) licensed under the
   [MIT](https://github.com/madebybowtie/FlagKit/blob/master/LICENSE)
 - [Typicons](https://github.com/stephenhutchings/typicons.font) licensed under
   the [CC-BY-SA-4.0](https://github.com/stephenhutchings/typicons.font)
@@ -379,8 +379,6 @@
   [MIT](https://github.com/planetabhi/sargam-icons/blob/main/LICENSE.txt)
 - [Iconsax](https://github.com/lusaxweb/iconsax) licensed under the
   [custom](https://iconsax.io/#license)
-- [WebHostingHub Glyphs](https://www.webhostinghub.com/glyphs/) licensed under
-  the [SIL-OFL-1.1](https://github.com/BanzaiTokyo/webhostinghub-glyphs)
 - [Fluent UI MDL2](https://github.com/microsoft/fluentui/tree/master/packages/react-icons-mdl2)
   licensed under the
   [MIT](https://github.com/microsoft/fluentui/blob/master/packages/react-icons-mdl2/LICENSE)
@@ -463,3 +461,7 @@
   [CC-BY-4.0](https://github.com/maximusmaximus/xeroemoji/blob/main/LICENSE)
 - [UIX Icons](https://github.com/mdrakibshekh/uix-icons) licensed under the
   [MIT](https://github.com/mdrakibshekh/uix-icons/blob/main/LICENSE)
+- [Kubai Duotone](https://github.com/kubai087/kubai-icons) licensed under the
+  [MIT](https://github.com/kubai087/kubai-icons/blob/main/licenses/LICENSE-ICONS)
+- [NoviAir](https://github.com/Novissium/NoviAir) licensed under the
+  [CC-BY-4.0](https://github.com/Novissium/NoviAir/blob/main/LICENSE)
