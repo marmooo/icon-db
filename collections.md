@@ -455,3 +455,5 @@
   [MIT](https://github.com/fabwaseem/kineticons/blob/main/LICENSE)
 - [Kubai Line](https://github.com/kubai087/kubai-icons) licensed under the
   [MIT](https://github.com/kubai087/kubai-icons/blob/main/licenses/LICENSE-ICONS)
+- [Iconaut](https://github.com/iconaut-design/icons) licensed under the
+  [MIT](https://github.com/iconaut-design/icons/blob/main/LICENSE)
