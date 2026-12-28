@@ -461,3 +461,5 @@
   [CC-BY-4.0](https://github.com/Novissium/NoviAir/blob/main/LICENSE)
 - [Xero Emoji](https://github.com/maximusmaximus/xeroemoji) licensed under the
   [CC-BY-4.0](https://github.com/maximusmaximus/xeroemoji/blob/main/LICENSE)
+- [UIX Icons](https://github.com/mdrakibshekh/uix-icons) licensed under the
+  [MIT](https://github.com/mdrakibshekh/uix-icons/blob/main/LICENSE)
