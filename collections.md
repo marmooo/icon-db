@@ -459,3 +459,5 @@
   [MIT](https://github.com/iconaut-design/icons/blob/main/LICENSE)
 - [NoviAir Light](https://github.com/Novissium/NoviAir) licensed under the
   [CC-BY-4.0](https://github.com/Novissium/NoviAir/blob/main/LICENSE)
+- [Xero Emoji](https://github.com/maximusmaximus/xeroemoji) licensed under the
+  [CC-BY-4.0](https://github.com/maximusmaximus/xeroemoji/blob/main/LICENSE)
