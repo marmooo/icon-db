@@ -601,6 +601,9 @@
 	"@lockup": [
 		"thesvg/lockup#3-21574"
 	],
+	"@bulk": [
+		"fm-icons/bulk#3-1161255"
+	],
 	"$": [
 		"glyph/default#628085-629260"
 	],
@@ -684,6 +687,9 @@
 	],
 	"icondark": [
 		"thesvg/icon-dark#3-2905"
+	],
+	"@linear": [
+		"fm-icons/linear#3-997592"
 	],
 	"arrownext": [
 		"ooui/default#2161-2791"
@@ -2953,6 +2959,9 @@
 	"bcare": [
 		"lawnicons/default#681249-681634"
 	],
+	"@glass": [
+		"fm-icons-color/glass#3-3447220"
+	],
 	"inwx": [
 		"thesvg/default.2#1262093-1265423"
 	],
@@ -3264,9 +3273,6 @@
 	],
 	"ypt": [
 		"lawnicons/default#7434907-7435363"
-	],
-	"@broken": [
-		"swm-icon-pack/broken#3-204660"
 	],
 	"oxo": [
 		"lawnicons/default#4879420-4880011"
@@ -30988,6 +30994,9 @@
 	"fuzzyclock": [
 		"breeze-icons/default.1#3381256-3389258"
 	],
+	"@glass-light": [
+		"fm-icons-color/glass-light#3-3471762"
+	],
 	"additional": [
 		"breeze-icons/default.2#3623034-3624912"
 	],
@@ -35261,6 +35270,10 @@
 	"ryot": [
 		"thesvg/dark#597505-599852",
 		"thesvg/default.2#6390404-6392737"
+	],
+	"@broken": [
+		"swm-icon-pack/broken#3-204660",
+		"fm-icons/broken#3-1054468"
 	],
 	"chart5": [
 		"reicon/filled#405402-406038",
@@ -44925,10 +44938,6 @@
 	"hak": [
 		"arcticons/default.1#6872480-6873654",
 		"arcticons/default.3#3150100-3151274"
-	],
-	"busd": [
-		"mingcute-icon/filled#511951-512840",
-		"mingcute-icon/regular#619271-620507"
 	],
 	"thw": [
 		"arcticons/default.1#7038804-7039827",
@@ -110958,12 +110967,6 @@
 		"uix-icons/stroke-rounded.1#9615089-9615534",
 		"uix-icons/stroke-sharp.1#7993024-7993388"
 	],
-	"essetional": [
-		"iconsax/bold#370159-475288",
-		"iconsax/default#1564393-1865453",
-		"iconsax/outline#828745-989761",
-		"iconsax/twotone#484173-579600"
-	],
 	"psychiatry": [
 		"material-symbols/outline#3081094-3082123",
 		"material-symbols/rounded#4545980-4547243",
@@ -111846,12 +111849,6 @@
 		"thesvg/mono#5311923-5312993",
 		"thesvg/wordmark#1913633-1917465",
 		"kineticons/filled#2895065-2896143"
-	],
-	"programing": [
-		"iconsax/bold#677815-709580",
-		"iconsax/default#2442382-2539776",
-		"iconsax/outline#1297750-1346802",
-		"iconsax/twotone#771854-802185"
 	],
 	"appium": [
 		"svg-logos/default.1#864346-865386",
@@ -118915,13 +118912,6 @@
 		"thesvg/line#20380-21682",
 		"thesvg/wordmark#405632-409230"
 	],
-	"ui8": [
-		"iconsax/default#853444-855525",
-		"iconsax/default#993589-995701",
-		"iconsax/default#1104368-1106380",
-		"iconsax/outline#558042-561164",
-		"iconsax/twotone#331905-333982"
-	],
 	"home2": [
 		"ikonate/default#58593-58891",
 		"reicon/filled#1015615-1016214",
@@ -119110,13 +119100,6 @@
 		"uix-icons/solid.1#9744606-9745322",
 		"uix-icons/stroke-rounded.1#3656173-3656835",
 		"uix-icons/stroke-sharp.1#3015444-3016140"
-	],
-	"ftx": [
-		"iconsax/default#796085-796976",
-		"iconsax/default#921355-922240",
-		"iconsax/default#1054322-1055198",
-		"iconsax/outline#455393-456565",
-		"iconsax/twotone#276349-277260"
 	],
 	"herd": [
 		"libreicons/default#1551642-1555967",
@@ -119552,13 +119535,6 @@
 		"tela-icon-theme/default#298429-299859",
 		"material-icon-theme/default#113619-113835"
 	],
-	"tenx": [
-		"iconsax/default#845828-846422",
-		"iconsax/default#984252-985089",
-		"iconsax/default#1096888-1097455",
-		"iconsax/outline#544881-546005",
-		"iconsax/twotone#324060-324636"
-	],
 	"sting": [
 		"game-icons/default#6415036-6418269",
 		"uix-icons/solid.2#9322965-9323949",
@@ -119673,13 +119649,6 @@
 		"mingcute-icon/filled#1849993-1851248",
 		"mingcute-icon/regular#2152448-2153815",
 		"mingcute-icon/regular#2168338-2169759"
-	],
-	"augur": [
-		"iconsax/default#760240-760948",
-		"iconsax/default#875249-876603",
-		"iconsax/default#1018701-1019389",
-		"iconsax/outline#398106-399528",
-		"iconsax/twotone#240019-240732"
 	],
 	"axial": [
 		"pinhead-map-icons/default#120781-122178",
@@ -119831,13 +119800,6 @@
 		"uix-icons/stroke-rounded.1#5236752-5237709",
 		"uix-icons/stroke-sharp.1#4321610-4322628"
 	],
-	"quant": [
-		"iconsax/default#832891-834335",
-		"iconsax/default#973057-974006",
-		"iconsax/default#1085330-1086742",
-		"iconsax/outline#526050-528904",
-		"iconsax/twotone#311388-312831"
-	],
 	"flywheel": [
 		"thesvg/default.1#9746700-9754520",
 		"uix-icons/solid.2#5594207-5595786",
@@ -119905,13 +119867,6 @@
 		"iconpark-icons/default#1414318-1414815",
 		"game-icons/default#2646377-2647098"
 	],
-	"enjin": [
-		"iconsax/default#788148-788901",
-		"iconsax/default#908077-908848",
-		"iconsax/default#1045067-1045864",
-		"iconsax/outline#443275-444230",
-		"iconsax/twotone#268287-269087"
-	],
 	"galley": [
 		"game-icons/default#1809836-1810921",
 		"uix-icons/solid.2#6374086-6380694",
@@ -119935,13 +119890,6 @@
 		"breeze-icons/default.1#9756753-9758167",
 		"breeze-icons/default.1#10308315-10311214",
 		"breeze-icons/default.2#635599-637316"
-	],
-	"kyber": [
-		"iconsax/default#813483-814449",
-		"iconsax/default#941123-942229",
-		"iconsax/default#1068079-1068981",
-		"iconsax/outline#485375-487151",
-		"iconsax/twotone#292979-293966"
 	],
 	"rca": [
 		"material-design/default#173333-173763",
@@ -120355,13 +120303,6 @@
 		"visual-studio-code-icons/light#355053-356168",
 		"codicons/default#752791-755885"
 	],
-	"decred": [
-		"iconsax/default#781373-782170",
-		"iconsax/default#899483-900578",
-		"iconsax/default#1038848-1039551",
-		"iconsax/outline#430374-432319",
-		"iconsax/twotone#261654-262419"
-	],
 	"interceptor": [
 		"vscode-icons/default#952493-957185",
 		"vscode-icons/default#1013067-1017389",
@@ -120526,13 +120467,6 @@
 		"material-symbols/sharp#3473657-3475349",
 		"thesvg/default.1#4672171-4674188"
 	],
-	"educare": [
-		"iconsax/default#785782-787441",
-		"iconsax/default#905979-907303",
-		"iconsax/default#1042791-1044387",
-		"iconsax/outline#438973-442330",
-		"iconsax/twotone#265906-267591"
-	],
 	"clippy": [
 		"material-design/default#597219-598594",
 		"visual-studio-code-icons/default#38938-40144",
@@ -120628,13 +120562,6 @@
 		"uix-icons/solid.2#3946934-3949001",
 		"uix-icons/stroke-rounded.1#5444978-5445400",
 		"uix-icons/stroke-sharp.1#4490928-4491251"
-	],
-	"nebulas": [
-		"iconsax/default#817547-818472",
-		"iconsax/default#945525-946570",
-		"iconsax/default#1071778-1072736",
-		"iconsax/outline#493245-495266",
-		"iconsax/twotone#297007-297986"
 	],
 	"kmouth": [
 		"tela-icon-theme/default#1000574-1001491",
@@ -120733,13 +120660,6 @@
 		"material-design/outline#895858-896557",
 		"icons8-line-awesome/solid#798573-801483"
 	],
-	"autonio": [
-		"iconsax/default#760952-761915",
-		"iconsax/default#876607-877701",
-		"iconsax/default#1019393-1020324",
-		"iconsax/outline#399532-401157",
-		"iconsax/twotone#240736-241720"
-	],
 	"visualbasic": [
 		"devicon/default#8108386-8110235",
 		"devicon/line#2140992-2142988",
@@ -120772,13 +120692,6 @@
 		"thesvg/line#142684-155041",
 		"thesvg/mono#5340944-5366995"
 	],
-	"siacoin": [
-		"iconsax/default#834339-835528",
-		"iconsax/default#974010-975187",
-		"iconsax/default#1086746-1087708",
-		"iconsax/outline#528908-530167",
-		"iconsax/twotone#312835-313805"
-	],
 	"propulsion": [
 		"game-icons/default#4271774-4272679",
 		"uix-icons/solid.3#8012968-8014249",
@@ -120808,13 +120721,6 @@
 		"uix-icons/solid.3#7154057-7156564",
 		"uix-icons/stroke-rounded.1#10465091-10465581",
 		"uix-icons/stroke-sharp.1#8669791-8670309"
-	],
-	"emercoin": [
-		"iconsax/default#787445-788144",
-		"iconsax/default#907307-908073",
-		"iconsax/default#1044391-1045063",
-		"iconsax/outline#442334-443271",
-		"iconsax/twotone#267595-268283"
 	],
 	"nasal": [
 		"iconpark-icons/default#1531289-1532377",
@@ -120863,13 +120769,6 @@
 		"uix-icons/solid.1#2785199-2787642",
 		"uix-icons/stroke-rounded.1#1017710-1018129",
 		"uix-icons/stroke-sharp.1#811444-811760"
-	],
-	"trontron": [
-		"iconsax/default#851832-852768",
-		"iconsax/default#991053-992160",
-		"iconsax/default#1102766-1103653",
-		"iconsax/outline#555018-556912",
-		"iconsax/twotone#330241-331165"
 	],
 	"incubator": [
 		"game-icons/default#2115015-2115956",
@@ -121078,13 +120977,6 @@
 		"uix-icons/stroke-rounded.1#8603926-8604568",
 		"uix-icons/stroke-sharp.1#7162124-7162450"
 	],
-	"thorchain": [
-		"iconsax/default#849445-850061",
-		"iconsax/default#988087-988703",
-		"iconsax/default#1100557-1101049",
-		"iconsax/outline#550337-551558",
-		"iconsax/twotone#327896-328455"
-	],
 	"copywriting": [
 		"open-iconic/default#23404-23683",
 		"uix-icons/solid.1#10142330-10144175",
@@ -121220,13 +121112,6 @@
 		"uix-icons/solid.2#5404650-5407007",
 		"uix-icons/stroke-rounded.1#5972900-5973372",
 		"uix-icons/stroke-sharp.1#4940726-4941091"
-	],
-	"polyswarm": [
-		"iconsax/default#829635-830739",
-		"iconsax/default#970032-971331",
-		"iconsax/default#1082898-1083843",
-		"iconsax/outline#521816-523100",
-		"iconsax/twotone#308821-309803"
 	],
 	"acala": [
 		"token-icons/color#627-1740",
@@ -121407,13 +121292,6 @@
 		"uix-icons/solid.2#3993565-3994993",
 		"uix-icons/stroke-rounded.1#5466761-5467056",
 		"uix-icons/stroke-sharp.1#4505188-4505510"
-	],
-	"wanchain": [
-		"iconsax/default#858967-860893",
-		"iconsax/default#1001185-1003326",
-		"iconsax/default#1109702-1111275",
-		"iconsax/outline#567943-570826",
-		"iconsax/twotone#337504-339463"
 	],
 	"morph": [
 		"game-icons/default#2486947-2489273",
@@ -121859,13 +121737,6 @@
 		"thesvg/default.2#2787213-2810998",
 		"thesvg/mono#3117905-3120657",
 		"thesvg/wordmark#1094389-1126250"
-	],
-	"logos": [
-		"remix-icon/filled#434166-616614",
-		"remix-icon/outline#504997-701392",
-		"lawnicons/default#3650055-3650605",
-		"boxicons-v2/default#3-163943",
-		"reicon/outline#4934394-5032357"
 	],
 	"paraguay": [
 		"game-icons/default#2662080-2662423",
@@ -127436,13 +127307,6 @@
 		"web3-icons/default.1#6887893-6890069",
 		"web3-icons/default.2#5380853-5382824"
 	],
-	"cel": [
-		"token-icons/color#1037169-1037906",
-		"token-icons/mono#482419-483174",
-		"web3-icons/branded.1#4958439-4959800",
-		"web3-icons/default.1#6209224-6210780",
-		"web3-icons/default.2#5123068-5124421"
-	],
 	"rbn": [
 		"token-icons/color#4099709-4100042",
 		"token-icons/mono#1647802-1648140",
@@ -128135,13 +127999,6 @@
 		"web3-icons/branded.1#6662968-6664409",
 		"web3-icons/default.1#7938790-7940436",
 		"web3-icons/default.2#5875505-5876947"
-	],
-	"nct": [
-		"token-icons/color#3332400-3333402",
-		"token-icons/mono#1378684-1379707",
-		"web3-icons/branded.1#9501361-9502873",
-		"web3-icons/default.2#358904-360556",
-		"web3-icons/default.2#7010604-7012118"
 	],
 	"hst": [
 		"token-icons/color#2285099-2285647",
@@ -129440,13 +129297,6 @@
 		"siemens-industrial-experience-icons/default#104569-105744",
 		"siemens-industrial-experience-icons/default#911494-912680",
 		"siemens-industrial-experience-icons/default#1026882-1027710"
-	],
-	"hbar": [
-		"token-icons/color#2132259-2132562",
-		"token-icons/mono#923280-923591",
-		"web3-icons/branded.1#7127060-7127367",
-		"web3-icons/default.1#8412605-8413107",
-		"web3-icons/default.2#6057988-6058296"
 	],
 	"gami": [
 		"token-icons/color#1904916-1905374",
@@ -131063,13 +130913,6 @@
 		"web3-icons/branded.2#3197206-3198506",
 		"web3-icons/default.2#4594315-4595821",
 		"web3-icons/default.2#8728637-8729937"
-	],
-	"vlx": [
-		"token-icons/color#5204276-5204574",
-		"token-icons/mono#2053824-2054130",
-		"web3-icons/branded.2#2685539-2685867",
-		"web3-icons/default.2#4067512-4068050",
-		"web3-icons/default.2#8419506-8419834"
 	],
 	"got": [
 		"arcticons/default.1#6733321-6734751",
@@ -135318,14 +135161,6 @@
 		"health-icons/outline#1014758-1019327",
 		"pinhead-map-icons/default#1061268-1063698"
 	],
-	"huobi": [
-		"iconsax/default#806061-807015",
-		"iconsax/default#931097-931867",
-		"iconsax/default#1062402-1063274",
-		"iconsax/outline#470634-472673",
-		"iconsax/twotone#285172-286094",
-		"thesvg/default.2#925149-925821"
-	],
 	"swan": [
 		"game-icons/default#6149163-6152165",
 		"dinkie-icons/default#29417-29726",
@@ -135354,14 +135189,6 @@
 		"arcticons/default.2#10297277-10297761",
 		"arcticons/default.3#4266085-4266695",
 		"lawnicons/default#1457404-1457834"
-	],
-	"3dcube": [
-		"iconsax/bold#370159-371511",
-		"iconsax/default#1564393-1565585",
-		"iconsax/default#1661659-1663048",
-		"iconsax/default#1776919-1778021",
-		"iconsax/outline#828745-831168",
-		"iconsax/twotone#484173-485395"
 	],
 	"wojak": [
 		"streamline-memes/default#596942-606521",
@@ -135983,14 +135810,6 @@
 		"uix-icons/solid.1#3198818-3200285",
 		"uix-icons/stroke-rounded.1#1179486-1179806",
 		"uix-icons/stroke-sharp.1#940258-940605"
-	],
-	"3square": [
-		"iconsax/bold#483481-484159",
-		"iconsax/default#1885893-1886777",
-		"iconsax/default#1927822-1928520",
-		"iconsax/default#1972319-1973209",
-		"iconsax/outline#999130-1000570",
-		"iconsax/twotone#585299-586198"
 	],
 	"snikket": [
 		"arcticons/default.2#3594845-3595818",
@@ -139291,13 +139110,6 @@
 		"breeze-icons/default.1#9803802-9804838",
 		"breeze-icons/default.1#10377104-10378791",
 		"breeze-icons/default.2#706460-708156"
-	],
-	"emc": [
-		"cryptocurrency-icons/color#299336-299624",
-		"cryptocurrency-icons/default#294649-294920",
-		"cryptocurrency-icons/default#1231432-1233343",
-		"cryptocurrency-icons/default#2453254-2453539",
-		"cryptocoins/default#96888-98007"
 	],
 	"borderless": [
 		"ant-design-icons/outline#54377-54997",
@@ -142746,15 +142558,6 @@
 		"lawnicons/default#1319742-1320479",
 		"thesvg/default.1#6393425-6394187",
 		"thesvg/mono#910437-911182"
-	],
-	"chainlink": [
-		"iconsax/default#778239-778845",
-		"iconsax/default#896020-896572",
-		"iconsax/default#1035990-1036491",
-		"iconsax/outline#425299-426238",
-		"iconsax/twotone#258508-259108",
-		"thesvg/default.1#6160196-6160539",
-		"thesvg/mono#795682-796008"
 	],
 	"sendgrid": [
 		"svg-logos/default.2#4144652-4152069",
@@ -147005,15 +146808,6 @@
 		"iconmind/outline-regular#755244-755584",
 		"iconmind/outline-thin#758882-759224"
 	],
-	"musicnote": [
-		"iconsax/bold#1004575-1005322",
-		"iconsax/default#3241968-3242944",
-		"iconsax/default#3359542-3360393",
-		"iconsax/default#3464447-3465294",
-		"iconsax/outline#1788040-1789650",
-		"iconsax/twotone#1056882-1057832",
-		"fluent-ui-mdl2/default#565816-566383"
-	],
 	"riyal": [
 		"tabler-icons/outline#918504-918899",
 		"lucide/default#717598-718010",
@@ -149128,16 +148922,6 @@
 		"uix-icons/stroke-sharp.1#1096512-1096836",
 		"uix-icons/stroke-sharp.1#1900767-1901205"
 	],
-	"buliding": [
-		"iconsax/bold#79046-80319",
-		"iconsax/default#220923-222317",
-		"iconsax/default#236203-237749",
-		"iconsax/default#251640-253031",
-		"iconsax/outline#120683-122384",
-		"iconsax/twotone#71428-72908",
-		"reicon/filled#354973-356231",
-		"reicon/outline#464719-465452"
-	],
 	"swivel": [
 		"uix-icons/solid.2#5245410-5246047",
 		"uix-icons/solid.2#7780693-7782157",
@@ -150872,16 +150656,6 @@
 		"uix-icons/stroke-sharp.1#1145157-1145542",
 		"uix-icons/stroke-sharp.1#9208266-9208638"
 	],
-	"mobbile": [
-		"iconsax/bold#164283-165337",
-		"iconsax/default#490609-492065",
-		"iconsax/default#561830-563339",
-		"iconsax/default#623132-624380",
-		"iconsax/outline#307196-309866",
-		"iconsax/twotone#183185-184541",
-		"reicon/filled#665866-666883",
-		"reicon/outline#858091-858853"
-	],
 	"objection": [
 		"uix-icons/solid.1#5941894-5943415",
 		"uix-icons/solid.3#3537914-3539293",
@@ -151285,16 +151059,6 @@
 		"web3-icons/default.2#8285707-8287032",
 		"thesvg/default.2#8160666-8162254",
 		"thesvg/mono#5415215-5416786"
-	],
-	"presention": [
-		"iconsax/bold#102640-103815",
-		"iconsax/default#273868-274981",
-		"iconsax/default#297238-298651",
-		"iconsax/default#317508-318598",
-		"iconsax/outline#154515-156384",
-		"iconsax/twotone#93210-94205",
-		"reicon/filled#451704-452842",
-		"reicon/outline#574814-575534"
 	],
 	"clickjacking": [
 		"iconmind/duotone-bold#2690447-2691055",
@@ -152595,16 +152359,6 @@
 		"thesvg/default.2#9364247-9364927",
 		"thesvg/wordmark#2100380-2102364"
 	],
-	"personalcard": [
-		"iconsax/bold#101521-102636",
-		"iconsax/default#272576-273864",
-		"iconsax/default#295704-297234",
-		"iconsax/default#316236-317504",
-		"iconsax/outline#152441-154511",
-		"iconsax/twotone#91902-93206",
-		"reicon/filled#1731511-1732630",
-		"reicon/outline#2289908-2290707"
-	],
 	"magnification": [
 		"material-symbols/outline#2293021-2294307",
 		"material-symbols/rounded#3472387-3474033",
@@ -152757,16 +152511,6 @@
 		"qingicon/fill-small#1275272-1275532",
 		"qingicon/line#847929-848234"
 	],
-	"stickynote": [
-		"iconsax/bold#222252-225377",
-		"iconsax/default#674453-675750",
-		"iconsax/default#716909-718701",
-		"iconsax/default#752472-753604",
-		"iconsax/outline#385170-386757",
-		"iconsax/twotone#231216-232373",
-		"reicon/filled#1912404-1915441",
-		"reicon/outline#2542227-2542886"
-	],
 	"segway": [
 		"arcticons/default.2#3078050-3078673",
 		"arcticons/default.3#9873376-9873999",
@@ -152793,16 +152537,6 @@
 		"thesvg/default.2#3865316-3865851",
 		"thesvg/mono#3453095-3453613",
 		"kineticons/filled#2632523-2633146"
-	],
-	"trush": [
-		"iconsax/bold#467730-468758",
-		"iconsax/default#1655165-1656261",
-		"iconsax/default#1768176-1769720",
-		"iconsax/default#1859517-1860604",
-		"iconsax/outline#978953-980957",
-		"iconsax/twotone#573241-574351",
-		"reicon/filled#3259332-3260359",
-		"reicon/outline#4316479-4317284"
 	],
 	"matomo": [
 		"svg-logos/default.1#10317635-10340081",
@@ -152899,15 +152633,6 @@
 		"lawnicons/default#1278587-1279681",
 		"lawnicons/default#3943512-3944093",
 		"lawnicons/default#4021353-4022108"
-	],
-	"rune": [
-		"game-icons/default#5773838-5776264",
-		"lawnicons/default#5614230-5614721",
-		"token-icons/color#4411610-4412107",
-		"token-icons/mono#1697370-1697646",
-		"web3-icons/branded.2#1126095-1126658",
-		"web3-icons/default.2#2485474-2486220",
-		"web3-icons/default.2#7694217-7694504"
 	],
 	"pts": [
 		"arcticons/default.2#2036766-2037530",
@@ -153284,26 +153009,6 @@
 		"thesvg/mono#4458801-4459530",
 		"kineticons/filled#2797901-2799030"
 	],
-	"2user": [
-		"iconsax/bold#917149-918793",
-		"iconsax/default#3117075-3118337",
-		"iconsax/default#3139468-3141149",
-		"iconsax/default#3164466-3165695",
-		"iconsax/outline#1658170-1660588",
-		"iconsax/twotone#983793-985079",
-		"reicon/filled#3306593-3308178",
-		"reicon/outline#4376637-4377592"
-	],
-	"additem": [
-		"iconsax/bold#269052-270006",
-		"iconsax/default#1235436-1236510",
-		"iconsax/default#1294631-1295713",
-		"iconsax/default#1358363-1359248",
-		"iconsax/outline#652084-653547",
-		"iconsax/twotone#384502-385468",
-		"reicon/filled#2839251-2840180",
-		"reicon/outline#3722079-3722680"
-	],
 	"cru": [
 		"arcticons/default.1#3572787-3576605",
 		"arcticons/default.2#10373276-10377094",
@@ -153358,16 +153063,6 @@
 		"thesvg/default.2#9420212-9421662",
 		"thesvg/mono#5892963-5894396"
 	],
-	"smileys": [
-		"iconsax/bold#841145-843352",
-		"iconsax/default#2869657-2871782",
-		"iconsax/default#2902604-2905398",
-		"iconsax/default#2934339-2936378",
-		"iconsax/outline#1551668-1555117",
-		"iconsax/twotone#923358-925556",
-		"reicon/filled#800524-802678",
-		"reicon/outline#1046289-1047654"
-	],
 	"kitty": [
 		"tela-icon-theme/default#995496-998289",
 		"libreicons/default#1061553-1072953",
@@ -153412,16 +153107,6 @@
 		"web3-icons/branded.1#8282663-8286202",
 		"web3-icons/default.1#9573924-9577656",
 		"web3-icons/default.2#6467090-6470296"
-	],
-	"brifecase": [
-		"iconsax/bold#716941-724789",
-		"iconsax/default#2546425-2551379",
-		"iconsax/default#2566786-2575316",
-		"iconsax/default#2592019-2596791",
-		"iconsax/outline#1358771-1367452",
-		"iconsax/twotone#808850-813955",
-		"reicon/filled#382999-390715",
-		"reicon/outline#497473-500730"
 	],
 	"was": [
 		"arcticons/default.2#6308037-6309662",
@@ -153476,16 +153161,6 @@
 		"selfh-st-icons/light#1058105-1058656",
 		"thesvg/default.1#8135657-8136398",
 		"thesvg/mono#1746871-1747595"
-	],
-	"moneys": [
-		"iconsax/bold#619279-620929",
-		"iconsax/default#2158229-2160054",
-		"iconsax/default#2268077-2269774",
-		"iconsax/default#2368823-2370639",
-		"iconsax/outline#1195599-1198527",
-		"iconsax/twotone#714573-716490",
-		"reicon/filled#1729872-1731507",
-		"reicon/outline#2288458-2289904"
 	],
 	"grapheneos": [
 		"super-tiny-icons/default#110695-111501",
@@ -153605,16 +153280,6 @@
 		"thesvg/default.2#496851-497814",
 		"thesvg/mono#2209310-2210256"
 	],
-	"magicpen": [
-		"iconsax/bold#300140-302512",
-		"iconsax/default#1267533-1268667",
-		"iconsax/default#1325780-1328173",
-		"iconsax/default#1401501-1402604",
-		"iconsax/outline#709785-714086",
-		"iconsax/twotone#418355-419564",
-		"reicon/filled#2751454-2753738",
-		"reicon/outline#3629528-3630338"
-	],
 	"ngn": [
 		"material-design/default#746158-746503",
 		"phosphor-icons/bold#231613-231988",
@@ -153632,16 +153297,6 @@
 		"web3-icons/branded.2#2925023-2928771",
 		"web3-icons/default.2#4312957-4316907",
 		"web3-icons/default.2#8569164-8572587"
-	],
-	"happyemoji": [
-		"iconsax/bold#424080-424752",
-		"iconsax/default#1612975-1613568",
-		"iconsax/default#1721556-1722366",
-		"iconsax/default#1822508-1823118",
-		"iconsax/outline#913931-914891",
-		"iconsax/twotone#532668-533310",
-		"reicon/filled#785148-785822",
-		"reicon/outline#1025230-1025753"
 	],
 	"stoat": [
 		"arcticons/default.2#4057541-4060607",
@@ -153848,16 +153503,6 @@
 		"web3-icons/default.2#4029718-4031418",
 		"web3-icons/default.2#8415586-8417091"
 	],
-	"directbox": [
-		"iconsax/bold#337404-345063",
-		"iconsax/default#1447702-1452073",
-		"iconsax/default#1489009-1497599",
-		"iconsax/default#1533497-1537386",
-		"iconsax/outline#773553-780716",
-		"iconsax/twotone#451962-456017",
-		"reicon/filled#1468868-1476395",
-		"reicon/outline#1999599-2002364"
-	],
 	"automotive": [
 		"icons8-flat-color-icons/default#14487-15367",
 		"tabler-icons/filled#79682-80137",
@@ -153911,16 +153556,6 @@
 		"uix-icons/stroke-rounded.1#6772718-6773750",
 		"uix-icons/stroke-sharp.1#5636493-5637606"
 	],
-	"grammerly": [
-		"iconsax/bold#423326-424076",
-		"iconsax/default#1612397-1612971",
-		"iconsax/default#1720739-1721552",
-		"iconsax/default#1819446-1820075",
-		"iconsax/outline#912661-913927",
-		"iconsax/twotone#531997-532664",
-		"reicon/filled#2511588-2512350",
-		"reicon/outline#3351971-3352523"
-	],
 	"neko": [
 		"arcticons/default.2#106898-121593",
 		"arcticons/default.3#6901957-6916652",
@@ -153938,16 +153573,6 @@
 		"selfh-st-icons/dark#1507862-1509092",
 		"selfh-st-icons/default#2077771-2078991",
 		"selfh-st-icons/light#1512983-1514214"
-	],
-	"fatrows": [
-		"iconsax/bold#495999-496474",
-		"iconsax/default#1899469-1900085",
-		"iconsax/default#1941404-1941900",
-		"iconsax/default#1986643-1987273",
-		"iconsax/outline#1019201-1020077",
-		"iconsax/twotone#600081-600720",
-		"reicon/filled#2505795-2506266",
-		"reicon/outline#3347708-3348267"
 	],
 	"triangular": [
 		"metro-ui-css/default#928703-930143",
@@ -154174,16 +153799,6 @@
 		"thesvg/mono#5464243-5467730",
 		"thesvg/wordmark#1976214-1980512"
 	],
-	"colorfilter": [
-		"iconsax/bold#286304-287635",
-		"iconsax/default#1254201-1255491",
-		"iconsax/default#1312675-1313765",
-		"iconsax/default#1380032-1381179",
-		"iconsax/outline#686336-688496",
-		"iconsax/twotone#404824-406115",
-		"reicon/filled#2720926-2722213",
-		"reicon/outline#3593871-3594833"
-	],
 	"convoy": [
 		"selfh-st-icons/dark#617736-620022",
 		"selfh-st-icons/default#812498-814771",
@@ -154264,16 +153879,6 @@
 		"phosphor-icons/twotone#227224-227968",
 		"game-icons/default#4444681-4446881"
 	],
-	"disscount": [
-		"iconsax/bold#627774-628624",
-		"iconsax/default#2168311-2169407",
-		"iconsax/default#2278117-2279194",
-		"iconsax/default#2377239-2378171",
-		"iconsax/outline#1213467-1215180",
-		"iconsax/twotone#724532-725505",
-		"reicon/filled#1734927-1735784",
-		"reicon/outline#2292370-2293032"
-	],
 	"lemniscate": [
 		"iconamoon/bold#238897-239429",
 		"iconamoon/color#218918-219440",
@@ -154284,16 +153889,6 @@
 		"iconamoon/thin#214506-215000",
 		"iconamoon/twotone#254357-255054"
 	],
-	"textalign": [
-		"iconsax/bold#904285-909912",
-		"iconsax/default#3032467-3037437",
-		"iconsax/default#3075505-3081444",
-		"iconsax/default#3108231-3112350",
-		"iconsax/outline#1643302-1648929",
-		"iconsax/twotone#975405-979692",
-		"reicon/filled#2578719-2583938",
-		"reicon/outline#3418962-3421383"
-	],
 	"vlan": [
 		"carbon/default#2887832-2889434",
 		"iconmind/duotone-bold#771814-773229",
@@ -154302,16 +153897,6 @@
 		"iconmind/outline-bold#491872-492601",
 		"iconmind/outline-regular#489452-490179",
 		"iconmind/outline-thin#491872-492601"
-	],
-	"designtools": [
-		"iconsax/bold#290881-292749",
-		"iconsax/default#1259042-1261312",
-		"iconsax/default#1317006-1318975",
-		"iconsax/default#1386711-1388747",
-		"iconsax/outline#694616-699136",
-		"iconsax/twotone#409684-411955",
-		"reicon/filled#2729385-2731165",
-		"reicon/outline#3602455-3604078"
 	],
 	"solitaire": [
 		"arcticons/default.1#9681573-9682595",
@@ -154608,16 +154193,6 @@
 		"thesvg/default.1#10257126-10258734",
 		"thesvg/mono#1936126-1937717"
 	],
-	"repeate": [
-		"iconsax/bold#1019582-1022653",
-		"iconsax/default#3255372-3257239",
-		"iconsax/default#3374181-3377426",
-		"iconsax/default#3477461-3479045",
-		"iconsax/outline#1810160-1813362",
-		"iconsax/twotone#1070662-1072294",
-		"reicon/filled#3592350-3595323",
-		"reicon/outline#4720980-4722184"
-	],
 	"replies": [
 		"dashicons/default#29924-31223",
 		"spectrum-css-workflow-icons-v2/default#400250-400779",
@@ -154661,16 +154236,6 @@
 		"qingicon/fill-regular#1520469-1521081",
 		"qingicon/fill-small#1382088-1382670",
 		"qingicon/line#908947-909248"
-	],
-	"convertshape": [
-		"iconsax/bold#487979-490461",
-		"iconsax/default#1891360-1893165",
-		"iconsax/default#1932445-1935001",
-		"iconsax/default#1977468-1979344",
-		"iconsax/outline#1006953-1010154",
-		"iconsax/twotone#590738-592664",
-		"reicon/filled#1956897-1958078",
-		"reicon/outline#2582235-2582898"
 	],
 	"http2": [
 		"iconmind/duotone-bold#687698-688258",
@@ -154787,16 +154352,6 @@
 		"iconmind/outline-regular#318977-319384",
 		"iconmind/outline-thin#320581-320990"
 	],
-	"okb": [
-		"lawnicons/default#4711764-4712512",
-		"iconsax/default#823952-825137",
-		"iconsax/default#961928-963063",
-		"iconsax/default#1077864-1079031",
-		"iconsax/outline#512414-513784",
-		"iconsax/twotone#303469-304652",
-		"token-icons/mono#1460722-1460983",
-		"web3-icons/default.2#7188801-7189093"
-	],
 	"zones": [
 		"thesvg/16#605612-608679",
 		"thesvg/32#794220-798076",
@@ -154871,16 +154426,6 @@
 		"dinkie-icons/default#88524-88772",
 		"thesvg/default.2#8239996-8240436",
 		"thesvg/mono#5442055-5442478"
-	],
-	"justifycenter": [
-		"iconsax/bold#905285-906184",
-		"iconsax/default#3033306-3034127",
-		"iconsax/default#3076542-3077478",
-		"iconsax/default#3108928-3109610",
-		"iconsax/outline#1644302-1645201",
-		"iconsax/twotone#976131-976838",
-		"reicon/filled#2579651-2580482",
-		"reicon/outline#3419376-3419775"
 	],
 	"sesame": [
 		"arcticons/default.2#3138518-3138910",
@@ -155028,16 +154573,6 @@
 		"thesvg/default.2#3710679-3711424",
 		"thesvg/mono#3358634-3359362",
 		"kineticons/filled#2618896-2619896"
-	],
-	"nem": [
-		"arcticons/default.2#144386-144815",
-		"arcticons/default.3#6939445-6939874",
-		"tabler-icons/outline#419642-420370",
-		"iconsax/default#818476-819368",
-		"iconsax/default#946574-947599",
-		"iconsax/default#1072740-1073515",
-		"iconsax/outline#495270-497017",
-		"iconsax/twotone#297990-298794"
 	],
 	"docus": [
 		"arcticons/default.1#4170096-4170504",
@@ -155275,16 +154810,6 @@
 		"coreui-icons-brand-icons/default#1100462-1100640",
 		"cryptocoins/default#479606-485706",
 		"lawnicons/default#1665848-1666216"
-	],
-	"screenmirroring": [
-		"iconsax/bold#1023582-1024066",
-		"iconsax/default#3258500-3259126",
-		"iconsax/default#3378745-3379292",
-		"iconsax/default#3480304-3480928",
-		"iconsax/outline#1815373-1816234",
-		"iconsax/twotone#1073569-1074202",
-		"reicon/filled#711881-712362",
-		"reicon/outline#920258-920790"
 	],
 	"ideogram": [
 		"material-design/default#1363304-1364100",
@@ -155528,16 +155053,6 @@
 		"uix-icons/solid.1#4632246-4633672",
 		"uix-icons/stroke-rounded.1#1681918-1682374",
 		"uix-icons/stroke-sharp.1#1386106-1386592"
-	],
-	"pharagraphspacing": [
-		"iconsax/bold#891477-892776",
-		"iconsax/default#3019411-3020421",
-		"iconsax/default#3060868-3062204",
-		"iconsax/default#3096365-3097238",
-		"iconsax/outline#1622801-1624326",
-		"iconsax/twotone#962476-963365",
-		"reicon/filled#2544285-2545538",
-		"reicon/outline#3382724-3383218"
 	],
 	"temporary": [
 		"game-icons/default#3552708-3553439",
@@ -160423,17 +159938,6 @@
 		"iconaut/solid#5027974-5032783",
 		"iconaut/twotone#1432539-1433320"
 	],
-	"firstline": [
-		"iconsax/bold#877953-879035",
-		"iconsax/default#3008507-3009561",
-		"iconsax/default#3043233-3044368",
-		"iconsax/default#3086629-3087544",
-		"iconsax/outline#1605439-1606689",
-		"iconsax/twotone#952447-953387",
-		"hugeicons/default#4728598-4730762",
-		"reicon/filled#2506270-2507262",
-		"reicon/outline#3348271-3348807"
-	],
 	"naira": [
 		"font-awesome/solid#617995-618542",
 		"tabler-icons/outline#914167-914564",
@@ -160504,17 +160008,6 @@
 		"qingicon/fill-regular#745909-746512",
 		"qingicon/fill-small#673541-674122",
 		"qingicon/line#458696-458993"
-	],
-	"smallcaps": [
-		"iconsax/bold#898382-899728",
-		"iconsax/default#3028332-3029654",
-		"iconsax/default#3069338-3071071",
-		"iconsax/default#3104673-3105835",
-		"iconsax/outline#1636374-1638471",
-		"iconsax/twotone#971070-972260",
-		"hugeicons/default#4742264-4743353",
-		"reicon/filled#2552048-2553392",
-		"reicon/outline#3389710-3390397"
 	],
 	"metered": [
 		"codicons/default#457525-459998",
@@ -161824,17 +161317,6 @@
 		"uix-icons/stroke-rounded.2#154673-155084",
 		"uix-icons/stroke-sharp.1#8864456-8864895"
 	],
-	"justifyleft": [
-		"iconsax/bold#906188-907085",
-		"iconsax/default#3034131-3034950",
-		"iconsax/default#3077482-3078416",
-		"iconsax/default#3109614-3110294",
-		"iconsax/outline#1645205-1646102",
-		"iconsax/twotone#976842-977547",
-		"framework7-icons/default#1189536-1190688",
-		"reicon/filled#2580486-2581315",
-		"reicon/outline#3419779-3420176"
-	],
 	"remind": [
 		"arcticons/default.2#2454630-2455209",
 		"arcticons/default.3#9249950-9250529",
@@ -162005,17 +161487,6 @@
 		"web3-icons/branded.1#8322811-8324543",
 		"web3-icons/default.1#9616297-9617695",
 		"web3-icons/default.2#6496851-6498057"
-	],
-	"justifyright": [
-		"iconsax/bold#907089-908001",
-		"iconsax/default#3034954-3035777",
-		"iconsax/default#3078420-3079459",
-		"iconsax/default#3110298-3110981",
-		"iconsax/outline#1646106-1647018",
-		"iconsax/twotone#977551-978259",
-		"framework7-icons/default#1190692-1191853",
-		"reicon/filled#2581319-2582163",
-		"reicon/outline#3420180-3420580"
 	],
 	"quit": [
 		"arcticons/default.2#2185176-2185730",
@@ -165375,17 +164846,6 @@
 		"streamline-flex/default#6205916-6210182",
 		"streamline-flex/default#7386581-7390003"
 	],
-	"ankr": [
-		"cryptocurrency-icons/color#33936-34905",
-		"cryptocurrency-icons/default#32801-33681",
-		"cryptocurrency-icons/default#770455-772502",
-		"cryptocurrency-icons/default#2189167-2190083",
-		"iconsax/default#757916-759090",
-		"iconsax/default#872375-874082",
-		"iconsax/default#1016811-1017784",
-		"iconsax/outline#393735-395597",
-		"iconsax/twotone#237528-238537"
-	],
 	"snapping": [
 		"streamline-flex/default#437515-439246",
 		"streamline-flex/default#1408763-1410436",
@@ -166299,17 +165759,6 @@
 		"streamline-ultimate/default#1118812-1120538",
 		"streamline-ultimate/default#4427262-4431110",
 		"streamline-ultimate/default#6537332-6538891"
-	],
-	"zel": [
-		"cryptocurrency-icons/color#709764-710283",
-		"cryptocurrency-icons/default#698313-698771",
-		"cryptocurrency-icons/default#2138144-2140334",
-		"cryptocurrency-icons/default#2862728-2863200",
-		"iconsax/default#868358-869355",
-		"iconsax/default#1012117-1013484",
-		"iconsax/default#1118700-1119676",
-		"iconsax/outline#584296-586435",
-		"iconsax/twotone#347025-348044"
 	],
 	"autofps": [
 		"material-symbols/outline#349697-350567",
@@ -169289,17 +168738,6 @@
 		"web3-icons/default.2#1925179-1925741",
 		"web3-icons/default.2#7598700-7599012"
 	],
-	"grt": [
-		"cryptocurrency-icons/color#370548-371260",
-		"cryptocurrency-icons/default#364752-365144",
-		"cryptocurrency-icons/default#1374087-1375864",
-		"cryptocurrency-icons/default#2524330-2524758",
-		"token-icons/color#2068425-2069141",
-		"token-icons/mono#890268-890984",
-		"web3-icons/branded.1#7010317-7011504",
-		"web3-icons/default.1#8293766-8295131",
-		"web3-icons/default.2#5993415-5994600"
-	],
 	"magician": [
 		"arcticons/default.2#2859237-2860203",
 		"arcticons/default.3#9654557-9655523",
@@ -169332,17 +168770,6 @@
 		"web3-icons/branded.1#9782598-9783772",
 		"web3-icons/default.2#638997-640384",
 		"web3-icons/default.2#7060020-7061193"
-	],
-	"qnt": [
-		"cryptocurrency-icons/color#546781-547732",
-		"cryptocurrency-icons/default#538054-539113",
-		"cryptocurrency-icons/default#1757977-1760072",
-		"cryptocurrency-icons/default#2700033-2701128",
-		"token-icons/color#4013984-4015398",
-		"token-icons/mono#1610598-1612020",
-		"web3-icons/branded.2#391346-393686",
-		"web3-icons/default.2#1743982-1746541",
-		"web3-icons/default.2#7501892-7504233"
 	],
 	"req": [
 		"cryptocurrency-icons/color#567233-567803",
@@ -169420,17 +168847,6 @@
 		"web3-icons/branded.1#5657545-5666469",
 		"web3-icons/default.1#6908486-6917525",
 		"web3-icons/default.2#5399362-5408258"
-	],
-	"enj": [
-		"cryptocurrency-icons/color#303419-304449",
-		"cryptocurrency-icons/default#298714-299756",
-		"cryptocurrency-icons/default#1240577-1243266",
-		"cryptocurrency-icons/default#2457368-2458424",
-		"token-icons/color#1714800-1715603",
-		"token-icons/mono#723153-723724",
-		"web3-icons/branded.1#6310242-6311254",
-		"web3-icons/default.1#7573381-7574603",
-		"web3-icons/default.2#5653967-5654697"
 	],
 	"etp": [
 		"cryptocurrency-icons/color#314350-316842",
@@ -169894,17 +169310,6 @@
 		"uix-icons/stroke-rounded.1#9631028-9631430",
 		"uix-icons/stroke-sharp.1#8006532-8006855"
 	],
-	"knc": [
-		"cryptocurrency-icons/color#429572-430287",
-		"cryptocurrency-icons/default#424455-425266",
-		"cryptocurrency-icons/default#1488504-1490362",
-		"cryptocurrency-icons/default#2584641-2585488",
-		"token-icons/color#2716882-2717707",
-		"token-icons/mono#1117338-1118233",
-		"web3-icons/branded.1#8290814-8293613",
-		"web3-icons/default.1#9582052-9585059",
-		"web3-icons/default.2#6474076-6476877"
-	],
 	"ong": [
 		"cryptocurrency-icons/color#504664-505304",
 		"cryptocurrency-icons/default#497145-497676",
@@ -169926,17 +169331,6 @@
 		"web3-icons/branded.2#3149351-3150567",
 		"web3-icons/default.2#4545671-4547100",
 		"web3-icons/default.2#8689573-8690795"
-	],
-	"ont": [
-		"cryptocurrency-icons/color#505308-505742",
-		"cryptocurrency-icons/default#497680-498043",
-		"cryptocurrency-icons/default#1666525-1668617",
-		"cryptocurrency-icons/default#2659087-2659464",
-		"token-icons/color#3601705-3602106",
-		"token-icons/mono#1478145-1478551",
-		"web3-icons/branded.1#10050635-10051099",
-		"web3-icons/default.2#908884-909563",
-		"web3-icons/default.2#7222615-7223080"
 	],
 	"tkn": [
 		"cryptocurrency-icons/color#640036-640533",
@@ -170047,17 +169441,6 @@
 		"uix-icons/stroke-sharp.1#729978-730355",
 		"uix-icons/stroke-sharp.1#5620657-5620982",
 		"uix-icons/stroke-sharp.1#9199385-9199765"
-	],
-	"stx": [
-		"cryptocurrency-icons/color#626274-626704",
-		"cryptocurrency-icons/default#616298-616716",
-		"cryptocurrency-icons/default#1925785-1927359",
-		"cryptocurrency-icons/default#2779408-2779862",
-		"token-icons/color#4864514-4865135",
-		"token-icons/mono#1892527-1893153",
-		"web3-icons/branded.2#2022124-2023473",
-		"web3-icons/default.2#3395698-3397255",
-		"web3-icons/default.2#8101661-8103010"
 	],
 	"ending": [
 		"uix-icons/solid.2#5152182-5153442",
@@ -170201,17 +169584,6 @@
 		"uix-icons/stroke-sharp.1#879103-879597",
 		"uix-icons/stroke-sharp.1#1086793-1087755",
 		"uix-icons/stroke-sharp.1#6750776-6751198"
-	],
-	"mkr": [
-		"cryptocurrency-icons/color#459562-460046",
-		"cryptocurrency-icons/default#453304-453752",
-		"cryptocurrency-icons/default#1559187-1561618",
-		"cryptocurrency-icons/default#2614027-2614511",
-		"token-icons/color#3075677-3076420",
-		"token-icons/mono#1271192-1271720",
-		"web3-icons/branded.1#8987679-8989587",
-		"web3-icons/default.1#10289871-10291952",
-		"web3-icons/default.2#6776704-6778345"
 	],
 	"mft": [
 		"cryptocurrency-icons/color#450785-451499",
@@ -170916,17 +170288,6 @@
 		"uix-icons/stroke-rounded.1#4723638-4724089",
 		"uix-icons/stroke-sharp.1#3233885-3234345",
 		"uix-icons/stroke-sharp.1#3882658-3883140"
-	],
-	"matic": [
-		"cryptocurrency-icons/color#442665-443747",
-		"cryptocurrency-icons/default#436906-437964",
-		"cryptocurrency-icons/default#1526265-1528490",
-		"cryptocurrency-icons/default#2597431-2598525",
-		"token-icons/color#2936794-2938025",
-		"token-icons/mono#1210120-1211120",
-		"web3-icons/branded.1#8735661-8737732",
-		"web3-icons/default.1#10035341-10037594",
-		"web3-icons/default.2#6659486-6661283"
 	],
 	"exploit": [
 		"iconmind/duotone-bold#2721420-2722518",

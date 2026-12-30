@@ -442,3 +442,7 @@
   [CC-BY-4.0](https://github.com/Novissium/NoviAir/blob/main/LICENSE)
 - [QingIcon](https://github.com/asorn/qingicon-open) licensed under the
   [Apache-2.0](https://github.com/asorn/qingicon-open/blob/main/LICENSE)
+- [FM Icons](https://github.com/Kakahaja07/fmicon) licensed under the
+  [MIT](https://github.com/Kakahaja07/fmicon/blob/main/LICENSE)
+- [FM Icons Color](https://github.com/Kakahaja07/fmicon) licensed under the
+  [MIT](https://github.com/Kakahaja07/fmicon/blob/main/LICENSE)
