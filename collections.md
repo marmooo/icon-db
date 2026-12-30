@@ -446,3 +446,5 @@
   [MIT](https://github.com/Kakahaja07/fmicon/blob/main/LICENSE)
 - [FM Icons Color](https://github.com/Kakahaja07/fmicon) licensed under the
   [MIT](https://github.com/Kakahaja07/fmicon/blob/main/LICENSE)
+- [Nodo Icons](https://github.com/NodoIcons/nodoicons) licensed under the
+  [MIT](https://github.com/NodoIcons/nodoicons/blob/main/LICENSE)
