@@ -440,3 +440,5 @@
   [MIT](https://github.com/kubai087/kubai-icons/blob/main/licenses/LICENSE-ICONS)
 - [NoviAir](https://github.com/Novissium/NoviAir) licensed under the
   [CC-BY-4.0](https://github.com/Novissium/NoviAir/blob/main/LICENSE)
+- [QingIcon](https://github.com/asorn/qingicon-open) licensed under the
+  [Apache-2.0](https://github.com/asorn/qingicon-open/blob/main/LICENSE)
