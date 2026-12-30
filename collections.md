@@ -25,26 +25,6 @@
   [CC-BY-SA-4.0](https://github.com/opoloo/androidicons/blob/master/LICENSE.TXT)
 - [PaymentFont](https://github.com/AlexanderPoellmann/PaymentFont) licensed
   under the [SIL-OFL-1.1](https://github.com/AlexanderPoellmann/PaymentFont)
-- [Twemoji](https://github.com/twitter/twemoji) licensed under the
-  [CC-BY-4.0](https://github.com/twitter/twemoji/blob/master/LICENSE-GRAPHICS)
-- [FxEmojis](https://github.com/mozilla/fxemoji) licensed under the
-  [CC-BY-4.0](https://github.com/mozilla/fxemoji/blob/gh-pages/LICENSE.md)
-- [Emoji One](https://github.com/joypixels/emojione-legacy) licensed under the
-  [CC-BY-SA-4.0](https://github.com/joypixels/emojione-legacy/blob/master/LICENSE.md)
-- [Emoji Two](https://github.com/EmojiTwo/emojitwo) licensed under the
-  [CC-BY-4.0](https://github.com/EmojiTwo/emojitwo/blob/master/LICENSE.md)
-- [OpenMoji](https://github.com/hfg-gmuend/openmoji) licensed under the
-  [CC-BY-SA-4.0](https://github.com/hfg-gmuend/openmoji/blob/master/LICENSE.txt)
-- [Noto Emoji Twotone](https://fonts.google.com/noto/specimen/Noto+Emoji)
-  licensed under the
-  [SIL-OFL-1.1](https://fonts.google.com/noto/specimen/Noto+Emoji/about)
-- [Noto Color Emoji](https://github.com/googlefonts/noto-emoji) licensed under
-  the [SIL-OFL-1.1](https://github.com/googlefonts/noto-emoji/blob/main/LICENSE)
-- [Blobmoji](https://github.com/C1710/blobmoji) licensed under the
-  [Apache-2.0](https://github.com/C1710/blobmoji/blob/main/LICENSE)
-- [Android Emoji](https://github.com/aosp-mirror/platform_frameworks_base)
-  licensed under the
-  [Apache-2.0](https://github.com/aosp-mirror/platform_frameworks_base/blob/jb-mr2.0.0-release/MODULE_LICENSE_APACHE2)
 - [Open Iconic](https://github.com/iconic/open-iconic) licensed under the
   [MIT](https://github.com/iconic/open-iconic)
 - [Dripicons](https://github.com/amitjakhu/dripicons) licensed under the
@@ -335,9 +315,6 @@
 - [Streamline Flex](https://github.com/webalys-hq/streamline-vectors) licensed
   under the
   [CC-BY-4.0](https://github.com/webalys-hq/streamline-vectors/tree/main/flex)
-- [Streamline Emojis](https://github.com/webalys-hq/streamline-vectors) licensed
-  under the
-  [CC-BY-4.0](https://github.com/webalys-hq/streamline-vectors/tree/main/freebies-freemojis)
 - [Streamline Freehand](https://github.com/webalys-hq/streamline-vectors)
   licensed under the
   [CC-BY-4.0](https://github.com/webalys-hq/streamline-vectors/tree/main/freehand)
@@ -457,8 +434,6 @@
   [MIT](https://github.com/iconaut-design/icons/blob/main/LICENSE)
 - [NoviAir Light](https://github.com/Novissium/NoviAir) licensed under the
   [CC-BY-4.0](https://github.com/Novissium/NoviAir/blob/main/LICENSE)
-- [Xero Emoji](https://github.com/maximusmaximus/xeroemoji) licensed under the
-  [CC-BY-4.0](https://github.com/maximusmaximus/xeroemoji/blob/main/LICENSE)
 - [UIX Icons](https://github.com/mdrakibshekh/uix-icons) licensed under the
   [MIT](https://github.com/mdrakibshekh/uix-icons/blob/main/LICENSE)
 - [Kubai Duotone](https://github.com/kubai087/kubai-icons) licensed under the
