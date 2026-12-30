@@ -303,7 +303,8 @@
 	],
 	"240": [
 		"fluent-ui-system-icons/filled#1474133-1477449",
-		"fluent-ui-system-icons/regular#1661874-1665050"
+		"fluent-ui-system-icons/regular#1661874-1665050",
+		"biskit/line#692050-692375"
 	],
 	"247": [
 		"arcticons/default.1#975432-977564",
@@ -682,6 +683,9 @@
 	"cran": [
 		"glyph/default#335542-337220"
 	],
+	"topbar": [
+		"biskit/line#572840-573554"
+	],
 	"wui": [
 		"carbon/default#753599-754532"
 	],
@@ -790,6 +794,9 @@
 	"150x": [
 		"lawnicons/default#9508-10306"
 	],
+	"playful": [
+		"biskit/line#429032-430891"
+	],
 	"1v1": [
 		"lawnicons/default#16590-16917"
 	],
@@ -828,6 +835,9 @@
 	],
 	"aax": [
 		"fontaudio/default#57175-59883"
+	],
+	"futures": [
+		"biskit/line#532509-533729"
 	],
 	"metawiki": [
 		"ooui/default#77695-79507"
@@ -4911,6 +4921,9 @@
 	],
 	"foldback": [
 		"fontaudio/default#50072-51322"
+	],
+	"candlesticks": [
+		"biskit/line#185665-188382"
 	],
 	"poper": [
 		"thesvg/default.2#5231900-5236598"
@@ -36007,10 +36020,6 @@
 	"printer3": [
 		"reicon/filled#695942-697455",
 		"reicon/outline#900636-904202"
-	],
-	"img": [
-		"neuicons/default#265012-265383",
-		"neuicons/default#528802-528988"
 	],
 	"hearth": [
 		"thesvg/default.2#695214-695516",
@@ -70537,6 +70546,11 @@
 		"instructure-ui-icons/line#236124-238374",
 		"instructure-ui-icons/solid#213758-216008"
 	],
+	"img": [
+		"neuicons/default#265012-265383",
+		"neuicons/default#528802-528988",
+		"biskit/line#206727-207901"
+	],
 	"remembrance": [
 		"pinhead-map-icons/default#899660-900307",
 		"pinhead-map-icons/default#1778791-1779306"
@@ -73549,11 +73563,6 @@
 		"arcticons/default.1#921875-923391",
 		"arcticons/default.2#7725239-7726755",
 		"lawnicons/default#362276-363290"
-	],
-	"tx": [
-		"cryptocoins/default#419543-423899",
-		"circle-flags/default#301521-301970",
-		"lawnicons/default#6776718-6777150"
 	],
 	"acquiremock": [
 		"selfh-st-icons/dark#8786-9175",
@@ -91947,11 +91956,6 @@
 		"arcticons/default.2#2363317-2364507",
 		"arcticons/default.3#9158579-9159769",
 		"lawnicons/default#5453844-5454540"
-	],
-	"apr": [
-		"uix-icons/solid.1#1692682-1694210",
-		"uix-icons/stroke-rounded.1#612671-612981",
-		"uix-icons/stroke-sharp.1#496993-497330"
 	],
 	"pango": [
 		"selfh-st-icons/dark#2772197-2798546",
@@ -111925,6 +111929,12 @@
 		"coreui-icons-brand-icons/default#606686-607090",
 		"libreicons/default#1194512-1195017"
 	],
+	"tx": [
+		"cryptocoins/default#419543-423899",
+		"circle-flags/default#301521-301970",
+		"lawnicons/default#6776718-6777150",
+		"biskit/line#1191861-1192669"
+	],
 	"autosum": [
 		"fluent-ui-system-icons/filled#244097-244754",
 		"fluent-ui-system-icons/regular#266405-267039",
@@ -114073,6 +114083,12 @@
 		"arcticons/default.3#3460085-3461102",
 		"token-icons/mono#960840-963375",
 		"web3-icons/default.2#6150124-6156915"
+	],
+	"apr": [
+		"uix-icons/solid.1#1692682-1694210",
+		"uix-icons/stroke-rounded.1#612671-612981",
+		"uix-icons/stroke-sharp.1#496993-497330",
+		"biskit/line#410546-411267"
 	],
 	"louvre": [
 		"game-icons/default#2293440-2294436",
@@ -138494,14 +138510,6 @@
 		"thesvg/mono#949503-949998",
 		"kineticons/filled#2248083-2248710"
 	],
-	"alphabetically": [
-		"typicons/default#124101-124833",
-		"typicons/outline#70511-71809",
-		"teenyicons/outline#379093-380185",
-		"teenyicons/outline#382789-383874",
-		"teenyicons/solid#333354-334255",
-		"teenyicons/solid#336344-337260"
-	],
 	"constitution": [
 		"arcticons/default.1#3374878-3376470",
 		"arcticons/default.2#10175367-10176959",
@@ -144136,14 +144144,6 @@
 		"selfh-st-icons/default#3848250-3848881",
 		"selfh-st-icons/light#2771741-2772383"
 	],
-	"24h": [
-		"arcticons/default.1#8771480-8772793",
-		"arcticons/default.3#5046522-5047835",
-		"lawnicons/default#4978776-4979159",
-		"uix-icons/solid.3#2354115-2356315",
-		"uix-icons/stroke-rounded.1#8641342-8641736",
-		"uix-icons/stroke-sharp.1#7192581-7193002"
-	],
 	"jedi": [
 		"windows-icons/default#1508470-1510863",
 		"font-awesome/default#238667-239468",
@@ -145764,6 +145764,15 @@
 		"uix-icons/solid.2#3671331-3675944",
 		"uix-icons/stroke-rounded.1#5352213-5352964",
 		"uix-icons/stroke-sharp.1#4417030-4417743"
+	],
+	"alphabetically": [
+		"typicons/default#124101-124833",
+		"typicons/outline#70511-71809",
+		"teenyicons/outline#379093-380185",
+		"teenyicons/outline#382789-383874",
+		"teenyicons/solid#333354-334255",
+		"teenyicons/solid#336344-337260",
+		"biskit/line#1060846-1061570"
 	],
 	"util": [
 		"iconmind/duotone-bold#1205652-1206346",
@@ -153555,6 +153564,15 @@
 		"streamline-kameleon/default#855315-858930",
 		"streamline-kameleon/default#1473003-1477448"
 	],
+	"24h": [
+		"arcticons/default.1#8771480-8772793",
+		"arcticons/default.3#5046522-5047835",
+		"lawnicons/default#4978776-4979159",
+		"uix-icons/solid.3#2354115-2356315",
+		"uix-icons/stroke-rounded.1#8641342-8641736",
+		"uix-icons/stroke-sharp.1#7192581-7193002",
+		"biskit/line#1105964-1107158"
+	],
 	"geography": [
 		"arcticons/default.1#5333321-5335938",
 		"arcticons/default.2#6376849-6381983",
@@ -155057,15 +155075,6 @@
 		"thesvg/line#42363-45727",
 		"thesvg/wordmark#922456-925224"
 	],
-	"vanity": [
-		"arcticons/default.1#2767211-2768846",
-		"arcticons/default.2#9567642-9569277",
-		"material-design/light#14777-15255",
-		"lawnicons/default#1123416-1124281",
-		"uix-icons/solid.2#2515594-2517264",
-		"uix-icons/stroke-rounded.1#4917566-4917932",
-		"uix-icons/stroke-sharp.1#4051709-4052102"
-	],
 	"premier": [
 		"arcticons/default.2#1915581-1918296",
 		"arcticons/default.3#8710714-8713429",
@@ -155823,15 +155832,6 @@
 		"glyphs-flags-icons/default#213017-213472",
 		"glyphs-flags-icons/default#483415-483670",
 		"glyphs-flags-icons/default#740026-740272"
-	],
-	"watchlist": [
-		"ooui/default#177049-177755",
-		"iconmind/duotone-bold#1847117-1847792",
-		"iconmind/duotone-regular#1836391-1837064",
-		"iconmind/duotone-thin#1847117-1847792",
-		"iconmind/outline-bold#1182739-1183170",
-		"iconmind/outline-regular#1177053-1177482",
-		"iconmind/outline-thin#1182739-1183170"
 	],
 	"minute": [
 		"arcticons/default.1#7474-8206",
@@ -159242,16 +159242,6 @@
 		"thesvg/64#232558-237699",
 		"thesvg/default.1#1186528-1191756"
 	],
-	"revote": [
-		"solar-icon-set/bold#682448-684891",
-		"solar-icon-set/bold#2674714-2677125",
-		"solar-icon-set/default#559849-562697",
-		"solar-icon-set/default#2292210-2294823",
-		"solar-icon-set/line#568295-570917",
-		"solar-icon-set/outline#1145263-1147647",
-		"reicon/filled#3177216-3179615",
-		"reicon/outline#4207441-4209815"
-	],
 	"tia": [
 		"token-icons/color#4937780-4941313",
 		"token-icons/mono#1939783-1943349",
@@ -160017,16 +160007,6 @@
 		"uix-icons/stroke-sharp.1#2162658-2163024",
 		"nodo-icons/linear#417770-418277"
 	],
-	"diskette": [
-		"nimbus-icons/default#17980-18638",
-		"icofont/default#2285826-2286651",
-		"solar-icon-set/bold#374574-376438",
-		"solar-icon-set/bold#2388550-2390322",
-		"solar-icon-set/default#307319-308352",
-		"solar-icon-set/default#2044279-2045281",
-		"solar-icon-set/line#316932-317943",
-		"solar-icon-set/outline#613640-616545"
-	],
 	"olympics": [
 		"super-tiny-icons/default#174166-174979",
 		"arcticons/default.2#760037-760595",
@@ -160375,6 +160355,16 @@
 		"selfh-st-icons/light#2847214-2848197",
 		"thesvg/default.2#4837679-4840756",
 		"nodo-icons/linear#1677756-1678397"
+	],
+	"vanity": [
+		"arcticons/default.1#2767211-2768846",
+		"arcticons/default.2#9567642-9569277",
+		"material-design/light#14777-15255",
+		"lawnicons/default#1123416-1124281",
+		"uix-icons/solid.2#2515594-2517264",
+		"uix-icons/stroke-rounded.1#4917566-4917932",
+		"uix-icons/stroke-sharp.1#4051709-4052102",
+		"biskit/line#1226185-1227234"
 	],
 	"simplelogin": [
 		"arcticons/default.2#3320269-3320963",
@@ -161301,6 +161291,16 @@
 		"uix-icons/solid.2#894018-895277",
 		"uix-icons/stroke-rounded.1#4261904-4262392",
 		"uix-icons/stroke-sharp.1#3521405-3521759"
+	],
+	"watchlist": [
+		"ooui/default#177049-177755",
+		"iconmind/duotone-bold#1847117-1847792",
+		"iconmind/duotone-regular#1836391-1837064",
+		"iconmind/duotone-thin#1847117-1847792",
+		"iconmind/outline-bold#1182739-1183170",
+		"iconmind/outline-regular#1177053-1177482",
+		"iconmind/outline-thin#1182739-1183170",
+		"biskit/line#1283997-1286859"
 	],
 	"notesnook": [
 		"arcticons/default.2#453914-455259",
@@ -163264,6 +163264,17 @@
 		"breeze-icons/default.2#2818341-2819911",
 		"breeze-icons/default.2#3485485-3487033"
 	],
+	"revote": [
+		"solar-icon-set/bold#682448-684891",
+		"solar-icon-set/bold#2674714-2677125",
+		"solar-icon-set/default#559849-562697",
+		"solar-icon-set/default#2292210-2294823",
+		"solar-icon-set/line#568295-570917",
+		"solar-icon-set/outline#1145263-1147647",
+		"reicon/filled#3177216-3179615",
+		"reicon/outline#4207441-4209815",
+		"biskit/line#943925-944610"
+	],
 	"guilty": [
 		"arcticons/default.1#6816630-6817577",
 		"arcticons/default.3#3094250-3095197",
@@ -163948,6 +163959,17 @@
 		"uix-icons/solid.3#7692516-7694262",
 		"uix-icons/stroke-rounded.2#91267-91887",
 		"uix-icons/stroke-sharp.1#8817112-8817759"
+	],
+	"diskette": [
+		"nimbus-icons/default#17980-18638",
+		"icofont/default#2285826-2286651",
+		"solar-icon-set/bold#374574-376438",
+		"solar-icon-set/bold#2388550-2390322",
+		"solar-icon-set/default#307319-308352",
+		"solar-icon-set/default#2044279-2045281",
+		"solar-icon-set/line#316932-317943",
+		"solar-icon-set/outline#613640-616545",
+		"biskit/line#364363-365343"
 	],
 	"promotion": [
 		"element-plus-icons/default#86599-86813",
@@ -166141,17 +166163,6 @@
 		"health-icons/outline#811003-814193",
 		"libreicons/default#3972793-3975703"
 	],
-	"soundwave": [
-		"bootstrap-icons/default#797344-797958",
-		"solar-icon-set/bold#1890463-1894723",
-		"solar-icon-set/bold#3881054-3883911",
-		"solar-icon-set/default#1647619-1649854",
-		"solar-icon-set/default#3356997-3359101",
-		"solar-icon-set/line#1644426-1646573",
-		"solar-icon-set/outline#3115098-3119411",
-		"reicon/filled#3609029-3611871",
-		"reicon/outline#4736033-4740331"
-	],
 	"rec": [
 		"arcticons/default.2#2375845-2376720",
 		"arcticons/default.3#9171107-9171982",
@@ -166740,17 +166751,6 @@
 		"streamline-core/default.1#7247652-7250341",
 		"streamline-core/default.1#9185036-9187642",
 		"streamline-core/default.2#291688-295044"
-	],
-	"nft": [
-		"remix-icon/filled#346982-347366",
-		"remix-icon/outline#397521-397976",
-		"uix-icons/solid.3#2120773-2123070",
-		"uix-icons/solid.3#3301046-3311484",
-		"uix-icons/stroke-rounded.1#8548438-8549414",
-		"uix-icons/stroke-rounded.1#8993225-9000921",
-		"uix-icons/stroke-sharp.1#7116622-7117462",
-		"uix-icons/stroke-sharp.1#7474015-7477777",
-		"nodo-icons/linear#1560913-1561314"
 	],
 	"totem": [
 		"tela-icon-theme/default#1861999-1862610",
@@ -167590,17 +167590,6 @@
 		"streamline-logos/default#1150138-1150942",
 		"thesvg/default.2#2420866-2421443",
 		"thesvg/mono#2970203-2970763"
-	],
-	"phrase": [
-		"carbon/default#2110612-2111474",
-		"breeze-icons/default.1#1439623-1440045",
-		"iconmind/duotone-bold#2863487-2864026",
-		"iconmind/duotone-regular#2847205-2847736",
-		"iconmind/duotone-thin#2863487-2864026",
-		"iconmind/outline-bold#1852600-1852936",
-		"iconmind/outline-regular#1843572-1843906",
-		"iconmind/outline-thin#1852600-1852936",
-		"nodo-icons/linear#1987771-1988472"
 	],
 	"flatware": [
 		"material-symbols/outline#1532709-1533743",

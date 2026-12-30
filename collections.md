@@ -448,3 +448,5 @@
   [MIT](https://github.com/Kakahaja07/fmicon/blob/main/LICENSE)
 - [Nodo Icons](https://github.com/NodoIcons/nodoicons) licensed under the
   [MIT](https://github.com/NodoIcons/nodoicons/blob/main/LICENSE)
+- [Biskit](https://github.com/alekseevnn/biskit-icons) licensed under the
+  [MIT](https://github.com/alekseevnn/biskit-icons/blob/main/LICENSE)
